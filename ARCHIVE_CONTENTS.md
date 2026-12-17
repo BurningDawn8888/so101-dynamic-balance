@@ -8,9 +8,13 @@ This repository archives the SO-101 dynamic ball-balancing project as of Decembe
 - Accepted geometry, local joint-coordinate mapping, derived collision assets, and review documents in `docs/so101_ab/` and `assets/so101/`.
 - Required SO-ARM100 SO101 simulation meshes and URDFs under their original `external/SO-ARM100/Simulation/SO101/` paths, including the local cardboard-paddle derivative. See the upstream license and `docs/third_party_snapshot.json`.
 - Training checkpoints, saved training configurations, TensorBoard events, calibration records, hardware logs, and evaluation records under `logs/` and `output/`.
-- Chinese and English illustrated papers (version 9), editable manuscript/build scripts, figure sources, finished figures, and replay videos in `output/paper_so101_20261216/`.
+- English illustrated paper PDF (version 9), English manuscript, build scripts, figure sources, finished figures, and replay videos in `output/paper_so101_20261216/`.
 - Original hardware video and paired assembly photographs in `docs/paper_inputs/`.
 - Workspace-level plans and launchers copied into `docs/workspace_archive/` for historical reference.
+
+## Excluded from the current published version
+
+- Chinese README, Chinese paper PDF/Word and manuscript versions, and the English paper Word export.
 
 ## Intentionally not uploaded
 

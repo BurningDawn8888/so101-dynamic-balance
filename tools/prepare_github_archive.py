@@ -27,7 +27,8 @@ for base,dirs,files in os.walk(ROOT):
     dirs[:]=[d for d in dirs if d not in {'.git','.conda-level1','__pycache__','.pytest_cache','.mypy_cache','node_modules','tmp'} and not d.endswith('.egg-info')]
     for name in files:
         p=Path(base)/name;rel=p.relative_to(ROOT);s=rel.as_posix();reason=None
-        if p.is_symlink():reason='symbolic link'
+        if s == 'README_zh.md' or s in {'output/paper_so101_20261216/SO101_dynamic_balance_paper_illustrated_v9.pdf','output/paper_so101_20261216/SO101_dynamic_balance_paper_illustrated_v9.docx','output/paper_so101_20261216/english/SO101_dynamic_balance_paper_English_v9.docx'} or (rel.parent.as_posix() == 'output/paper_so101_20261216' and name.startswith('manuscript') and p.suffix == '.md'):reason='excluded publication language or format'
+        elif p.is_symlink():reason='symbolic link'
         elif name.startswith('.env') or p.suffix.lower() in {'.pem','.key','.pfx','.pyc','.tmp','.usd','.usdc'}:reason='local secret/config or regenerable cache'
         elif s.startswith('external/') and not (s.startswith('external/SO-ARM100/Simulation/SO101/') or s in {'external/SO-ARM100/LICENSE','external/SO-ARM100/README.md'}):reason='third-party dependency; pinned separately'
         elif s.startswith('output/paper_so101_20261216/'):

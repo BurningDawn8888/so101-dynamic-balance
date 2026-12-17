@@ -7,9 +7,6 @@ Simulation-to-real reinforcement-learning research for a low-cost SO-101 arm car
 ## Papers and visual evidence
 
 - [English paper — PDF](output/paper_so101_20261216/english/SO101_dynamic_balance_paper_English_v9.pdf)
-- [English paper — Word](output/paper_so101_20261216/english/SO101_dynamic_balance_paper_English_v9.docx)
-- [中文论文 — PDF](output/paper_so101_20261216/SO101_dynamic_balance_paper_illustrated_v9.pdf)
-- [中文论文 — Word](output/paper_so101_20261216/SO101_dynamic_balance_paper_illustrated_v9.docx)
 - [Nominal archived evaluation replay](output/paper_so101_20261216/V12_nominal_replay_30s.mp4)
 - [Stress archived evaluation replay](output/paper_so101_20261216/V12_stress_replay_30s.mp4)
 - [Original hardware video](docs/paper_inputs/play.mp4)
@@ -45,10 +42,6 @@ With Isaac Lab installed at the original location, a read-only archived replay c
 This replays recorded states without retraining or commanding hardware. Adjust the Isaac Lab launcher path for another machine. `replay_soft_recovery_v12.ps1` provides nominal/stress and camera-view selections.
 
 The final V12 checkpoint is `logs/rsl_rl/so101_soft_recovery_v12/2026-12-16_18-10-06_soft_slew_physical_effort/model_399.pt`. The accepted pose and local coordinate mapping must not be replaced with raw encoder angles. Hardware launchers and calibration files are device-specific; no hardware process starts automatically when this repository is cloned.
-
-## 中文说明
-
-本项目目标是扰动后的动态恢复，而不是托盘绝对水平或小数角度精确回位。仓库保存从几何与零位核查、夹爪接触修复、实机响应辨识，到等待门、软限速、训练评估和 30 秒控制加 15 秒只读尾段的全过程。中英文论文、源代码、模型、原始记录和回放材料均在上述目录中。
 
 ## Provenance and licenses
 
