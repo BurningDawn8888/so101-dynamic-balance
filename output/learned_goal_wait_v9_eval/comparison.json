@@ -1,0 +1,194 @@
+[
+  {
+    "condition": "nominal",
+    "policy": "baseline",
+    "lost": 0,
+    "scenarios": 22,
+    "mean_distance_complete_mm": 16.606856230090465,
+    "recovery_counts": [
+      19,
+      21,
+      22
+    ],
+    "all_three_recoveries": 19,
+    "mean_travel_deg": 102.56096062428213,
+    "mean_hold_fraction": 0.0029594779177416902,
+    "mean_target_reversals": 280.1363636363636,
+    "mean_longest_target_hold_s": 0.03863636363636364,
+    "mean_hold_bouts_at_least_250ms": 0.0
+  },
+  {
+    "condition": "nominal",
+    "policy": "candidate",
+    "lost": 0,
+    "scenarios": 22,
+    "mean_distance_complete_mm": 45.0865042689658,
+    "recovery_counts": [
+      18,
+      16,
+      11
+    ],
+    "all_three_recoveries": 11,
+    "mean_travel_deg": 66.12298198015046,
+    "mean_hold_fraction": 0.38002731825770214,
+    "mean_target_reversals": 124.63636363636364,
+    "mean_longest_target_hold_s": 11.290909090909095,
+    "mean_hold_bouts_at_least_250ms": 0.7272727272727273,
+    "network_hold_fraction": 0.5110606060606061,
+    "mean_longest_network_hold_s": 12.56136363636364
+  },
+  {
+    "condition": "nominal",
+    "policy": "sampled_gate",
+    "lost": 0,
+    "scenarios": 22,
+    "mean_distance_complete_mm": 19.768805741584142,
+    "recovery_counts": [
+      19,
+      21,
+      22
+    ],
+    "all_three_recoveries": 18,
+    "mean_travel_deg": 107.04060170443493,
+    "mean_hold_fraction": 0.0262558810138109,
+    "mean_target_reversals": 167.3181818181818,
+    "mean_longest_target_hold_s": 0.19318181818181818,
+    "mean_hold_bouts_at_least_250ms": 0.36363636363636365,
+    "network_hold_fraction": 0.43204545454545457,
+    "mean_longest_network_hold_s": 0.6977272727272728
+  },
+  {
+    "condition": "nominal",
+    "policy": "hold",
+    "lost": 0,
+    "scenarios": 22,
+    "mean_distance_complete_mm": 78.49838675195275,
+    "recovery_counts": [
+      6,
+      2,
+      0
+    ],
+    "all_three_recoveries": 0,
+    "mean_travel_deg": 0.0,
+    "mean_hold_fraction": 1.0,
+    "mean_target_reversals": 0.0,
+    "mean_longest_target_hold_s": 29.95000000000001,
+    "mean_hold_bouts_at_least_250ms": 1.0
+  },
+  {
+    "condition": "nominal",
+    "policy": "force_update",
+    "lost": 0,
+    "scenarios": 22,
+    "mean_distance_complete_mm": 16.332254761202112,
+    "recovery_counts": [
+      17,
+      22,
+      22
+    ],
+    "all_three_recoveries": 17,
+    "mean_travel_deg": 106.79342656260707,
+    "mean_hold_fraction": 0.004097738655334648,
+    "mean_target_reversals": 300.0,
+    "mean_longest_target_hold_s": 0.03636363636363637,
+    "mean_hold_bouts_at_least_250ms": 0.0,
+    "network_hold_fraction": 0.0,
+    "mean_longest_network_hold_s": 0.0
+  },
+  {
+    "condition": "stress",
+    "policy": "baseline",
+    "lost": 0,
+    "scenarios": 22,
+    "mean_distance_complete_mm": 31.503383426412913,
+    "recovery_counts": [
+      20,
+      20,
+      22
+    ],
+    "all_three_recoveries": 19,
+    "mean_travel_deg": 107.65643873364819,
+    "mean_hold_fraction": 0.0034906662619517376,
+    "mean_target_reversals": 217.4090909090909,
+    "mean_longest_target_hold_s": 0.04090909090909092,
+    "mean_hold_bouts_at_least_250ms": 0.0
+  },
+  {
+    "condition": "stress",
+    "policy": "candidate",
+    "lost": 0,
+    "scenarios": 22,
+    "mean_distance_complete_mm": 59.87273800013552,
+    "recovery_counts": [
+      17,
+      9,
+      3
+    ],
+    "all_three_recoveries": 3,
+    "mean_travel_deg": 37.83880394020147,
+    "mean_hold_fraction": 0.647670359690393,
+    "mean_target_reversals": 44.63636363636363,
+    "mean_longest_target_hold_s": 18.938636363636363,
+    "mean_hold_bouts_at_least_250ms": 1.3181818181818181,
+    "network_hold_fraction": 0.7779545454545455,
+    "mean_longest_network_hold_s": 20.20909090909091
+  },
+  {
+    "condition": "stress",
+    "policy": "sampled_gate",
+    "lost": 0,
+    "scenarios": 22,
+    "mean_distance_complete_mm": 30.483484885247286,
+    "recovery_counts": [
+      20,
+      21,
+      22
+    ],
+    "all_three_recoveries": 19,
+    "mean_travel_deg": 106.88408607379853,
+    "mean_hold_fraction": 0.03361663378357868,
+    "mean_target_reversals": 136.22727272727272,
+    "mean_longest_target_hold_s": 0.5704545454545454,
+    "mean_hold_bouts_at_least_250ms": 0.5454545454545454,
+    "network_hold_fraction": 0.48378787878787877,
+    "mean_longest_network_hold_s": 1.265909090909091
+  },
+  {
+    "condition": "stress",
+    "policy": "hold",
+    "lost": 0,
+    "scenarios": 22,
+    "mean_distance_complete_mm": 78.47933416437068,
+    "recovery_counts": [
+      6,
+      2,
+      0
+    ],
+    "all_three_recoveries": 0,
+    "mean_travel_deg": 0.0,
+    "mean_hold_fraction": 1.0,
+    "mean_target_reversals": 0.0,
+    "mean_longest_target_hold_s": 29.95000000000001,
+    "mean_hold_bouts_at_least_250ms": 1.0
+  },
+  {
+    "condition": "stress",
+    "policy": "force_update",
+    "lost": 0,
+    "scenarios": 22,
+    "mean_distance_complete_mm": 31.12342939080196,
+    "recovery_counts": [
+      18,
+      21,
+      18
+    ],
+    "all_three_recoveries": 13,
+    "mean_travel_deg": 107.4708859936723,
+    "mean_hold_fraction": 0.008119593261496433,
+    "mean_target_reversals": 233.22727272727272,
+    "mean_longest_target_hold_s": 0.04772727272727273,
+    "mean_hold_bouts_at_least_250ms": 0.0,
+    "network_hold_fraction": 0.0,
+    "mean_longest_network_hold_s": 0.0
+  }
+]

@@ -1,0 +1,5285 @@
+{
+  "paired_conditions_pass": true,
+  "profiles": {
+    "ideal": {
+      "paired_checks": {
+        "seed": true,
+        "num_envs": true,
+        "seconds": true,
+        "control_dt": true,
+        "physics_dt": true,
+        "obs_delay_ms_effective": true,
+        "command_delay_ms_effective": true,
+        "deadband_deg": true,
+        "friction_scale": true,
+        "response_enabled": true,
+        "response_scale": true,
+        "response_fit_sha256": true,
+        "response_parameters": true,
+        "duration_20s": true,
+        "initial_xy_velocity": true,
+        "initial_observation_time": true,
+        "robot_material_readback": true,
+        "ball_material_readback": true
+      },
+      "paired_conditions_pass": true,
+      "baseline": {
+        "checkpoint": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\rsl_rl\\so101_dynamic_balance_robust_v1\\2026-12-16_11-55-54_delay_deadband_friction_v1\\model_599.pt",
+        "checkpoint_sha256": "f35d2b4daf36f9f6f8fa6c1fca637f449451f7c4bb1f05d8fa69ed7670bcab56",
+        "final_stable_count": 8,
+        "sampled_final_stable_count": 8,
+        "failed_count": 0,
+        "confirmed_ball_lost_count": 0,
+        "complete_20s_count": 8,
+        "rmse_20s_mm": 10.464084624468846,
+        "final_distance_mm": 6.244515256566399,
+        "final_speed_mm_s": 1.789362277593597,
+        "mean_radial_overshoot_mm": 5.208112026392699,
+        "scenarios": [
+          {
+            "scenario": 0,
+            "start_xy_mm": [
+              0,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.488492712378502,
+              -1.1897897347807884
+            ],
+            "last_valid_distance_mm": 6.596676230616345,
+            "last_valid_speed_mm_s": 2.021741345865284,
+            "position_rmse_mm": 6.276424984714045,
+            "radial_overshoot_mm": null,
+            "radial_crossings_hysteresis_2mm": null,
+            "x_crossings_hysteresis_2mm": 0,
+            "y_crossings_hysteresis_2mm": 0,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              2.7238198367733195e-05,
+              0.03009681596558589,
+              0.04493951478318895,
+              0.03802752299301567,
+              0.027764813020883072,
+              0.00010804722812787896
+            ],
+            "joint_tracking_peak_error_deg": [
+              9.894371032714844e-05,
+              0.038722991943359375,
+              0.0570220947265625,
+              0.08102798461914062,
+              0.0539858341217041,
+              0.00024890899658203125
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.00213623046875,
+              0.3247833251953125,
+              0.438690185546875,
+              1.9825744628906254,
+              1.8532896041869853,
+              0.006732940673828268
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.0036075289826840162,
+              0.3304465115070343,
+              0.44199123978614807,
+              1.2406903505325317,
+              1.0900367498397827,
+              0.03233988210558891
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 6.276424984714045,
+            "final_20s_distance_mm": 6.596676230616345,
+            "final_20s_speed_mm_s": 2.021741345865284
+          },
+          {
+            "scenario": 1,
+            "start_xy_mm": [
+              35,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -5.77516620978713,
+              -1.1195727856829762
+            ],
+            "last_valid_distance_mm": 5.882685438905346,
+            "last_valid_speed_mm_s": 2.657412808643425,
+            "position_rmse_mm": 8.974146321731286,
+            "radial_overshoot_mm": 6.629564333707094,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 0,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              3.0125836163847486e-05,
+              0.030422739924189333,
+              0.045329706479973315,
+              0.04060712534362685,
+              0.027644748147731477,
+              0.0001279475031854844
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00012731552124023438,
+              0.040771484375,
+              0.058563232421875,
+              0.08563613891601562,
+              0.0518641471862793,
+              0.00096893310546875
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.00217437744140625,
+              0.373382568359375,
+              0.4998016357421875,
+              2.0134353637695317,
+              1.7799615859985731,
+              0.01714706420898436
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.0035495490301400423,
+              0.3859350085258484,
+              0.5117124319076538,
+              1.2467185258865356,
+              1.0471280813217163,
+              0.5424326062202454
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 8.974146321731286,
+            "final_20s_distance_mm": 5.882685438905346,
+            "final_20s_speed_mm_s": 2.657412808643425
+          },
+          {
+            "scenario": 2,
+            "start_xy_mm": [
+              5,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -5.741211120039225,
+              -0.939855701290071
+            ],
+            "last_valid_distance_mm": 5.817631293242079,
+            "last_valid_speed_mm_s": 0.41666493511273245,
+            "position_rmse_mm": 9.879587782066746,
+            "radial_overshoot_mm": 3.595445245280056,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 1,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              4.645272914436537e-05,
+              0.030391766534421907,
+              0.04529638360349595,
+              0.04195267999365958,
+              0.028945354732974417,
+              0.00014437004694647224
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0002551078796386719,
+              0.0384063720703125,
+              0.056415557861328125,
+              0.08166885375976562,
+              0.0633857250213623,
+              0.0002918243408203125
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.0017404556274413815,
+              0.3307342529296875,
+              0.446929931640625,
+              1.9826889038085942,
+              1.998057365417481,
+              0.009212493896484408
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.0034344354644417763,
+              0.3372945189476013,
+              0.4513607323169708,
+              1.2417948246002197,
+              1.1759456396102905,
+              0.1845729798078537
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 9.879587782066746,
+            "final_20s_distance_mm": 5.817631293242079,
+            "final_20s_speed_mm_s": 0.41666493511273245
+          },
+          {
+            "scenario": 3,
+            "start_xy_mm": [
+              5,
+              -40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.519516929984093,
+              -1.9279312109574676
+            ],
+            "last_valid_distance_mm": 6.798604250471794,
+            "last_valid_speed_mm_s": 2.512337340551715,
+            "position_rmse_mm": 10.181275128025796,
+            "radial_overshoot_mm": 0.5079848746555513,
+            "radial_crossings_hysteresis_2mm": 0,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 0,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              4.5527131108958305e-05,
+              0.030230220901002455,
+              0.04510193435762929,
+              0.03959009615186669,
+              0.029027626185077714,
+              0.00012351917807974512
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0002646446228027344,
+              0.0395965576171875,
+              0.0584259033203125,
+              0.08168888092041016,
+              0.06349587440490723,
+              0.00028514862060546875
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.001859664916992194,
+              0.3307342529296875,
+              0.446929931640625,
+              1.9827079772949223,
+              2.000336647033692,
+              0.007095336914062494
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.0036040067207068205,
+              0.33734503388404846,
+              0.4512941837310791,
+              1.2418783903121948,
+              1.177359700202942,
+              0.02132449857890606
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 10.181275128025796,
+            "final_20s_distance_mm": 6.798604250471794,
+            "final_20s_speed_mm_s": 2.512337340551715
+          },
+          {
+            "scenario": 4,
+            "start_xy_mm": [
+              30,
+              30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -5.760166794061661,
+              -1.985873794183135
+            ],
+            "last_valid_distance_mm": 6.092882423109272,
+            "last_valid_speed_mm_s": 0.8732118055262117,
+            "position_rmse_mm": 10.202579591686222,
+            "radial_overshoot_mm": 6.304158000682247,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 1,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              3.6665979273650447e-05,
+              0.030484855039754663,
+              0.04540299055740569,
+              0.041127102806517456,
+              0.02811027045730536,
+              0.00013487968452052722
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00019931793212890625,
+              0.041889190673828125,
+              0.06119537353515625,
+              0.08496475219726562,
+              0.06182241439819336,
+              0.000774383544921875
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.001721382141113379,
+              0.366668701171875,
+              0.49072265625,
+              2.013053894042969,
+              1.9861888885498051,
+              0.012969970703125047
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.003835901152342558,
+              0.37769821286201477,
+              0.50099778175354,
+              1.2466953992843628,
+              1.1685991287231445,
+              0.5480950474739075
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 10.202579591686222,
+            "final_20s_distance_mm": 6.092882423109272,
+            "final_20s_speed_mm_s": 0.8732118055262117
+          },
+          {
+            "scenario": 5,
+            "start_xy_mm": [
+              30,
+              -30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.259412970393896,
+              -1.1973828077316284
+            ],
+            "last_valid_distance_mm": 6.372909564883736,
+            "last_valid_speed_mm_s": 2.0272327048471386,
+            "position_rmse_mm": 10.107076761117805,
+            "radial_overshoot_mm": 4.740092712402756,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 0,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              4.713667661249094e-05,
+              0.0306897392712353,
+              0.0456495721643753,
+              0.045947446499785195,
+              0.02863639915703981,
+              0.00016554374925835258
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00024819374084472656,
+              0.040012359619140625,
+              0.056331634521484375,
+              0.08497905731201172,
+              0.06214022636413574,
+              0.0004062652587890625
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.0018262863159179688,
+              0.366668701171875,
+              0.4907989501953125,
+              2.013034820556641,
+              1.9955205917358425,
+              0.007877349853515512
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.0035091193858534098,
+              0.37772059440612793,
+              0.5010648369789124,
+              1.246762990951538,
+              1.1738477945327759,
+              0.13371479511260986
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 10.107076761117805,
+            "final_20s_distance_mm": 6.372909564883736,
+            "final_20s_speed_mm_s": 2.0272327048471386
+          },
+          {
+            "scenario": 6,
+            "start_xy_mm": [
+              55,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.026103161275387,
+              -1.927585108205676
+            ],
+            "last_valid_distance_mm": 6.326887359492778,
+            "last_valid_speed_mm_s": 1.1868398162632945,
+            "position_rmse_mm": 12.86383001112678,
+            "radial_overshoot_mm": 6.5330383367836475,
+            "radial_crossings_hysteresis_2mm": 3,
+            "x_crossings_hysteresis_2mm": 3,
+            "y_crossings_hysteresis_2mm": 1,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              3.542928162896066e-05,
+              0.030896882531743268,
+              0.045892160135315434,
+              0.044748347620496585,
+              0.02839125734446074,
+              0.00038542295316653285
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00016355514526367188,
+              0.0437774658203125,
+              0.060886383056640625,
+              0.08827590942382812,
+              0.05563092231750488,
+              0.006756782531738281
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.002288818359374998,
+              0.4009246826171875,
+              0.5356597900390625,
+              2.015132904052735,
+              1.8997669219970696,
+              0.13378143310546864
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.003680759109556675,
+              0.4176657497882843,
+              0.551613450050354,
+              1.4816020727157593,
+              1.1173604726791382,
+              12.562980651855469
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 12.86383001112678,
+            "final_20s_distance_mm": 6.326887359492778,
+            "final_20s_speed_mm_s": 1.1868398162632945
+          },
+          {
+            "scenario": 7,
+            "start_xy_mm": [
+              55,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.057501304894686,
+              -0.3541565383784473
+            ],
+            "last_valid_distance_mm": 6.067845491809842,
+            "last_valid_speed_mm_s": 2.6194574639389745,
+            "position_rmse_mm": 15.227756415282082,
+            "radial_overshoot_mm": 8.146500681237546,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 1,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              3.7918616180047326e-05,
+              0.030570482967381685,
+              0.0454981129612181,
+              0.040201755768400634,
+              0.028129863794147305,
+              0.00011510351212933362
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0001976490020751953,
+              0.04376983642578125,
+              0.060882568359375,
+              0.08825969696044922,
+              0.06307363510131836,
+              0.0007295608520507812
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.002450942993164071,
+              0.40130615234375,
+              0.534515380859375,
+              2.015323638916016,
+              1.986021995544434,
+              0.012950897216796922
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.003434304380789399,
+              0.4174033999443054,
+              0.55024653673172,
+              1.2493644952774048,
+              1.1687343120574951,
+              0.029471756890416145
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 15.227756415282082,
+            "final_20s_distance_mm": 6.067845491809842,
+            "final_20s_speed_mm_s": 2.6194574639389745
+          }
+        ]
+      },
+      "candidate": {
+        "checkpoint": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\rsl_rl\\so101_dynamic_balance_real_response_v2\\2026-12-16_13-16-19_real_response_fit_v2\\model_599.pt",
+        "checkpoint_sha256": "8ab8ab27c5788221dfc2b462dbd9c371c1d2a9faef3573bea4c5e0eecb7e997d",
+        "final_stable_count": 8,
+        "sampled_final_stable_count": 8,
+        "failed_count": 0,
+        "confirmed_ball_lost_count": 0,
+        "complete_20s_count": 8,
+        "rmse_20s_mm": 10.414019975709367,
+        "final_distance_mm": 6.40796913237403,
+        "final_speed_mm_s": 1.5766089994936388,
+        "mean_radial_overshoot_mm": 4.759708493030542,
+        "scenarios": [
+          {
+            "scenario": 0,
+            "start_xy_mm": [
+              0,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.467638537287712,
+              0.75310975080356
+            ],
+            "last_valid_distance_mm": 6.511337999656026,
+            "last_valid_speed_mm_s": 0.8169533139761057,
+            "position_rmse_mm": 6.286310123075483,
+            "radial_overshoot_mm": null,
+            "radial_crossings_hysteresis_2mm": null,
+            "x_crossings_hysteresis_2mm": 0,
+            "y_crossings_hysteresis_2mm": 0,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              5.4694121044922006e-05,
+              0.030343235373943088,
+              0.04523437388106176,
+              0.043167504730019596,
+              0.04399570879650763,
+              0.00016425100109557618
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00014925003051757812,
+              0.03912353515625,
+              0.0570220947265625,
+              0.08102893829345703,
+              0.05778074264526367,
+              0.0007009506225585938
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.001888275146484375,
+              0.3247833251953125,
+              0.4386138916015625,
+              1.9825363159179692,
+              1.9731235504151512,
+              0.015087127685546861
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.003911364357918501,
+              0.3304465115070343,
+              0.44199123978614807,
+              1.2406929731369019,
+              1.1602076292037964,
+              0.37239542603492737
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 6.286310123075483,
+            "final_20s_distance_mm": 6.511337999656026,
+            "final_20s_speed_mm_s": 0.8169533139761057
+          },
+          {
+            "scenario": 1,
+            "start_xy_mm": [
+              35,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.351430434733629,
+              0.19018202146980911
+            ],
+            "last_valid_distance_mm": 6.354277123996951,
+            "last_valid_speed_mm_s": 1.9361673746937027,
+            "position_rmse_mm": 9.12227366823815,
+            "radial_overshoot_mm": 6.517612840980291,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 0,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              5.8973363269043196e-05,
+              0.03059738263123019,
+              0.045539276240703246,
+              0.0435939644162626,
+              0.04450589250890657,
+              0.00016229653361243915
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00014472007751464844,
+              0.0417327880859375,
+              0.06102752685546875,
+              0.08563613891601562,
+              0.05781102180480957,
+              0.0007839202880859375
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.00217437744140625,
+              0.373382568359375,
+              0.4998016357421875,
+              2.0134353637695317,
+              1.9731569290161204,
+              0.012130737304687436
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.004135716240853071,
+              0.3859350085258484,
+              0.5117124319076538,
+              1.2467011213302612,
+              1.1601550579071045,
+              0.5228037238121033
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 9.12227366823815,
+            "final_20s_distance_mm": 6.354277123996951,
+            "final_20s_speed_mm_s": 1.9361673746937027
+          },
+          {
+            "scenario": 2,
+            "start_xy_mm": [
+              5,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.394464056938887,
+              0.7476976606994867
+            ],
+            "last_valid_distance_mm": 6.438029385401935,
+            "last_valid_speed_mm_s": 1.911983821962416,
+            "position_rmse_mm": 9.767121605664059,
+            "radial_overshoot_mm": 1.838124032292411,
+            "radial_crossings_hysteresis_2mm": 0,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 0,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              7.181031947260448e-05,
+              0.030323717061743558,
+              0.04521399422537137,
+              0.041670750972839,
+              0.04499732258046304,
+              0.000146363105408341
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00027871131896972656,
+              0.03926849365234375,
+              0.05770111083984375,
+              0.08080387115478516,
+              0.06337499618530273,
+              0.00034236907958984375
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.0019311904907226287,
+              0.3307342529296875,
+              0.446929931640625,
+              1.8846321105957056,
+              2.000341415405274,
+              0.010147094726562536
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.00400867685675621,
+              0.3372945189476013,
+              0.4513607323169708,
+              1.181861162185669,
+              1.177623987197876,
+              0.5023991465568542
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 9.767121605664059,
+            "final_20s_distance_mm": 6.438029385401935,
+            "final_20s_speed_mm_s": 1.911983821962416
+          },
+          {
+            "scenario": 3,
+            "start_xy_mm": [
+              5,
+              -40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.3471561297774315,
+              0.18998226732946932
+            ],
+            "last_valid_distance_mm": 6.349998755721994,
+            "last_valid_speed_mm_s": 1.1970180955705938,
+            "position_rmse_mm": 9.919159555311726,
+            "radial_overshoot_mm": 2.3527186368847373,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 0,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              7.846739662352457e-05,
+              0.030369325281646375,
+              0.04526448390143191,
+              0.04337002996468401,
+              0.0455096053902458,
+              0.00020612190589675632
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0005557537078857422,
+              0.039356231689453125,
+              0.058139801025390625,
+              0.08168888092041016,
+              0.06348681449890137,
+              0.0023851394653320312
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.005130767822265621,
+              0.3307342529296875,
+              0.446929931640625,
+              1.9901466369628888,
+              2.001285552978516,
+              0.04455566406249996
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.03354446589946747,
+              0.33734503388404846,
+              0.4512941837310791,
+              1.2418783903121948,
+              1.1782968044281006,
+              1.4127358198165894
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 9.919159555311726,
+            "final_20s_distance_mm": 6.349998755721994,
+            "final_20s_speed_mm_s": 1.1970180955705938
+          },
+          {
+            "scenario": 4,
+            "start_xy_mm": [
+              30,
+              30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.444343831390142,
+              0.5107154720462859
+            ],
+            "last_valid_distance_mm": 6.464549304519507,
+            "last_valid_speed_mm_s": 2.7134215034067704,
+            "position_rmse_mm": 10.171167389178702,
+            "radial_overshoot_mm": 5.1618412229842,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 0,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              5.971149166253937e-05,
+              0.03053527166523617,
+              0.04546380352361656,
+              0.04345173868849153,
+              0.04429368379636169,
+              0.00015735759879035885
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0002377033233642578,
+              0.040012359619140625,
+              0.057952880859375,
+              0.08496475219726562,
+              0.062048912048339844,
+              0.0004711151123046875
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.001912117004394538,
+              0.366668701171875,
+              0.49072265625,
+              2.013053894042969,
+              1.9964170455932644,
+              0.013599395751952932
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.0036732330918312073,
+              0.37769821286201477,
+              0.50099778175354,
+              1.2466953992843628,
+              1.1740914583206177,
+              0.6802887320518494
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 10.171167389178702,
+            "final_20s_distance_mm": 6.464549304519507,
+            "final_20s_speed_mm_s": 2.7134215034067704
+          },
+          {
+            "scenario": 5,
+            "start_xy_mm": [
+              30,
+              -30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.414327304810286,
+              -0.042500814743107185
+            ],
+            "last_valid_distance_mm": 6.414468106748105,
+            "last_valid_speed_mm_s": 1.4776611620869404,
+            "position_rmse_mm": 10.19827905825928,
+            "radial_overshoot_mm": 5.266815234349201,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 0,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              6.327494561993921e-05,
+              0.0305063713662438,
+              0.045426071300481596,
+              0.04316989168183184,
+              0.043918549209821696,
+              0.00015226958274120706
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00025534629821777344,
+              0.040012359619140625,
+              0.056728363037109375,
+              0.08497905731201172,
+              0.06220197677612305,
+              0.0006847381591796875
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.0019121170043945295,
+              0.366668701171875,
+              0.4907989501953125,
+              2.013034820556641,
+              1.9987726211547856,
+              0.017948150634765608
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.004037878941744566,
+              0.37772059440612793,
+              0.5010648369789124,
+              1.246762990951538,
+              1.176076054573059,
+              0.690935492515564
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 10.19827905825928,
+            "final_20s_distance_mm": 6.414468106748105,
+            "final_20s_speed_mm_s": 1.4776611620869404
+          },
+          {
+            "scenario": 6,
+            "start_xy_mm": [
+              55,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.296921521425247,
+              0.6725454004481435
+            ],
+            "last_valid_distance_mm": 6.332735424968614,
+            "last_valid_speed_mm_s": 1.7193615719769602,
+            "position_rmse_mm": 12.815474694427337,
+            "radial_overshoot_mm": 6.483487784862518,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 0,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              6.080329733410192e-05,
+              0.03073679623650086,
+              0.04569173635365631,
+              0.04386270128175755,
+              0.04462638518341779,
+              0.0001605134310331032
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00015497207641601562,
+              0.0437774658203125,
+              0.060886383056640625,
+              0.08827400207519531,
+              0.05784749984741211,
+              0.0009450912475585938
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.0022554397583007812,
+              0.4009246826171875,
+              0.5356597900390625,
+              2.0150756835937504,
+              1.9739723205566477,
+              0.02149581909179695
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.0038496549241244793,
+              0.4176657497882843,
+              0.551613450050354,
+              1.2487596273422241,
+              1.1606889963150024,
+              0.49039092659950256
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 12.815474694427337,
+            "final_20s_distance_mm": 6.332735424968614,
+            "final_20s_speed_mm_s": 1.7193615719769602
+          },
+          {
+            "scenario": 7,
+            "start_xy_mm": [
+              55,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.390783470124006,
+              0.31122082145884633
+            ],
+            "last_valid_distance_mm": 6.398356957979115,
+            "last_valid_speed_mm_s": 0.840305152275621,
+            "position_rmse_mm": 15.03237371152021,
+            "radial_overshoot_mm": 5.697359698860439,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 0,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              6.701783833389578e-05,
+              0.0307602382710007,
+              0.04572456365728658,
+              0.04384006675328246,
+              0.044833234579982985,
+              0.00016436888091723515
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00028204917907714844,
+              0.04376983642578125,
+              0.060882568359375,
+              0.08825969696044922,
+              0.06335043907165527,
+              0.0011301040649414062
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.0028181076049804787,
+              0.40130615234375,
+              0.534515380859375,
+              2.015323638916016,
+              1.9990539550781254,
+              0.020923614501953198
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.006849630735814571,
+              0.4174033999443054,
+              0.55024653673172,
+              1.2493644952774048,
+              1.1765661239624023,
+              0.5747857093811035
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 15.03237371152021,
+            "final_20s_distance_mm": 6.398356957979115,
+            "final_20s_speed_mm_s": 0.840305152275621
+          }
+        ]
+      },
+      "common_complete_scene_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "common_complete_rmse_delta_mm": -0.050064648759476915
+    },
+    "nominal": {
+      "paired_checks": {
+        "seed": true,
+        "num_envs": true,
+        "seconds": true,
+        "control_dt": true,
+        "physics_dt": true,
+        "obs_delay_ms_effective": true,
+        "command_delay_ms_effective": true,
+        "deadband_deg": true,
+        "friction_scale": true,
+        "response_enabled": true,
+        "response_scale": true,
+        "response_fit_sha256": true,
+        "response_parameters": true,
+        "duration_20s": true,
+        "initial_xy_velocity": true,
+        "initial_observation_time": true,
+        "robot_material_readback": true,
+        "ball_material_readback": true
+      },
+      "paired_conditions_pass": true,
+      "baseline": {
+        "checkpoint": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\rsl_rl\\so101_dynamic_balance_robust_v1\\2026-12-16_11-55-54_delay_deadband_friction_v1\\model_599.pt",
+        "checkpoint_sha256": "f35d2b4daf36f9f6f8fa6c1fca637f449451f7c4bb1f05d8fa69ed7670bcab56",
+        "final_stable_count": 0,
+        "sampled_final_stable_count": 0,
+        "failed_count": 0,
+        "confirmed_ball_lost_count": 0,
+        "complete_20s_count": 8,
+        "rmse_20s_mm": 37.020428130581024,
+        "final_distance_mm": 23.84721948349292,
+        "final_speed_mm_s": 47.58335648539512,
+        "mean_radial_overshoot_mm": 49.43462757815014,
+        "scenarios": [
+          {
+            "scenario": 0,
+            "start_xy_mm": [
+              0,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -8.189388550817966,
+              7.094672881066799
+            ],
+            "last_valid_distance_mm": 10.835149658662452,
+            "last_valid_speed_mm_s": 2.393610214575132,
+            "position_rmse_mm": 26.823716623976104,
+            "radial_overshoot_mm": null,
+            "radial_crossings_hysteresis_2mm": null,
+            "x_crossings_hysteresis_2mm": 0,
+            "y_crossings_hysteresis_2mm": 3,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              3.455299508097752e-05,
+              0.028433341826596847,
+              0.042910241272485855,
+              0.02563615097375723,
+              0.02579093796757958,
+              0.00017255793332497123
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.000118255615234375,
+              0.0372467041015625,
+              0.054523468017578125,
+              0.09790611267089844,
+              0.12495231628417969,
+              0.0020742416381835938
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.0023317337036132483,
+              0.3627777099609375,
+              0.5078125,
+              1.621341705322266,
+              1.7799091339111708,
+              0.041923522949218715
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.007393648382276297,
+              0.3871195316314697,
+              0.5500509738922119,
+              1.5335144996643066,
+              2.5351102352142334,
+              1.0693994760513306
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 26.823716623976104,
+            "final_20s_distance_mm": 10.835149658662452,
+            "final_20s_speed_mm_s": 2.393610214575132
+          },
+          {
+            "scenario": 1,
+            "start_xy_mm": [
+              35,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -31.45144134759903,
+              -26.000946760177612
+            ],
+            "last_valid_distance_mm": 40.80738162718912,
+            "last_valid_speed_mm_s": 11.06536881710188,
+            "position_rmse_mm": 31.12178812510067,
+            "radial_overshoot_mm": 43.22975501418114,
+            "radial_crossings_hysteresis_2mm": 5,
+            "x_crossings_hysteresis_2mm": 5,
+            "y_crossings_hysteresis_2mm": 4,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.00014922802802157665,
+              0.028710728341293807,
+              0.04322017913391009,
+              0.051947139484572934,
+              0.043170522822753084,
+              0.0006602129510049087
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.001421213150024414,
+              0.042484283447265625,
+              0.0608367919921875,
+              0.11529159545898438,
+              0.13509464263916016,
+              0.0064144134521484375
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.03150463104248058,
+              0.41107177734375,
+              0.569000244140625,
+              1.9959259033203196,
+              1.9946956634521467,
+              0.12859344482421692
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.060197968035936356,
+              0.44294148683547974,
+              0.6196761131286621,
+              1.8039889335632324,
+              2.6602110862731934,
+              0.9794878959655762
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 31.12178812510067,
+            "final_20s_distance_mm": 40.80738162718912,
+            "final_20s_speed_mm_s": 11.06536881710188
+          },
+          {
+            "scenario": 2,
+            "start_xy_mm": [
+              5,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -8.011391386389732,
+              6.682179868221283
+            ],
+            "last_valid_distance_mm": 10.432349674794333,
+            "last_valid_speed_mm_s": 5.24383633057353,
+            "position_rmse_mm": 28.67246752064681,
+            "radial_overshoot_mm": 32.45020337923621,
+            "radial_crossings_hysteresis_2mm": 4,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 4,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0001383229528219384,
+              0.02842784756918565,
+              0.04292276453463249,
+              0.02560206115093203,
+              0.03628032808840737,
+              0.00022641067340699441
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.002073049545288086,
+              0.03801727294921875,
+              0.055419921875,
+              0.09855365753173828,
+              0.1360156536102295,
+              0.0035676956176757812
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.04246711730957028,
+              0.369415283203125,
+              0.5167388916015625,
+              1.6695976257324203,
+              1.9954204559326243,
+              0.07226943969726556
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.02564295567572117,
+              0.39491987228393555,
+              0.5602014064788818,
+              1.5337159633636475,
+              2.661709785461426,
+              0.09091263264417648
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 28.67246752064681,
+            "final_20s_distance_mm": 10.432349674794333,
+            "final_20s_speed_mm_s": 5.24383633057353
+          },
+          {
+            "scenario": 3,
+            "start_xy_mm": [
+              5,
+              -40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -6.473995745182037,
+              0.8156793774105608
+            ],
+            "last_valid_distance_mm": 6.525178446247121,
+            "last_valid_speed_mm_s": 7.194061027017034,
+            "position_rmse_mm": 27.66974295151787,
+            "radial_overshoot_mm": 28.153089943673333,
+            "radial_crossings_hysteresis_2mm": 4,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 4,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.00017533514658534454,
+              0.028617749595967315,
+              0.043165160684332,
+              0.031084044165619176,
+              0.04378194226941769,
+              0.00022954237019424581
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0024955272674560547,
+              0.03802490234375,
+              0.0554046630859375,
+              0.10833358764648438,
+              0.13818788528442383,
+              0.0021610260009765625
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.05044937133789058,
+              0.369415283203125,
+              0.51666259765625,
+              1.9811820983886612,
+              1.9977045059203995,
+              0.04465103149414058
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.032330092042684555,
+              0.3950168192386627,
+              0.5600141286849976,
+              1.7927196025848389,
+              2.664564609527588,
+              0.09429931640625
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 27.66974295151787,
+            "final_20s_distance_mm": 6.525178446247121,
+            "final_20s_speed_mm_s": 7.194061027017034
+          },
+          {
+            "scenario": 4,
+            "start_xy_mm": [
+              30,
+              30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              49.84065517783165,
+              3.469647141173482
+            ],
+            "last_valid_distance_mm": 49.96127860493334,
+            "last_valid_speed_mm_s": 127.01648901973113,
+            "position_rmse_mm": 47.040348728351056,
+            "radial_overshoot_mm": 64.88199656258006,
+            "radial_crossings_hysteresis_2mm": 12,
+            "x_crossings_hysteresis_2mm": 10,
+            "y_crossings_hysteresis_2mm": 4,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0004520466980015825,
+              0.02957988195624443,
+              0.04421246988452256,
+              0.06945585008809432,
+              0.07239952260726355,
+              0.0012690498816802804
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.003259420394897461,
+              0.041748046875,
+              0.05994415283203125,
+              0.1195993423461914,
+              0.1407303810119629,
+              0.012828826904296875
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.06597995758056546,
+              0.40435791015625,
+              0.5603790283203125,
+              2.007045745849581,
+              2.000372409820528,
+              0.25690078735351196
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.16023650765419006,
+              0.4351458251476288,
+              0.6096606254577637,
+              2.2217836380004883,
+              2.6770310401916504,
+              1.2074555158615112
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 47.040348728351056,
+            "final_20s_distance_mm": 49.96127860493334,
+            "final_20s_speed_mm_s": 127.01648901973113
+          },
+          {
+            "scenario": 5,
+            "start_xy_mm": [
+              30,
+              -30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -8.839805610477924,
+              8.702416904270649
+            ],
+            "last_valid_distance_mm": 12.404604919414908,
+            "last_valid_speed_mm_s": 28.20518012590442,
+            "position_rmse_mm": 30.08600444300729,
+            "radial_overshoot_mm": 38.41996338193562,
+            "radial_crossings_hysteresis_2mm": 3,
+            "x_crossings_hysteresis_2mm": 3,
+            "y_crossings_hysteresis_2mm": 3,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0001978361568922314,
+              0.028639303025173413,
+              0.04313814689084275,
+              0.03851564826131979,
+              0.04552348612708831,
+              0.0004076824102387767
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0028243064880371094,
+              0.041748046875,
+              0.0599365234375,
+              0.1145029067993164,
+              0.13856053352355957,
+              0.005898475646972656
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.056471824645996045,
+              0.4044342041015625,
+              0.5602264404296875,
+              1.99472427368163,
+              1.9973516464233292,
+              0.11821746826171864
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.12179568409919739,
+              0.43519699573516846,
+              0.6095713973045349,
+              1.8027821779251099,
+              2.6631197929382324,
+              0.46551772952079773
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 30.08600444300729,
+            "final_20s_distance_mm": 12.404604919414908,
+            "final_20s_speed_mm_s": 28.20518012590442
+          },
+          {
+            "scenario": 6,
+            "start_xy_mm": [
+              55,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -20.958900451660156,
+              21.85586467385292
+            ],
+            "last_valid_distance_mm": 30.28125375185731,
+            "last_valid_speed_mm_s": 90.51378609040997,
+            "position_rmse_mm": 52.290176851571104,
+            "radial_overshoot_mm": 64.67949599027634,
+            "radial_crossings_hysteresis_2mm": 11,
+            "x_crossings_hysteresis_2mm": 11,
+            "y_crossings_hysteresis_2mm": 2,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0005005780894587527,
+              0.030336484687022557,
+              0.04505353757351715,
+              0.0693889126687776,
+              0.08264258048997371,
+              0.0014108786231680636
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00333404541015625,
+              0.045497894287109375,
+              0.064453125,
+              0.11975955963134766,
+              0.1407245397567749,
+              0.015608787536621094
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.07007122039794822,
+              0.4389190673828125,
+              0.6034088134765625,
+              2.0078277587890696,
+              1.9998192787170836,
+              0.31248092651367854
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.1775018721818924,
+              0.4746514558792114,
+              0.6589898467063904,
+              1.816279411315918,
+              2.675436496734619,
+              2.892591714859009
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 52.290176851571104,
+            "final_20s_distance_mm": 30.28125375185731,
+            "final_20s_speed_mm_s": 90.51378609040997
+          },
+          {
+            "scenario": 7,
+            "start_xy_mm": [
+              55,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              29.27383780479431,
+              3.8854016456753016
+            ],
+            "last_valid_distance_mm": 29.53055918484479,
+            "last_valid_speed_mm_s": 109.03452025784793,
+            "position_rmse_mm": 52.45917980047726,
+            "radial_overshoot_mm": 74.22788877516832,
+            "radial_crossings_hysteresis_2mm": 12,
+            "x_crossings_hysteresis_2mm": 10,
+            "y_crossings_hysteresis_2mm": 6,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0004393973022479194,
+              0.030192178422333772,
+              0.044847152560499225,
+              0.0711997603293148,
+              0.08216417152145819,
+              0.0010630641869441597
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.003034830093383789,
+              0.045497894287109375,
+              0.06446456909179688,
+              0.11982154846191406,
+              0.14093971252441406,
+              0.014081954956054688
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.06096839904785178,
+              0.4388427734375,
+              0.6035614013671875,
+              2.0096015930175852,
+              2.0119738578796103,
+              0.28194427490233975
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.21900933980941772,
+              0.474708616733551,
+              0.6591630578041077,
+              1.9238156080245972,
+              2.9349331855773926,
+              7.919698238372803
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 52.45917980047726,
+            "final_20s_distance_mm": 29.53055918484479,
+            "final_20s_speed_mm_s": 109.03452025784793
+          }
+        ]
+      },
+      "candidate": {
+        "checkpoint": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\rsl_rl\\so101_dynamic_balance_real_response_v2\\2026-12-16_13-16-19_real_response_fit_v2\\model_599.pt",
+        "checkpoint_sha256": "8ab8ab27c5788221dfc2b462dbd9c371c1d2a9faef3573bea4c5e0eecb7e997d",
+        "final_stable_count": 1,
+        "sampled_final_stable_count": 1,
+        "failed_count": 0,
+        "confirmed_ball_lost_count": 0,
+        "complete_20s_count": 8,
+        "rmse_20s_mm": 27.619253331567798,
+        "final_distance_mm": 15.21372371012969,
+        "final_speed_mm_s": 6.250230623640772,
+        "mean_radial_overshoot_mm": 41.26144916626941,
+        "scenarios": [
+          {
+            "scenario": 0,
+            "start_xy_mm": [
+              0,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -8.496019057929516,
+              -7.342918310314417
+            ],
+            "last_valid_distance_mm": 11.229460768204868,
+            "last_valid_speed_mm_s": 2.1858762909852043,
+            "position_rmse_mm": 26.794164533494396,
+            "radial_overshoot_mm": null,
+            "radial_crossings_hysteresis_2mm": null,
+            "x_crossings_hysteresis_2mm": 0,
+            "y_crossings_hysteresis_2mm": 2,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              3.123686487815126e-05,
+              0.028501803713112707,
+              0.04302542066506081,
+              0.023792980452590564,
+              0.02455850613481892,
+              0.00022147505552902276
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00016164779663085938,
+              0.0372467041015625,
+              0.054523468017578125,
+              0.103118896484375,
+              0.12931513786315918,
+              0.0017681121826171875
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.0029277801513671914,
+              0.3627777099609375,
+              0.5078125,
+              1.7818069458007797,
+              1.871275901794432,
+              0.035839080810546924
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.0027015511877834797,
+              0.3871195316314697,
+              0.5500509738922119,
+              1.6458057165145874,
+              2.5890307426452637,
+              0.06473607569932938
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 26.794164533494396,
+            "final_20s_distance_mm": 11.229460768204868,
+            "final_20s_speed_mm_s": 2.1858762909852043
+          },
+          {
+            "scenario": 1,
+            "start_xy_mm": [
+              35,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -10.197528637945652,
+              -10.325909592211246
+            ],
+            "last_valid_distance_mm": 14.512546269633111,
+            "last_valid_speed_mm_s": 3.2737397104146506,
+            "position_rmse_mm": 34.653263676656124,
+            "radial_overshoot_mm": 64.58672136068344,
+            "radial_crossings_hysteresis_2mm": 5,
+            "x_crossings_hysteresis_2mm": 5,
+            "y_crossings_hysteresis_2mm": 2,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0003467197866602714,
+              0.029888667335297558,
+              0.04469303718193871,
+              0.05226727726189384,
+              0.07108233857504115,
+              0.0011127457232101047
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.003281116485595703,
+              0.042484283447265625,
+              0.0608367919921875,
+              0.1196136474609375,
+              0.1407942771911621,
+              0.013548851013183594
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.07647991180420084,
+              0.41107177734375,
+              0.569000244140625,
+              2.0078849792480185,
+              1.9993972778320384,
+              0.27130126953124617
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.11992552876472473,
+              0.44294148683547974,
+              0.6196761131286621,
+              1.8875285387039185,
+              2.6974399089813232,
+              0.5224406123161316
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 34.653263676656124,
+            "final_20s_distance_mm": 14.512546269633111,
+            "final_20s_speed_mm_s": 3.2737397104146506
+          },
+          {
+            "scenario": 2,
+            "start_xy_mm": [
+              5,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -8.785245008766651,
+              -7.901088334619999
+            ],
+            "last_valid_distance_mm": 11.815571367290183,
+            "last_valid_speed_mm_s": 2.071603088132276,
+            "position_rmse_mm": 12.686632767407072,
+            "radial_overshoot_mm": 8.929750689367403,
+            "radial_crossings_hysteresis_2mm": 3,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 3,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              9.402040218813537e-05,
+              0.029612640716571263,
+              0.04448103336239278,
+              0.02547366704569373,
+              0.030582273017449712,
+              0.00022125722514111141
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0015621185302734375,
+              0.03801727294921875,
+              0.055419921875,
+              0.10208892822265625,
+              0.13730454444885254,
+              0.0023393630981445312
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.03474235534667981,
+              0.369415283203125,
+              0.5167388916015625,
+              1.7573356628417953,
+              1.9968175888061506,
+              0.048217773437500173
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.03234434500336647,
+              0.39491987228393555,
+              0.5602014064788818,
+              1.6133383512496948,
+              2.662104368209839,
+              0.04725242033600807
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 12.686632767407072,
+            "final_20s_distance_mm": 11.815571367290183,
+            "final_20s_speed_mm_s": 2.071603088132276
+          },
+          {
+            "scenario": 3,
+            "start_xy_mm": [
+              5,
+              -40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.575688254088163,
+              1.9327572081238031
+            ],
+            "last_valid_distance_mm": 6.853847564726514,
+            "last_valid_speed_mm_s": 5.548684998071726,
+            "position_rmse_mm": 12.721389222167401,
+            "radial_overshoot_mm": 7.31062942351741,
+            "radial_crossings_hysteresis_2mm": 3,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 2,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              0.00010642676365460277,
+              0.02952412482551667,
+              0.0444440925543621,
+              0.025212022741775898,
+              0.03226733598244741,
+              0.0003006065669731491
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0017864704132080078,
+              0.03802490234375,
+              0.0554046630859375,
+              0.1070871353149414,
+              0.13762879371643066,
+              0.00445556640625
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.03649711608886732,
+              0.369415283203125,
+              0.51666259765625,
+              1.8699264526367192,
+              1.9985914230346662,
+              0.08937835693359367
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.2760990560054779,
+              0.3950168192386627,
+              0.5600141286849976,
+              1.7106143236160278,
+              2.664623498916626,
+              8.103968620300293
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 12.721389222167401,
+            "final_20s_distance_mm": 6.853847564726514,
+            "final_20s_speed_mm_s": 5.548684998071726
+          },
+          {
+            "scenario": 4,
+            "start_xy_mm": [
+              30,
+              30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -7.917487993836403,
+              -6.132337264716625
+            ],
+            "last_valid_distance_mm": 10.014598167713759,
+            "last_valid_speed_mm_s": 3.9121371430748795,
+            "position_rmse_mm": 29.800731584694862,
+            "radial_overshoot_mm": 48.80722673610654,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 1,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              6.878457717641568e-05,
+              0.02852054154025455,
+              0.04308685236511401,
+              0.026187225298025783,
+              0.036460202394820874,
+              0.0003048711202221421
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00034165382385253906,
+              0.041748046875,
+              0.05994415283203125,
+              0.11419677734375,
+              0.13571619987487793,
+              0.0048351287841796875
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.01110076904296874,
+              0.40435791015625,
+              0.5603790283203125,
+              1.975173950195313,
+              1.9960832595825178,
+              0.09689331054687492
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.03644130006432533,
+              0.4351458251476288,
+              0.6096606254577637,
+              1.7906718254089355,
+              2.6612794399261475,
+              0.09766507148742676
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 29.800731584694862,
+            "final_20s_distance_mm": 10.014598167713759,
+            "final_20s_speed_mm_s": 3.9121371430748795
+          },
+          {
+            "scenario": 5,
+            "start_xy_mm": [
+              30,
+              -30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -7.64688104391098,
+              5.793424788862467
+            ],
+            "last_valid_distance_mm": 9.593672940221133,
+            "last_valid_speed_mm_s": 2.850922188201044,
+            "position_rmse_mm": 17.262956848598378,
+            "radial_overshoot_mm": 12.557689733768814,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 1,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.00010975675226820797,
+              0.029549429013508544,
+              0.044413148357038024,
+              0.02846277486143381,
+              0.04038704990498147,
+              0.0005883346094896987
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0013308525085449219,
+              0.041748046875,
+              0.0599365234375,
+              0.11453437805175781,
+              0.13629770278930664,
+              0.00957489013671875
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.025796890258789038,
+              0.4044342041015625,
+              0.5602264404296875,
+              1.9870758056640607,
+              1.998567581176756,
+              0.19172668457031233
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.08432137221097946,
+              0.43519699573516846,
+              0.6095713973045349,
+              1.7992908954620361,
+              2.6636099815368652,
+              0.28626707196235657
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 17.262956848598378,
+            "final_20s_distance_mm": 9.593672940221133,
+            "final_20s_speed_mm_s": 2.850922188201044
+          },
+          {
+            "scenario": 6,
+            "start_xy_mm": [
+              55,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -11.211934499442577,
+              12.805215083062649
+            ],
+            "last_valid_distance_mm": 17.020017877290428,
+            "last_valid_speed_mm_s": 14.35657442675488,
+            "position_rmse_mm": 41.34034204949262,
+            "radial_overshoot_mm": 64.48359787464142,
+            "radial_crossings_hysteresis_2mm": 9,
+            "x_crossings_hysteresis_2mm": 9,
+            "y_crossings_hysteresis_2mm": 1,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.00032857709503034165,
+              0.03000906142609457,
+              0.04471395086723868,
+              0.057851173824249896,
+              0.07408768250057739,
+              0.0012853472897780118
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0027637481689453125,
+              0.045497894287109375,
+              0.064453125,
+              0.11985111236572266,
+              0.14078068733215332,
+              0.016876220703125
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.05463123321533174,
+              0.4389190673828125,
+              0.6034088134765625,
+              2.008647918701179,
+              2.0023107528686594,
+              0.3378295898437452
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.18324503302574158,
+              0.4746514558792114,
+              0.6589898467063904,
+              1.8185722827911377,
+              2.6761269569396973,
+              0.556824803352356
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 41.34034204949262,
+            "final_20s_distance_mm": 17.020017877290428,
+            "final_20s_speed_mm_s": 14.35657442675488
+          },
+          {
+            "scenario": 7,
+            "start_xy_mm": [
+              55,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -31.26104176044464,
+              26.015423238277435
+            ],
+            "last_valid_distance_mm": 40.67007472595753,
+            "last_valid_speed_mm_s": 15.802307143491513,
+            "position_rmse_mm": 45.69454597003153,
+            "radial_overshoot_mm": 82.15452834580077,
+            "radial_crossings_hysteresis_2mm": 9,
+            "x_crossings_hysteresis_2mm": 9,
+            "y_crossings_hysteresis_2mm": 4,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0004924027410461927,
+              0.03054215910982773,
+              0.0453343238726018,
+              0.06426241761445058,
+              0.09923790413120796,
+              0.0013616382448344848
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.006026029586791992,
+              0.045497894287109375,
+              0.06446456909179688,
+              0.11977767944335938,
+              0.13967812061309814,
+              0.013278007507324219
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.1324272155761794,
+              0.4388427734375,
+              0.6035614013671875,
+              2.0094299316405966,
+              2.0076227188110067,
+              0.26584625244142135
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.15764641761779785,
+              0.474708616733551,
+              0.6591630578041077,
+              1.817219853401184,
+              2.7255899906158447,
+              0.4884900152683258
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 45.69454597003153,
+            "final_20s_distance_mm": 40.67007472595753,
+            "final_20s_speed_mm_s": 15.802307143491513
+          }
+        ]
+      },
+      "common_complete_scene_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "common_complete_rmse_delta_mm": -9.401174799013223
+    },
+    "response_low": {
+      "paired_checks": {
+        "seed": true,
+        "num_envs": true,
+        "seconds": true,
+        "control_dt": true,
+        "physics_dt": true,
+        "obs_delay_ms_effective": true,
+        "command_delay_ms_effective": true,
+        "deadband_deg": true,
+        "friction_scale": true,
+        "response_enabled": true,
+        "response_scale": true,
+        "response_fit_sha256": true,
+        "response_parameters": true,
+        "duration_20s": true,
+        "initial_xy_velocity": true,
+        "initial_observation_time": true,
+        "robot_material_readback": true,
+        "ball_material_readback": true
+      },
+      "paired_conditions_pass": true,
+      "baseline": {
+        "checkpoint": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\rsl_rl\\so101_dynamic_balance_robust_v1\\2026-12-16_11-55-54_delay_deadband_friction_v1\\model_599.pt",
+        "checkpoint_sha256": "f35d2b4daf36f9f6f8fa6c1fca637f449451f7c4bb1f05d8fa69ed7670bcab56",
+        "final_stable_count": 1,
+        "sampled_final_stable_count": 1,
+        "failed_count": 0,
+        "confirmed_ball_lost_count": 0,
+        "complete_20s_count": 8,
+        "rmse_20s_mm": 22.725136309270663,
+        "final_distance_mm": 9.514390080121085,
+        "final_speed_mm_s": 5.263613025055715,
+        "mean_radial_overshoot_mm": 27.5593253872617,
+        "scenarios": [
+          {
+            "scenario": 0,
+            "start_xy_mm": [
+              0,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -6.539288442581892,
+              -1.399048138409853
+            ],
+            "last_valid_distance_mm": 6.687273661879943,
+            "last_valid_speed_mm_s": 10.236072287304847,
+            "position_rmse_mm": 23.61054828609342,
+            "radial_overshoot_mm": null,
+            "radial_crossings_hysteresis_2mm": null,
+            "x_crossings_hysteresis_2mm": 0,
+            "y_crossings_hysteresis_2mm": 2,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              2.9388690112788154e-05,
+              0.028753815761413528,
+              0.04324555600673661,
+              0.023773639397875027,
+              0.01608740283933674,
+              0.000137739743104342
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0001373291015625,
+              0.03763580322265625,
+              0.05515289306640625,
+              0.10122108459472656,
+              0.0834202766418457,
+              0.0011835098266601562
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.002408027648925779,
+              0.371246337890625,
+              0.518951416015625,
+              1.7378425598144536,
+              1.077156066894516,
+              0.023937225341796854
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.0016334026586264372,
+              0.4098465144634247,
+              0.5874607563018799,
+              1.5650544166564941,
+              1.7138116359710693,
+              0.05665391683578491
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 23.61054828609342,
+            "final_20s_distance_mm": 6.687273661879943,
+            "final_20s_speed_mm_s": 10.236072287304847
+          },
+          {
+            "scenario": 1,
+            "start_xy_mm": [
+              35,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -10.626344010233879,
+              -10.98707690834999
+            ],
+            "last_valid_distance_mm": 15.285124991763432,
+            "last_valid_speed_mm_s": 4.693257889437563,
+            "position_rmse_mm": 19.68760182419453,
+            "radial_overshoot_mm": 25.597820058465004,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 3,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              3.9131264140614466e-05,
+              0.02944813782609006,
+              0.04414861961562478,
+              0.02957581476090681,
+              0.02044523880918849,
+              0.0006489526757301279
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00030112266540527344,
+              0.04291534423828125,
+              0.061492919921875,
+              0.11983585357666016,
+              0.09716510772705078,
+              0.011609077453613281
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.00739574432373043,
+              0.421295166015625,
+              0.5804443359375,
+              1.9969177246093732,
+              1.4680051803588658,
+              0.23263931274414043
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.009324047714471817,
+              0.46582433581352234,
+              0.6573589444160461,
+              1.885683298110962,
+              1.982252597808838,
+              0.5172165632247925
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 19.68760182419453,
+            "final_20s_distance_mm": 15.285124991763432,
+            "final_20s_speed_mm_s": 4.693257889437563
+          },
+          {
+            "scenario": 2,
+            "start_xy_mm": [
+              5,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -11.285267770290375,
+              -11.953037232160568
+            ],
+            "last_valid_distance_mm": 16.4387459290717,
+            "last_valid_speed_mm_s": 1.065863362631539,
+            "position_rmse_mm": 13.65041141593159,
+            "radial_overshoot_mm": 13.26049959766382,
+            "radial_crossings_hysteresis_2mm": 3,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 3,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.00010235828785354212,
+              0.029736620261564244,
+              0.04457556158764206,
+              0.026909147182279384,
+              0.02748493317412048,
+              0.00023825128885085454
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0014574527740478516,
+              0.03839874267578125,
+              0.056079864501953125,
+              0.10475826263427734,
+              0.11857986450195312,
+              0.0031585693359375
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.028147697448730444,
+              0.3786468505859375,
+              0.52764892578125,
+              1.7992782592773502,
+              1.9937515258789134,
+              0.06528854370117153
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.01943686045706272,
+              0.4176674485206604,
+              0.5976477861404419,
+              1.6556202173233032,
+              2.2886850833892822,
+              0.09719931334257126
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 13.65041141593159,
+            "final_20s_distance_mm": 16.4387459290717,
+            "final_20s_speed_mm_s": 1.065863362631539
+          },
+          {
+            "scenario": 3,
+            "start_xy_mm": [
+              5,
+              -40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -6.572824437171221,
+              1.9132507732138038
+            ],
+            "last_valid_distance_mm": 6.845622659998022,
+            "last_valid_speed_mm_s": 5.42175845034711,
+            "position_rmse_mm": 22.237480380243117,
+            "radial_overshoot_mm": 5.707018884310675,
+            "radial_crossings_hysteresis_2mm": 3,
+            "x_crossings_hysteresis_2mm": 3,
+            "y_crossings_hysteresis_2mm": 2,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.00012764894821987882,
+              0.029253524638379266,
+              0.0438960687972169,
+              0.03330827928902429,
+              0.033322113050690556,
+              0.00041367075671998647
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0019176006317138672,
+              0.03839874267578125,
+              0.056072235107421875,
+              0.11759471893310547,
+              0.1190948486328125,
+              0.00615692138671875
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.039205551147461076,
+              0.3786468505859375,
+              0.5274200439453125,
+              1.996898651123054,
+              1.9947814941406254,
+              0.12357711791992232
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.05292694270610809,
+              0.41776466369628906,
+              0.5974606871604919,
+              1.8839858770370483,
+              2.2930920124053955,
+              0.12542256712913513
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 22.237480380243117,
+            "final_20s_distance_mm": 6.845622659998022,
+            "final_20s_speed_mm_s": 5.42175845034711
+          },
+          {
+            "scenario": 4,
+            "start_xy_mm": [
+              30,
+              30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -6.475518457591534,
+              -0.6092566763982177
+            ],
+            "last_valid_distance_mm": 6.504116618907171,
+            "last_valid_speed_mm_s": 4.283893713165046,
+            "position_rmse_mm": 22.92804706084304,
+            "radial_overshoot_mm": 34.497644633521205,
+            "radial_crossings_hysteresis_2mm": 3,
+            "x_crossings_hysteresis_2mm": 3,
+            "y_crossings_hysteresis_2mm": 3,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.00013027805902318706,
+              0.02925037626783399,
+              0.04389931704697222,
+              0.03624407488428914,
+              0.031059359090632482,
+              0.0003821479847277585
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0016529560089111328,
+              0.042156219482421875,
+              0.060596466064453125,
+              0.11910724639892578,
+              0.11837875843048096,
+              0.0057544708251953125
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.02315521240234373,
+              0.41351318359375,
+              0.571441650390625,
+              1.9950866699218643,
+              1.9974040985107493,
+              0.11631011962890615
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.11012541502714157,
+              0.458004891872406,
+              0.647301971912384,
+              1.8822746276855469,
+              2.2919185161590576,
+              4.133333206176758
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 22.92804706084304,
+            "final_20s_distance_mm": 6.504116618907171,
+            "final_20s_speed_mm_s": 4.283893713165046
+          },
+          {
+            "scenario": 5,
+            "start_xy_mm": [
+              30,
+              -30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -8.320089429616928,
+              7.389823906123638
+            ],
+            "last_valid_distance_mm": 11.128044998127018,
+            "last_valid_speed_mm_s": 3.287623683180343,
+            "position_rmse_mm": 23.007077848156175,
+            "radial_overshoot_mm": 11.108586251555128,
+            "radial_crossings_hysteresis_2mm": 3,
+            "x_crossings_hysteresis_2mm": 3,
+            "y_crossings_hysteresis_2mm": 3,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.00018971598668159485,
+              0.02942693126953003,
+              0.04412844850066225,
+              0.034530677928827753,
+              0.039194120539022666,
+              0.00041844909954927783
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.002241849899291992,
+              0.042163848876953125,
+              0.060588836669921875,
+              0.11910152435302734,
+              0.12106966972351074,
+              0.005802154541015625
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.051512718200683316,
+              0.413665771484375,
+              0.571441650390625,
+              1.9915390014648442,
+              1.997961997985847,
+              0.11732101440429676
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.15420445799827576,
+              0.45805585384368896,
+              0.6472127437591553,
+              1.8818719387054443,
+              2.293121814727783,
+              1.813036561012268
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 23.007077848156175,
+            "final_20s_distance_mm": 11.128044998127018,
+            "final_20s_speed_mm_s": 3.287623683180343
+          },
+          {
+            "scenario": 6,
+            "start_xy_mm": [
+              55,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -6.478066090494394,
+              0.8988177287392318
+            ],
+            "last_valid_distance_mm": 6.540123361398414,
+            "last_valid_speed_mm_s": 5.6319063904583775,
+            "position_rmse_mm": 23.3222452722212,
+            "radial_overshoot_mm": 25.750894099473953,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 1,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              6.360526456315885e-05,
+              0.02954350401103608,
+              0.0442230845523904,
+              0.03118746722206645,
+              0.02124457098275476,
+              0.0007824747042276547
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0008046627044677734,
+              0.045871734619140625,
+              0.06511688232421875,
+              0.12237739562988281,
+              0.1091456413269043,
+              0.014131546020507812
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.018839836120605535,
+              0.44830322265625,
+              0.615081787109375,
+              2.0011329650878933,
+              1.8086576461791977,
+              0.2838706970214841
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.013883138075470924,
+              0.4976348876953125,
+              0.6968482732772827,
+              1.8888294696807861,
+              2.1814420223236084,
+              0.45320841670036316
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 23.3222452722212,
+            "final_20s_distance_mm": 6.540123361398414,
+            "final_20s_speed_mm_s": 5.6319063904583775
+          },
+          {
+            "scenario": 7,
+            "start_xy_mm": [
+              55,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.538968998938799,
+              -1.3947742991149426
+            ],
+            "last_valid_distance_mm": 6.686068419822988,
+            "last_valid_speed_mm_s": 7.488528423920899,
+            "position_rmse_mm": 33.357678386482235,
+            "radial_overshoot_mm": 76.99281418584212,
+            "radial_crossings_hysteresis_2mm": 5,
+            "x_crossings_hysteresis_2mm": 5,
+            "y_crossings_hysteresis_2mm": 4,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              0.00027703124872755294,
+              0.02935158689028051,
+              0.04402815419487783,
+              0.05438262970883863,
+              0.05164819841537934,
+              0.0008503760137191744
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.002987384796142578,
+              0.045864105224609375,
+              0.06512451171875,
+              0.1223602294921875,
+              0.1213829517364502,
+              0.011877059936523438
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.05767822265625021,
+              0.44830322265625,
+              0.6153106689453125,
+              2.0037269592285227,
+              1.9979548454284561,
+              0.23794174194336445
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.159743070602417,
+              0.4976918697357178,
+              0.6970221996307373,
+              1.890821099281311,
+              2.2944834232330322,
+              5.3547797203063965
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 33.357678386482235,
+            "final_20s_distance_mm": 6.686068419822988,
+            "final_20s_speed_mm_s": 7.488528423920899
+          }
+        ]
+      },
+      "candidate": {
+        "checkpoint": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\rsl_rl\\so101_dynamic_balance_real_response_v2\\2026-12-16_13-16-19_real_response_fit_v2\\model_599.pt",
+        "checkpoint_sha256": "8ab8ab27c5788221dfc2b462dbd9c371c1d2a9faef3573bea4c5e0eecb7e997d",
+        "final_stable_count": 7,
+        "sampled_final_stable_count": 7,
+        "failed_count": 0,
+        "confirmed_ball_lost_count": 0,
+        "complete_20s_count": 8,
+        "rmse_20s_mm": 16.618625296849316,
+        "final_distance_mm": 7.313914800110332,
+        "final_speed_mm_s": 2.57947355332966,
+        "mean_radial_overshoot_mm": 15.212356872044753,
+        "scenarios": [
+          {
+            "scenario": 0,
+            "start_xy_mm": [
+              0,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -7.596232462674379,
+              5.6639621034264565
+            ],
+            "last_valid_distance_mm": 9.475400484203247,
+            "last_valid_speed_mm_s": 1.3997404891633145,
+            "position_rmse_mm": 8.142867000869696,
+            "radial_overshoot_mm": null,
+            "radial_crossings_hysteresis_2mm": null,
+            "x_crossings_hysteresis_2mm": 0,
+            "y_crossings_hysteresis_2mm": 1,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              2.471243363083548e-05,
+              0.029651478224405583,
+              0.0445456300575826,
+              0.02452142669121715,
+              0.01814988748229775,
+              0.00024726551186149534
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00010228157043457031,
+              0.03763580322265625,
+              0.05515289306640625,
+              0.10148048400878906,
+              0.09396672248840332,
+              0.0020589828491210938
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.0020980834960937526,
+              0.371246337890625,
+              0.518951416015625,
+              1.748142242431641,
+              1.401519775390605,
+              0.041542053222656306
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.0018537720898166299,
+              0.4098465144634247,
+              0.5874607563018799,
+              1.6130690574645996,
+              1.8959804773330688,
+              0.041501227766275406
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 8.142867000869696,
+            "final_20s_distance_mm": 9.475400484203247,
+            "final_20s_speed_mm_s": 1.3997404891633145
+          },
+          {
+            "scenario": 1,
+            "start_xy_mm": [
+              35,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.661133375018835,
+              -2.253160113468766
+            ],
+            "last_valid_distance_mm": 7.031886541797756,
+            "last_valid_speed_mm_s": 3.4979889555877643,
+            "position_rmse_mm": 11.815254433297529,
+            "radial_overshoot_mm": 10.88649220764637,
+            "radial_crossings_hysteresis_2mm": 3,
+            "x_crossings_hysteresis_2mm": 3,
+            "y_crossings_hysteresis_2mm": 2,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              4.9839644730620896e-05,
+              0.030056453486684186,
+              0.044800651294861195,
+              0.02898712311030817,
+              0.03005016049955582,
+              0.0004413889484855742
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00024199485778808594,
+              0.04291534423828125,
+              0.061492919921875,
+              0.1197509765625,
+              0.11456751823425293,
+              0.006886482238769531
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.006189346313476584,
+              0.421295166015625,
+              0.5804443359375,
+              1.9914245605468754,
+              1.9981479644775462,
+              0.13980865478515614
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.004789220634847879,
+              0.46582433581352234,
+              0.6573589444160461,
+              1.881994366645813,
+              2.2917377948760986,
+              0.1386963129043579
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 11.815254433297529,
+            "final_20s_distance_mm": 7.031886541797756,
+            "final_20s_speed_mm_s": 3.4979889555877643
+          },
+          {
+            "scenario": 2,
+            "start_xy_mm": [
+              5,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.782828364521265,
+              3.1072264537215233
+            ],
+            "last_valid_distance_mm": 7.460671340922414,
+            "last_valid_speed_mm_s": 0.4692884820515414,
+            "position_rmse_mm": 23.339489415398326,
+            "radial_overshoot_mm": 10.993729340305169,
+            "radial_crossings_hysteresis_2mm": 2,
+            "x_crossings_hysteresis_2mm": 5,
+            "y_crossings_hysteresis_2mm": 2,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              0.00015632435721870465,
+              0.02931140329199356,
+              0.0439480896265152,
+              0.03986582523808455,
+              0.04677638998074522,
+              0.00045722496103388355
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0018720626831054688,
+              0.03839874267578125,
+              0.056079864501953125,
+              0.11739444732666016,
+              0.11888861656188965,
+              0.0073413848876953125
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.04581451416015601,
+              0.3786468505859375,
+              0.52764892578125,
+              1.995677947998054,
+              1.997771263122548,
+              0.1480674743652349
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.021553287282586098,
+              0.4176674485206604,
+              0.5976477861404419,
+              1.8826415538787842,
+              2.2922024726867676,
+              0.14882110059261322
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 23.339489415398326,
+            "final_20s_distance_mm": 7.460671340922414,
+            "final_20s_speed_mm_s": 0.4692884820515414
+          },
+          {
+            "scenario": 3,
+            "start_xy_mm": [
+              5,
+              -40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.479175295680761,
+              0.9173891157843173
+            ],
+            "last_valid_distance_mm": 6.543799760224896,
+            "last_valid_speed_mm_s": 4.530008859258161,
+            "position_rmse_mm": 11.853764514397664,
+            "radial_overshoot_mm": 10.482815086571572,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 2,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              0.00012298380025350911,
+              0.029982775336146995,
+              0.04460637758007884,
+              0.026578669339940127,
+              0.030788877543045226,
+              0.00036442387677108873
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.001977682113647461,
+              0.03839874267578125,
+              0.056072235107421875,
+              0.10849761962890625,
+              0.11916804313659668,
+              0.005181312561035156
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.04421710968017574,
+              0.3786468505859375,
+              0.5274200439453125,
+              1.8539619445800766,
+              2.000212669372557,
+              0.10555267333984365
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.025141486898064613,
+              0.41776466369628906,
+              0.5974606871604919,
+              1.8019875288009644,
+              2.6458492279052734,
+              15.091827392578125
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 11.853764514397664,
+            "final_20s_distance_mm": 6.543799760224896,
+            "final_20s_speed_mm_s": 4.530008859258161
+          },
+          {
+            "scenario": 4,
+            "start_xy_mm": [
+              30,
+              30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.470021791756153,
+              -0.49083185149356723
+            ],
+            "last_valid_distance_mm": 6.488612940547472,
+            "last_valid_speed_mm_s": 0.13412181721911628,
+            "position_rmse_mm": 11.755878754172961,
+            "radial_overshoot_mm": 8.572020320775483,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 3,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              7.743698364662876e-05,
+              0.02993663457929727,
+              0.04474088099466819,
+              0.028073837367092812,
+              0.03455030808299764,
+              0.0005186700683052894
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0008141994476318359,
+              0.042156219482421875,
+              0.060596466064453125,
+              0.11882591247558594,
+              0.11732029914855957,
+              0.008882522583007812
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.015597343444824205,
+              0.41351318359375,
+              0.571441650390625,
+              1.9813156127929692,
+              1.9977235794067454,
+              0.17971038818359358
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.06321967393159866,
+              0.458004891872406,
+              0.647301971912384,
+              1.874849796295166,
+              2.30029034614563,
+              15.382976531982422
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 11.755878754172961,
+            "final_20s_distance_mm": 6.488612940547472,
+            "final_20s_speed_mm_s": 0.13412181721911628
+          },
+          {
+            "scenario": 5,
+            "start_xy_mm": [
+              30,
+              -30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.570873316377401,
+              -1.6581200761720538
+            ],
+            "last_valid_distance_mm": 6.776853128619903,
+            "last_valid_speed_mm_s": 2.402235956082539,
+            "position_rmse_mm": 15.891261317424275,
+            "radial_overshoot_mm": 3.8318324281118072,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 0,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              0.00013768811607075445,
+              0.029637723176898275,
+              0.04448949000762436,
+              0.030699149718661417,
+              0.0369608362993679,
+              0.000471307277580786
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0021202564239501953,
+              0.042163848876953125,
+              0.060588836669921875,
+              0.11913299560546875,
+              0.11783504486083984,
+              0.007803916931152344
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.04269599914550778,
+              0.413665771484375,
+              0.571441650390625,
+              1.9914436340332036,
+              1.9992446899414045,
+              0.1572608947753905
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.15631231665611267,
+              0.45805585384368896,
+              0.6472127437591553,
+              1.8824018239974976,
+              2.293860673904419,
+              5.5347394943237305
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 15.891261317424275,
+            "final_20s_distance_mm": 6.776853128619903,
+            "final_20s_speed_mm_s": 2.402235956082539
+          },
+          {
+            "scenario": 6,
+            "start_xy_mm": [
+              55,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -7.096368819475174,
+              -4.044462461024523
+            ],
+            "last_valid_distance_mm": 8.167994063456218,
+            "last_valid_speed_mm_s": 4.721732749746269,
+            "position_rmse_mm": 22.822562542667495,
+            "radial_overshoot_mm": 37.000931799411774,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 0,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              9.405612870012096e-05,
+              0.029543976820062302,
+              0.04432903208989488,
+              0.035396492564351345,
+              0.03304376901838897,
+              0.0007788095296848326
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0011768341064453125,
+              0.045871734619140625,
+              0.06511688232421875,
+              0.12237739562988281,
+              0.11734867095947266,
+              0.014119148254394531
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.030050277709961045,
+              0.44830322265625,
+              0.615081787109375,
+              2.0011329650878933,
+              1.99782848358155,
+              0.2836227416992185
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.023401228711009026,
+              0.4976348876953125,
+              0.6968482732772827,
+              1.8888294696807861,
+              2.2921864986419678,
+              0.4533971846103668
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 22.822562542667495,
+            "final_20s_distance_mm": 8.167994063456218,
+            "final_20s_speed_mm_s": 4.721732749746269
+          },
+          {
+            "scenario": 7,
+            "start_xy_mm": [
+              55,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.497195456176996,
+              -0.948747736401856
+            ],
+            "last_valid_distance_mm": 6.566100141110753,
+            "last_valid_speed_mm_s": 3.480671117528574,
+            "position_rmse_mm": 27.327924396566583,
+            "radial_overshoot_mm": 24.7186769214911,
+            "radial_crossings_hysteresis_2mm": 7,
+            "x_crossings_hysteresis_2mm": 5,
+            "y_crossings_hysteresis_2mm": 3,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              0.0002931260256296864,
+              0.030323591053720133,
+              0.045275146852765624,
+              0.042967824314867356,
+              0.050724831022238216,
+              0.0009554419348732745
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.003490924835205078,
+              0.045864105224609375,
+              0.06512451171875,
+              0.12408733367919922,
+              0.122314453125,
+              0.012709617614746094
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.048832893371582205,
+              0.44830322265625,
+              0.6153106689453125,
+              2.0085525512695384,
+              2.003746032714851,
+              0.255451202392579
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.2910160720348358,
+              0.4976918697357178,
+              0.6970221996307373,
+              1.9180552959442139,
+              2.3092055320739746,
+              4.847660541534424
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 27.327924396566583,
+            "final_20s_distance_mm": 6.566100141110753,
+            "final_20s_speed_mm_s": 3.480671117528574
+          }
+        ]
+      },
+      "common_complete_scene_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "common_complete_rmse_delta_mm": -6.106511012421347
+    },
+    "response_high": {
+      "paired_checks": {
+        "seed": true,
+        "num_envs": true,
+        "seconds": true,
+        "control_dt": true,
+        "physics_dt": true,
+        "obs_delay_ms_effective": true,
+        "command_delay_ms_effective": true,
+        "deadband_deg": true,
+        "friction_scale": true,
+        "response_enabled": true,
+        "response_scale": true,
+        "response_fit_sha256": true,
+        "response_parameters": true,
+        "duration_20s": true,
+        "initial_xy_velocity": true,
+        "initial_observation_time": true,
+        "robot_material_readback": true,
+        "ball_material_readback": true
+      },
+      "paired_conditions_pass": true,
+      "baseline": {
+        "checkpoint": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\rsl_rl\\so101_dynamic_balance_robust_v1\\2026-12-16_11-55-54_delay_deadband_friction_v1\\model_599.pt",
+        "checkpoint_sha256": "f35d2b4daf36f9f6f8fa6c1fca637f449451f7c4bb1f05d8fa69ed7670bcab56",
+        "final_stable_count": 0,
+        "sampled_final_stable_count": 0,
+        "failed_count": 0,
+        "confirmed_ball_lost_count": 0,
+        "complete_20s_count": 8,
+        "rmse_20s_mm": 42.99751523320311,
+        "final_distance_mm": 38.05995693870767,
+        "final_speed_mm_s": 47.875134014981555,
+        "mean_radial_overshoot_mm": 51.26856135494968,
+        "scenarios": [
+          {
+            "scenario": 0,
+            "start_xy_mm": [
+              0,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -37.22362965345383,
+              -28.44375930726528
+            ],
+            "last_valid_distance_mm": 46.84704951335919,
+            "last_valid_speed_mm_s": 18.20215207803429,
+            "position_rmse_mm": 30.803757434807746,
+            "radial_overshoot_mm": null,
+            "radial_crossings_hysteresis_2mm": null,
+            "x_crossings_hysteresis_2mm": 0,
+            "y_crossings_hysteresis_2mm": 2,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              4.50183697867763e-05,
+              0.028081901222921916,
+              0.042512420176898005,
+              0.029666368025657017,
+              0.014909021226011062,
+              0.00018836929132738423
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00017786026000976562,
+              0.036876678466796875,
+              0.054035186767578125,
+              0.10187435150146484,
+              0.05552363395690918,
+              0.0013322830200195312
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.0028038024902343724,
+              0.3546142578125,
+              0.49591064453125,
+              1.6659164428710922,
+              1.8967008590698646,
+              0.02714157104492185
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.009165463969111443,
+              0.3871195316314697,
+              0.5500509738922119,
+              1.6118454933166504,
+              1.1253947019577026,
+              0.40018799901008606
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 30.803757434807746,
+            "final_20s_distance_mm": 46.84704951335919,
+            "final_20s_speed_mm_s": 18.20215207803429
+          },
+          {
+            "scenario": 1,
+            "start_xy_mm": [
+              35,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -40.65161198377609,
+              29.93924170732498
+            ],
+            "last_valid_distance_mm": 50.48674827010664,
+            "last_valid_speed_mm_s": 52.82962503059599,
+            "position_rmse_mm": 49.45242270135224,
+            "radial_overshoot_mm": 64.79109823703766,
+            "radial_crossings_hysteresis_2mm": 9,
+            "x_crossings_hysteresis_2mm": 9,
+            "y_crossings_hysteresis_2mm": 3,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.00045579911181855583,
+              0.02935480163547712,
+              0.043915871286555296,
+              0.06850559402007333,
+              0.03445352258274151,
+              0.0012719240128959532
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00401759147644043,
+              0.042224884033203125,
+              0.0603790283203125,
+              0.12275981903076172,
+              0.06788551807403564,
+              0.013995170593261719
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.08208274841308623,
+              0.403289794921875,
+              0.55694580078125,
+              2.0057678222656676,
+              2.0029449462890696,
+              0.2802276611328185
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.1418243646621704,
+              0.44294148683547974,
+              0.6196761131286621,
+              1.8775336742401123,
+              1.2926923036575317,
+              0.5967232584953308
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 49.45242270135224,
+            "final_20s_distance_mm": 50.48674827010664,
+            "final_20s_speed_mm_s": 52.82962503059599
+          },
+          {
+            "scenario": 2,
+            "start_xy_mm": [
+              5,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -20.53157426416874,
+              -20.28835192322731
+            ],
+            "last_valid_distance_mm": 28.864558987204315,
+            "last_valid_speed_mm_s": 34.39628864308861,
+            "position_rmse_mm": 33.49037879515326,
+            "radial_overshoot_mm": 35.8154150121373,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 1,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.00011675045793795147,
+              0.02797482192423512,
+              0.042368321302156536,
+              0.026664495148070927,
+              0.015851074024285747,
+              0.00021539038988940983
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0019714832305908203,
+              0.03762054443359375,
+              0.054943084716796875,
+              0.10249614715576172,
+              0.06374454498291016,
+              0.00273895263671875
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.0424098968505859,
+              0.3609466552734375,
+              0.5048370361328125,
+              1.666030883789061,
+              1.9931507110595685,
+              0.0549697875976562
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.027916952967643738,
+              0.39491987228393555,
+              0.5602014064788818,
+              1.6119986772537231,
+              1.1833728551864624,
+              0.12261512875556946
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 33.49037879515326,
+            "final_20s_distance_mm": 28.864558987204315,
+            "final_20s_speed_mm_s": 34.39628864308861
+          },
+          {
+            "scenario": 3,
+            "start_xy_mm": [
+              5,
+              -40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -40.38360342383385,
+              -29.63264472782612
+            ],
+            "last_valid_distance_mm": 50.089211004557114,
+            "last_valid_speed_mm_s": 10.76612801540471,
+            "position_rmse_mm": 33.3181685071285,
+            "radial_overshoot_mm": 33.657894456755876,
+            "radial_crossings_hysteresis_2mm": 2,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 2,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0001516550577583838,
+              0.02798648274746564,
+              0.042389243439967694,
+              0.02954669424474076,
+              0.018157558678756503,
+              0.0002120123001326609
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.002621889114379883,
+              0.03762054443359375,
+              0.054931640625,
+              0.10710334777832031,
+              0.06411051750183105,
+              0.0026731491088867188
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.0563430786132812,
+              0.3609466552734375,
+              0.5046844482421875,
+              1.784896850585938,
+              1.9986963272094753,
+              0.053768157958984326
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.023303985595703125,
+              0.3950168192386627,
+              0.5600141286849976,
+              1.7036796808242798,
+              1.186551809310913,
+              0.11395137012004852
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 33.3181685071285,
+            "final_20s_distance_mm": 50.089211004557114,
+            "final_20s_speed_mm_s": 10.76612801540471
+          },
+          {
+            "scenario": 4,
+            "start_xy_mm": [
+              30,
+              30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -54.59754168987274,
+              34.580048173666
+            ],
+            "last_valid_distance_mm": 64.62717145497281,
+            "last_valid_speed_mm_s": 37.93101893088297,
+            "position_rmse_mm": 50.28649916380945,
+            "radial_overshoot_mm": 19.109325797100684,
+            "radial_crossings_hysteresis_2mm": 13,
+            "x_crossings_hysteresis_2mm": 9,
+            "y_crossings_hysteresis_2mm": 2,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0003861915433753888,
+              0.029466058666421276,
+              0.04404306846583113,
+              0.0704088575761203,
+              0.0334419964036385,
+              0.001395743767430766
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.002918720245361328,
+              0.04302978515625,
+              0.059474945068359375,
+              0.1227865219116211,
+              0.06716692447662354,
+              0.014828681945800781
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.06706237792968654,
+              0.3958892822265625,
+              0.5480194091796875,
+              2.0038604736328196,
+              1.9996166229247763,
+              0.2968978881836001
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.13472561538219452,
+              0.4351458251476288,
+              0.6096606254577637,
+              1.947683334350586,
+              1.2715131044387817,
+              0.489454984664917
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 50.28649916380945,
+            "final_20s_distance_mm": 64.62717145497281,
+            "final_20s_speed_mm_s": 37.93101893088297
+          },
+          {
+            "scenario": 5,
+            "start_xy_mm": [
+              30,
+              -30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -16.932286322116852,
+              18.66994798183441
+            ],
+            "last_valid_distance_mm": 25.204548750940734,
+            "last_valid_speed_mm_s": 68.49375849706347,
+            "position_rmse_mm": 51.738887938387776,
+            "radial_overshoot_mm": 87.11950096882977,
+            "radial_crossings_hysteresis_2mm": 9,
+            "x_crossings_hysteresis_2mm": 9,
+            "y_crossings_hysteresis_2mm": 5,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0004820928919711054,
+              0.029778575612413448,
+              0.044390933681270915,
+              0.06764761245232785,
+              0.039853945384794136,
+              0.0010884693502491811
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.003654956817626953,
+              0.041828155517578125,
+              0.059467315673828125,
+              0.12296104431152344,
+              0.06701135635375977,
+              0.014918327331542969
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.0766706466674821,
+              0.3958892822265625,
+              0.5480194091796875,
+              2.004909515380831,
+              2.0066332817077353,
+              0.2986335754394595
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.20520733296871185,
+              0.43519699573516846,
+              0.6095713973045349,
+              1.8748137950897217,
+              1.6748124361038208,
+              25.697967529296875
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 51.738887938387776,
+            "final_20s_distance_mm": 25.204548750940734,
+            "final_20s_speed_mm_s": 68.49375849706347
+          },
+          {
+            "scenario": 6,
+            "start_xy_mm": [
+              55,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              29.863465577363968,
+              7.735767867416143
+            ],
+            "last_valid_distance_mm": 30.84912771520373,
+            "last_valid_speed_mm_s": 145.44299592058266,
+            "position_rmse_mm": 49.714092720756824,
+            "radial_overshoot_mm": 64.67964500188828,
+            "radial_crossings_hysteresis_2mm": 10,
+            "x_crossings_hysteresis_2mm": 10,
+            "y_crossings_hysteresis_2mm": 5,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0004468380409040863,
+              0.02944172021461494,
+              0.04403334473015352,
+              0.0665866909234752,
+              0.034914433098485465,
+              0.001221728585208972
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0024871826171875,
+              0.045093536376953125,
+              0.06397247314453125,
+              0.12266254425048828,
+              0.06717419624328613,
+              0.013543128967285156
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.05182266235351581,
+              0.4302215576171875,
+              0.5913543701171875,
+              2.0044898986816477,
+              2.0013070106506774,
+              0.27114868164062594
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.12645821273326874,
+              0.5000854730606079,
+              0.6589898467063904,
+              1.8803480863571167,
+              1.202846646308899,
+              0.8145888447761536
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 49.714092720756824,
+            "final_20s_distance_mm": 30.84912771520373,
+            "final_20s_speed_mm_s": 145.44299592058266
+          },
+          {
+            "scenario": 7,
+            "start_xy_mm": [
+              55,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -6.836696062237024,
+              -3.110998310148716
+            ],
+            "last_valid_distance_mm": 7.5112398133168,
+            "last_valid_speed_mm_s": 14.939105004199783,
+            "position_rmse_mm": 45.175914604229085,
+            "radial_overshoot_mm": 53.707050010898215,
+            "radial_crossings_hysteresis_2mm": 5,
+            "x_crossings_hysteresis_2mm": 3,
+            "y_crossings_hysteresis_2mm": 3,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.00043425200712337274,
+              0.028727562763805014,
+              0.043217166154364,
+              0.04981913638935327,
+              0.029364451580097026,
+              0.0010680505794728483
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0059359073638916016,
+              0.045093536376953125,
+              0.06397628784179688,
+              0.12275886535644531,
+              0.06715273857116699,
+              0.01648235321044922
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.12221336364746137,
+              0.4302978515625,
+              0.5913543701171875,
+              2.0088386535644602,
+              2.002956867217989,
+              0.32989501953125117
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.1649060696363449,
+              0.474708616733551,
+              0.6591630578041077,
+              2.230839252471924,
+              2.9538733959198,
+              1.0951741933822632
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 45.175914604229085,
+            "final_20s_distance_mm": 7.5112398133168,
+            "final_20s_speed_mm_s": 14.939105004199783
+          }
+        ]
+      },
+      "candidate": {
+        "checkpoint": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\rsl_rl\\so101_dynamic_balance_real_response_v2\\2026-12-16_13-16-19_real_response_fit_v2\\model_599.pt",
+        "checkpoint_sha256": "8ab8ab27c5788221dfc2b462dbd9c371c1d2a9faef3573bea4c5e0eecb7e997d",
+        "final_stable_count": 2,
+        "sampled_final_stable_count": 2,
+        "failed_count": 0,
+        "confirmed_ball_lost_count": 0,
+        "complete_20s_count": 8,
+        "rmse_20s_mm": 32.5899961459625,
+        "final_distance_mm": 17.16030323857743,
+        "final_speed_mm_s": 9.02646817540236,
+        "mean_radial_overshoot_mm": 46.367836069158166,
+        "scenarios": [
+          {
+            "scenario": 0,
+            "start_xy_mm": [
+              0,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -7.693017367273569,
+              5.909560713917017
+            ],
+            "last_valid_distance_mm": 9.700795021267286,
+            "last_valid_speed_mm_s": 5.886256784209223,
+            "position_rmse_mm": 24.602033839013192,
+            "radial_overshoot_mm": null,
+            "radial_crossings_hysteresis_2mm": null,
+            "x_crossings_hysteresis_2mm": 0,
+            "y_crossings_hysteresis_2mm": 1,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              3.0975482733645464e-05,
+              0.02875699212901523,
+              0.04329095762280465,
+              0.024487588453112417,
+              0.013063608648616292,
+              0.0002035346664325274
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00015497207641601562,
+              0.036876678466796875,
+              0.054035186767578125,
+              0.10187435150146484,
+              0.05884742736816406,
+              0.0013322830200195312
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.0028038024902343724,
+              0.3546142578125,
+              0.49591064453125,
+              1.6659164428710922,
+              1.9705629348754954,
+              0.02714157104492185
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.0017769037513062358,
+              0.3871195316314697,
+              0.5500509738922119,
+              1.6118454933166504,
+              1.1693599224090576,
+              0.047419846057891846
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 24.602033839013192,
+            "final_20s_distance_mm": 9.700795021267286,
+            "final_20s_speed_mm_s": 5.886256784209223
+          },
+          {
+            "scenario": 1,
+            "start_xy_mm": [
+              35,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -22.0223069190979,
+              21.287204697728157
+            ],
+            "last_valid_distance_mm": 30.628860342525428,
+            "last_valid_speed_mm_s": 16.383383752923734,
+            "position_rmse_mm": 35.117032214347184,
+            "radial_overshoot_mm": 64.67974185943604,
+            "radial_crossings_hysteresis_2mm": 3,
+            "x_crossings_hysteresis_2mm": 3,
+            "y_crossings_hysteresis_2mm": 1,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.00020276454714131972,
+              0.029191825523002382,
+              0.04381852008052405,
+              0.046335878494588596,
+              0.027923202713938923,
+              0.0005224272798976918
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.001867532730102539,
+              0.0423431396484375,
+              0.0603790283203125,
+              0.12195205688476562,
+              0.06479024887084961,
+              0.00665283203125
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.04347324371337906,
+              0.403289794921875,
+              0.55694580078125,
+              2.0028495788573935,
+              1.9987392425537003,
+              0.13332366943359364
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.06357540190219879,
+              0.44294148683547974,
+              0.6196761131286621,
+              1.8729418516159058,
+              1.1902841329574585,
+              0.5038650631904602
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 35.117032214347184,
+            "final_20s_distance_mm": 30.628860342525428,
+            "final_20s_speed_mm_s": 16.383383752923734
+          },
+          {
+            "scenario": 2,
+            "start_xy_mm": [
+              5,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -19.094251096248627,
+              -19.481906667351723
+            ],
+            "last_valid_distance_mm": 27.27884001056488,
+            "last_valid_speed_mm_s": 11.803222219358078,
+            "position_rmse_mm": 25.341450628530595,
+            "radial_overshoot_mm": 35.9924322643632,
+            "radial_crossings_hysteresis_2mm": 3,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 3,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0001272798064630955,
+              0.028833683094683465,
+              0.043426925176539274,
+              0.024825073767319284,
+              0.02286734324356875,
+              0.00031356393853072004
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0019109249114990234,
+              0.03762054443359375,
+              0.054943084716796875,
+              0.10249614715576172,
+              0.06382989883422852,
+              0.0039043426513671875
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.043687820434570465,
+              0.3609466552734375,
+              0.5048370361328125,
+              1.666030883789061,
+              2.0004606246948224,
+              0.0784492492675784
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.05918663740158081,
+              0.39491987228393555,
+              0.5602014064788818,
+              1.6119986772537231,
+              1.187962293624878,
+              0.5695518851280212
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 25.341450628530595,
+            "final_20s_distance_mm": 27.27884001056488,
+            "final_20s_speed_mm_s": 11.803222219358078
+          },
+          {
+            "scenario": 3,
+            "start_xy_mm": [
+              5,
+              -40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -15.659105032682419,
+              -17.26018823683262
+            ],
+            "last_valid_distance_mm": 23.304970894542542,
+            "last_valid_speed_mm_s": 25.072356321909485,
+            "position_rmse_mm": 34.283848509522684,
+            "radial_overshoot_mm": 0.0,
+            "radial_crossings_hysteresis_2mm": 0,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 0,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.00014663753629735085,
+              0.02789554177838907,
+              0.04230954464173818,
+              0.024964254392001322,
+              0.017654417580305067,
+              0.0002660007740354201
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.002279996871948242,
+              0.03762054443359375,
+              0.054931640625,
+              0.10710334777832031,
+              0.06411051750183105,
+              0.0039539337158203125
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.051245689392090024,
+              0.3609466552734375,
+              0.5046844482421875,
+              1.784896850585938,
+              2.001109123229983,
+              0.07940292358398465
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.07096010446548462,
+              0.3950168192386627,
+              0.5600141286849976,
+              1.7036796808242798,
+              1.1883050203323364,
+              0.6032046675682068
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 34.283848509522684,
+            "final_20s_distance_mm": 23.304970894542542,
+            "final_20s_speed_mm_s": 25.072356321909485
+          },
+          {
+            "scenario": 4,
+            "start_xy_mm": [
+              30,
+              30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -9.57235973328352,
+              -9.305565617978573
+            ],
+            "last_valid_distance_mm": 13.350042034911077,
+            "last_valid_speed_mm_s": 2.783579808093681,
+            "position_rmse_mm": 32.07496387278723,
+            "radial_overshoot_mm": 56.321028594282055,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 1,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.00012612756341959306,
+              0.028431404945643463,
+              0.042904126069274615,
+              0.030472063568821445,
+              0.020198648742788695,
+              0.0005368591295940833
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0016591548919677734,
+              0.04135894775390625,
+              0.059474945068359375,
+              0.11643028259277344,
+              0.062473297119140625,
+              0.009045600891113281
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.04052639007568374,
+              0.3958892822265625,
+              0.5480194091796875,
+              1.962356567382802,
+              1.9971561431884748,
+              0.18115997314453108
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.06561527401208878,
+              0.4351458251476288,
+              0.6096606254577637,
+              1.8397257328033447,
+              1.1845182180404663,
+              0.18135643005371094
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 32.07496387278723,
+            "final_20s_distance_mm": 13.350042034911077,
+            "final_20s_speed_mm_s": 2.783579808093681
+          },
+          {
+            "scenario": 5,
+            "start_xy_mm": [
+              30,
+              -30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -8.522240445017815,
+              7.833651266992092
+            ],
+            "last_valid_distance_mm": 11.575606868563924,
+            "last_valid_speed_mm_s": 1.4544454837354066,
+            "position_rmse_mm": 24.189928009740736,
+            "radial_overshoot_mm": 15.058768676646796,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 1,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.00013208538615763155,
+              0.029117219048799752,
+              0.043821587856753594,
+              0.027985877846634744,
+              0.017594929340024993,
+              0.0005758538012388081
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0022499561309814453,
+              0.04135894775390625,
+              0.059467315673828125,
+              0.11713123321533203,
+              0.0628361701965332,
+              0.00946807861328125
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.0484991073608398,
+              0.3958892822265625,
+              0.5480194091796875,
+              1.9679450988769513,
+              1.9988965988159206,
+              0.18966674804687483
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.023190900683403015,
+              0.43519699573516846,
+              0.6095713973045349,
+              1.8459869623184204,
+              1.1867743730545044,
+              0.06998119503259659
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 24.189928009740736,
+            "final_20s_distance_mm": 11.575606868563924,
+            "final_20s_speed_mm_s": 1.4544454837354066
+          },
+          {
+            "scenario": 6,
+            "start_xy_mm": [
+              55,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -7.741366513073444,
+              -5.732780322432518
+            ],
+            "last_valid_distance_mm": 9.632939619607527,
+            "last_valid_speed_mm_s": 6.750368141285039,
+            "position_rmse_mm": 36.38796112480603,
+            "radial_overshoot_mm": 64.61173295974731,
+            "radial_crossings_hysteresis_2mm": 5,
+            "x_crossings_hysteresis_2mm": 5,
+            "y_crossings_hysteresis_2mm": 4,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              0.0002657317023102677,
+              0.02942196939039951,
+              0.0441238327949298,
+              0.04733066267195491,
+              0.028888145156337308,
+              0.0009059885539483495
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0028085708618164062,
+              0.045093536376953125,
+              0.06397247314453125,
+              0.12261295318603516,
+              0.06720376014709473,
+              0.009939193725585938
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.05439281463623066,
+              0.4302215576171875,
+              0.5913543701171875,
+              2.003307342529304,
+              2.002525329589833,
+              0.1990509033203132
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.0816042497754097,
+              0.4746514558792114,
+              0.6589898467063904,
+              1.9435523748397827,
+              1.247870922088623,
+              1.4455171823501587
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 36.38796112480603,
+            "final_20s_distance_mm": 9.632939619607527,
+            "final_20s_speed_mm_s": 6.750368141285039
+          },
+          {
+            "scenario": 7,
+            "start_xy_mm": [
+              55,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -8.78243800252676,
+              -7.896432653069496
+            ],
+            "last_valid_distance_mm": 11.810371116636784,
+            "last_valid_speed_mm_s": 2.0781328917042368,
+            "position_rmse_mm": 48.72275096895238,
+            "radial_overshoot_mm": 87.91114812963174,
+            "radial_crossings_hysteresis_2mm": 5,
+            "x_crossings_hysteresis_2mm": 7,
+            "y_crossings_hysteresis_2mm": 3,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0006022251183381092,
+              0.028873582952523225,
+              0.04336268783493493,
+              0.05387080362298534,
+              0.03666712932978696,
+              0.0010958006286893088
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00865483283996582,
+              0.045093536376953125,
+              0.06397628784179688,
+              0.12269783020019531,
+              0.06738972663879395,
+              0.014243125915527344
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.17935276031494204,
+              0.4302978515625,
+              0.5913543701171875,
+              2.0036506652831925,
+              2.0044183731079173,
+              0.2850532531738291
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.23600687086582184,
+              0.474708616733551,
+              0.6591630578041077,
+              1.872890830039978,
+              1.3458279371261597,
+              0.7224188446998596
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 48.72275096895238,
+            "final_20s_distance_mm": 11.810371116636784,
+            "final_20s_speed_mm_s": 2.0781328917042368
+          }
+        ]
+      },
+      "common_complete_scene_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "common_complete_rmse_delta_mm": -10.407519087240606
+    },
+    "combined": {
+      "paired_checks": {
+        "seed": true,
+        "num_envs": true,
+        "seconds": true,
+        "control_dt": true,
+        "physics_dt": true,
+        "obs_delay_ms_effective": true,
+        "command_delay_ms_effective": true,
+        "deadband_deg": true,
+        "friction_scale": true,
+        "response_enabled": true,
+        "response_scale": true,
+        "response_fit_sha256": true,
+        "response_parameters": true,
+        "duration_20s": true,
+        "initial_xy_velocity": true,
+        "initial_observation_time": true,
+        "robot_material_readback": true,
+        "ball_material_readback": true
+      },
+      "paired_conditions_pass": true,
+      "baseline": {
+        "checkpoint": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\rsl_rl\\so101_dynamic_balance_robust_v1\\2026-12-16_11-55-54_delay_deadband_friction_v1\\model_599.pt",
+        "checkpoint_sha256": "f35d2b4daf36f9f6f8fa6c1fca637f449451f7c4bb1f05d8fa69ed7670bcab56",
+        "final_stable_count": 0,
+        "sampled_final_stable_count": 0,
+        "failed_count": 0,
+        "confirmed_ball_lost_count": 0,
+        "complete_20s_count": 8,
+        "rmse_20s_mm": 38.48120895862914,
+        "final_distance_mm": 24.666797037650287,
+        "final_speed_mm_s": 33.55685789466519,
+        "mean_radial_overshoot_mm": 57.35505765724094,
+        "scenarios": [
+          {
+            "scenario": 0,
+            "start_xy_mm": [
+              0,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -24.61063861846924,
+              -22.572122514247894
+            ],
+            "last_valid_distance_mm": 33.394374496419395,
+            "last_valid_speed_mm_s": 27.089777804661377,
+            "position_rmse_mm": 28.162988388175567,
+            "radial_overshoot_mm": null,
+            "radial_crossings_hysteresis_2mm": null,
+            "x_crossings_hysteresis_2mm": 0,
+            "y_crossings_hysteresis_2mm": 4,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              5.255145987550005e-05,
+              0.028340050295695782,
+              0.042793738738745896,
+              0.029259496224418438,
+              0.032268902444629766,
+              0.00023028220498738847
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00030612945556640625,
+              0.0372467041015625,
+              0.054523468017578125,
+              0.09977531433105469,
+              0.12625789642333984,
+              0.0032567977905273438
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.009222030639648961,
+              0.3627777099609375,
+              0.5078125,
+              1.7228507995605225,
+              1.7944049835204823,
+              0.06555557250976557
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.018752260133624077,
+              0.3871195316314697,
+              0.5500509738922119,
+              1.6046878099441528,
+              2.5430915355682373,
+              0.5959975123405457
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 28.162988388175567,
+            "final_20s_distance_mm": 33.394374496419395,
+            "final_20s_speed_mm_s": 27.089777804661377
+          },
+          {
+            "scenario": 1,
+            "start_xy_mm": [
+              35,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              40.76632484793663,
+              1.8788171000778675
+            ],
+            "last_valid_distance_mm": 40.809596852983496,
+            "last_valid_speed_mm_s": 92.59420167152442,
+            "position_rmse_mm": 52.49898535427272,
+            "radial_overshoot_mm": 64.8690015077591,
+            "radial_crossings_hysteresis_2mm": 10,
+            "x_crossings_hysteresis_2mm": 10,
+            "y_crossings_hysteresis_2mm": 6,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0005558615411743358,
+              0.030319059657250402,
+              0.045000190394770295,
+              0.07153082117749328,
+              0.08036902486994099,
+              0.001049641728055343
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.004961252212524414,
+              0.042484283447265625,
+              0.0608367919921875,
+              0.11978435516357422,
+              0.14052319526672363,
+              0.011356353759765625
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.08796691894531125,
+              0.41107177734375,
+              0.569000244140625,
+              2.009849548339851,
+              2.0073556900025555,
+              0.22747039794921553
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.34323182702064514,
+              0.44294148683547974,
+              0.6196761131286621,
+              2.4487361907958984,
+              2.735056161880493,
+              12.200950622558594
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 52.49898535427272,
+            "final_20s_distance_mm": 40.809596852983496,
+            "final_20s_speed_mm_s": 92.59420167152442
+          },
+          {
+            "scenario": 2,
+            "start_xy_mm": [
+              5,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -13.32890335470438,
+              15.355184674263
+            ],
+            "last_valid_distance_mm": 20.333257511273764,
+            "last_valid_speed_mm_s": 9.671286838159794,
+            "position_rmse_mm": 29.170429479795263,
+            "radial_overshoot_mm": 32.234357385803584,
+            "radial_crossings_hysteresis_2mm": 4,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 4,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.00013434583246713336,
+              0.028416912182982774,
+              0.042878185922196874,
+              0.03101596232805374,
+              0.04120348751390974,
+              0.0003059320021008144
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0019288063049316406,
+              0.03801727294921875,
+              0.055419921875,
+              0.1026144027709961,
+              0.13601946830749512,
+              0.004700660705566406
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.04084587097167965,
+              0.369415283203125,
+              0.5167388916015625,
+              1.78979873657224,
+              1.9966316223144513,
+              0.09391784667968742
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.052447691559791565,
+              0.39491987228393555,
+              0.5602014064788818,
+              1.6533573865890503,
+              2.6627044677734375,
+              0.09447213262319565
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 29.170429479795263,
+            "final_20s_distance_mm": 20.333257511273764,
+            "final_20s_speed_mm_s": 9.671286838159794
+          },
+          {
+            "scenario": 3,
+            "start_xy_mm": [
+              5,
+              -40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -8.103963918983936,
+              -6.538115907460451
+            ],
+            "last_valid_distance_mm": 10.412549679093054,
+            "last_valid_speed_mm_s": 17.180852940043486,
+            "position_rmse_mm": 26.653007086146893,
+            "radial_overshoot_mm": 29.037291580607082,
+            "radial_crossings_hysteresis_2mm": 4,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 4,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0001409169230074044,
+              0.028672274578857047,
+              0.043173087100157305,
+              0.02739518353042968,
+              0.04080746672947467,
+              0.0002114239015702838
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0022013187408447266,
+              0.03802490234375,
+              0.0554046630859375,
+              0.10379695892333984,
+              0.13731670379638672,
+              0.0025491714477539062
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.04609584808349605,
+              0.369415283203125,
+              0.51666259765625,
+              1.7818069458007797,
+              1.9985866546630842,
+              0.051174163818359326
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.023095937445759773,
+              0.3950168192386627,
+              0.5600141286849976,
+              1.646217703819275,
+              2.664108991622925,
+              0.202602818608284
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 26.653007086146893,
+            "final_20s_distance_mm": 10.412549679093054,
+            "final_20s_speed_mm_s": 17.180852940043486
+          },
+          {
+            "scenario": 4,
+            "start_xy_mm": [
+              30,
+              30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -4.601810127496719,
+              1.8342412076890469
+            ],
+            "last_valid_distance_mm": 4.95389717873877,
+            "last_valid_speed_mm_s": 33.55065734399653,
+            "position_rmse_mm": 36.74432799323459,
+            "radial_overshoot_mm": 46.075501140386216,
+            "radial_crossings_hysteresis_2mm": 9,
+            "x_crossings_hysteresis_2mm": 5,
+            "y_crossings_hysteresis_2mm": 6,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.00034010219251702414,
+              0.029167388315418236,
+              0.043763963302979984,
+              0.057214171718630184,
+              0.0634286551339819,
+              0.001039454146112209
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00302886962890625,
+              0.041748046875,
+              0.05994415283203125,
+              0.11961174011230469,
+              0.14071011543273926,
+              0.0129547119140625
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.06395339965820335,
+              0.40435791015625,
+              0.5603790283203125,
+              2.0080757141113352,
+              2.003848552703829,
+              0.2594566345214853
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.1213679388165474,
+              0.4351458251476288,
+              0.6096606254577637,
+              1.815250039100647,
+              2.6688873767852783,
+              14.341293334960938
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 36.74432799323459,
+            "final_20s_distance_mm": 4.95389717873877,
+            "final_20s_speed_mm_s": 33.55065734399653
+          },
+          {
+            "scenario": 5,
+            "start_xy_mm": [
+              30,
+              -30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -15.514394268393517,
+              -16.987239941954613
+            ],
+            "last_valid_distance_mm": 23.00571125526659,
+            "last_valid_speed_mm_s": 13.408183515953409,
+            "position_rmse_mm": 42.7863841102161,
+            "radial_overshoot_mm": 89.68548013151396,
+            "radial_crossings_hysteresis_2mm": 9,
+            "x_crossings_hysteresis_2mm": 5,
+            "y_crossings_hysteresis_2mm": 6,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.000429482770430044,
+              0.02975612565078587,
+              0.04441229074233102,
+              0.05984581709948977,
+              0.07617324673135775,
+              0.0007111682285684934
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.003849506378173828,
+              0.043918609619140625,
+              0.0599365234375,
+              0.11981773376464844,
+              0.14069533348083496,
+              0.009705543518066406
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.07805824279785045,
+              0.4044342041015625,
+              0.5602264404296875,
+              2.008590698242159,
+              2.004008293151898,
+              0.1943206787109382
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.21646474301815033,
+              0.43519699573516846,
+              0.6095713973045349,
+              2.7055001258850098,
+              2.6783151626586914,
+              9.785993576049805
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 42.7863841102161,
+            "final_20s_distance_mm": 23.00571125526659,
+            "final_20s_speed_mm_s": 13.408183515953409
+          },
+          {
+            "scenario": 6,
+            "start_xy_mm": [
+              55,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -12.704308144748211,
+              -13.934236951172352
+            ],
+            "last_valid_distance_mm": 18.85636245006265,
+            "last_valid_speed_mm_s": 2.4960484022948983,
+            "position_rmse_mm": 38.35121953213477,
+            "radial_overshoot_mm": 64.43720310926437,
+            "radial_crossings_hysteresis_2mm": 5,
+            "x_crossings_hysteresis_2mm": 5,
+            "y_crossings_hysteresis_2mm": 3,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0003076440352957126,
+              0.029451253062646895,
+              0.044068291939064835,
+              0.05391567371880753,
+              0.05943520916828406,
+              0.0011321366346512339
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.003160238265991211,
+              0.045497894287109375,
+              0.064453125,
+              0.1198568344116211,
+              0.14017021656036377,
+              0.014410018920898438
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.07061958312988306,
+              0.4389190673828125,
+              0.6034088134765625,
+              2.0070648193359446,
+              1.9975233078003,
+              0.2886199951171872
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.08793380111455917,
+              0.4746514558792114,
+              0.6589898467063904,
+              1.8160271644592285,
+              2.6631953716278076,
+              7.4112958908081055
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 38.35121953213477,
+            "final_20s_distance_mm": 18.85636245006265,
+            "final_20s_speed_mm_s": 2.4960484022948983
+          },
+          {
+            "scenario": 7,
+            "start_xy_mm": [
+              55,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              33.170390874147415,
+              31.24459832906723
+            ],
+            "last_valid_distance_mm": 45.56862687736457,
+            "last_valid_speed_mm_s": 72.46385464068764,
+            "position_rmse_mm": 53.48232972505717,
+            "radial_overshoot_mm": 75.14656874535231,
+            "radial_crossings_hysteresis_2mm": 10,
+            "x_crossings_hysteresis_2mm": 10,
+            "y_crossings_hysteresis_2mm": 8,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0007705808235416059,
+              0.03044672838445255,
+              0.04516408468561842,
+              0.07190298627762809,
+              0.0881639444132295,
+              0.0008563934707745415
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.008542537689208984,
+              0.045497894287109375,
+              0.06446456909179688,
+              0.11963272094726562,
+              0.14136934280395508,
+              0.009771347045898438
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.20573616027832103,
+              0.4388427734375,
+              0.6035614013671875,
+              2.006053924560554,
+              2.0157027244567582,
+              0.19578933715820035
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.30410832166671753,
+              0.5733047127723694,
+              0.6591630578041077,
+              1.882008671760559,
+              2.737595796585083,
+              0.19662700593471527
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 53.48232972505717,
+            "final_20s_distance_mm": 45.56862687736457,
+            "final_20s_speed_mm_s": 72.46385464068764
+          }
+        ]
+      },
+      "candidate": {
+        "checkpoint": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\rsl_rl\\so101_dynamic_balance_real_response_v2\\2026-12-16_13-16-19_real_response_fit_v2\\model_599.pt",
+        "checkpoint_sha256": "8ab8ab27c5788221dfc2b462dbd9c371c1d2a9faef3573bea4c5e0eecb7e997d",
+        "final_stable_count": 4,
+        "sampled_final_stable_count": 4,
+        "failed_count": 0,
+        "confirmed_ball_lost_count": 0,
+        "complete_20s_count": 8,
+        "rmse_20s_mm": 29.83187445841529,
+        "final_distance_mm": 13.816226848307009,
+        "final_speed_mm_s": 6.593579612058465,
+        "mean_radial_overshoot_mm": 41.017402488716854,
+        "scenarios": [
+          {
+            "scenario": 0,
+            "start_xy_mm": [
+              0,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -11.103354394435883,
+              -11.692535132169724
+            ],
+            "last_valid_distance_mm": 16.124511050740793,
+            "last_valid_speed_mm_s": 22.68049456833031,
+            "position_rmse_mm": 24.89535041709751,
+            "radial_overshoot_mm": null,
+            "radial_crossings_hysteresis_2mm": null,
+            "x_crossings_hysteresis_2mm": 0,
+            "y_crossings_hysteresis_2mm": 0,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              3.526912550706039e-05,
+              0.02866423754481942,
+              0.043175307956657305,
+              0.025644295062881215,
+              0.031300462842421196,
+              0.0002150607477919085
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.00016164779663085938,
+              0.0372467041015625,
+              0.054523468017578125,
+              0.103118896484375,
+              0.12909889221191406,
+              0.001789093017578125
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.0029277801513671914,
+              0.3627777099609375,
+              0.5078125,
+              1.7818069458007797,
+              1.931385993957492,
+              0.036258697509765674
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.0025189383886754513,
+              0.3871195316314697,
+              0.5500509738922119,
+              1.6458057165145874,
+              2.6240882873535156,
+              0.06608065217733383
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 24.89535041709751,
+            "final_20s_distance_mm": 16.124511050740793,
+            "final_20s_speed_mm_s": 22.68049456833031
+          },
+          {
+            "scenario": 1,
+            "start_xy_mm": [
+              35,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -7.97764677554369,
+              -6.264928262680769
+            ],
+            "last_valid_distance_mm": 10.143577978794214,
+            "last_valid_speed_mm_s": 0.6804778073574648,
+            "position_rmse_mm": 36.76758767060299,
+            "radial_overshoot_mm": 64.76446241140366,
+            "radial_crossings_hysteresis_2mm": 3,
+            "x_crossings_hysteresis_2mm": 3,
+            "y_crossings_hysteresis_2mm": 0,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0003144781201979805,
+              0.02899124479502361,
+              0.0436191388966314,
+              0.04723959487182745,
+              0.058992794433144084,
+              0.001021718653972907
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.003808736801147461,
+              0.042484283447265625,
+              0.0608367919921875,
+              0.119476318359375,
+              0.14078712463378906,
+              0.014834403991699219
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.08096218109130889,
+              0.41107177734375,
+              0.569000244140625,
+              2.0066452026366903,
+              2.0078372955322337,
+              0.21734237670898515
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.2882174551486969,
+              0.44294148683547974,
+              0.6196761131286621,
+              1.854323387145996,
+              2.7655696868896484,
+              9.837969779968262
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 36.76758767060299,
+            "final_20s_distance_mm": 10.143577978794214,
+            "final_20s_speed_mm_s": 0.6804778073574648
+          },
+          {
+            "scenario": 2,
+            "start_xy_mm": [
+              5,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -9.849543683230877,
+              10.471845045685768
+            ],
+            "last_valid_distance_mm": 14.376127761978427,
+            "last_valid_speed_mm_s": 4.3687125515445855,
+            "position_rmse_mm": 32.11712954028895,
+            "radial_overshoot_mm": 17.831019747300807,
+            "radial_crossings_hysteresis_2mm": 4,
+            "x_crossings_hysteresis_2mm": 3,
+            "y_crossings_hysteresis_2mm": 4,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0002853514205723327,
+              0.029389184913432672,
+              0.04411684197242436,
+              0.03904395387002324,
+              0.08065192766368998,
+              0.00037170477431628697
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0031790733337402344,
+              0.04161834716796875,
+              0.057353973388671875,
+              0.11973953247070312,
+              0.14003372192382812,
+              0.0051364898681640625
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.07573127746582058,
+              0.369415283203125,
+              0.5167388916015625,
+              2.0056533813476634,
+              2.003636360168464,
+              0.10282516479492224
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.18493041396141052,
+              0.39491987228393555,
+              0.5602014064788818,
+              1.8150653839111328,
+              2.690294027328491,
+              0.11536753922700882
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 32.11712954028895,
+            "final_20s_distance_mm": 14.376127761978427,
+            "final_20s_speed_mm_s": 4.3687125515445855
+          },
+          {
+            "scenario": 3,
+            "start_xy_mm": [
+              5,
+              -40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.96669751778245,
+              3.8455550093203783
+            ],
+            "last_valid_distance_mm": 7.957585540475528,
+            "last_valid_speed_mm_s": 2.3016947949927498,
+            "position_rmse_mm": 11.797009948916832,
+            "radial_overshoot_mm": 7.137491556818466,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 5,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              0.00010869065227486116,
+              0.029600260679203412,
+              0.04451624950869579,
+              0.025228268492442356,
+              0.037802762796336,
+              0.0001720353992419241
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0017242431640625,
+              0.03802490234375,
+              0.0554046630859375,
+              0.10379695892333984,
+              0.13762903213500977,
+              0.0021982192993164062
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.04042625427246108,
+              0.369415283203125,
+              0.51666259765625,
+              1.7818069458007797,
+              2.0002079010009792,
+              0.04421234130859391
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.036194317042827606,
+              0.3950168192386627,
+              0.5600141286849976,
+              1.646217703819275,
+              2.665713310241699,
+              0.04399784281849861
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 11.797009948916832,
+            "final_20s_distance_mm": 7.957585540475528,
+            "final_20s_speed_mm_s": 2.3016947949927498
+          },
+          {
+            "scenario": 4,
+            "start_xy_mm": [
+              30,
+              30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.48306030780077,
+              0.9808923350647092
+            ],
+            "last_valid_distance_mm": 6.556845333509896,
+            "last_valid_speed_mm_s": 6.2917606187052835,
+            "position_rmse_mm": 21.592747667377402,
+            "radial_overshoot_mm": 5.975578617831349,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 2,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              9.343172164274283e-05,
+              0.029332560287140038,
+              0.04401384949851635,
+              0.028654961636995612,
+              0.04909088309029061,
+              0.0006717641352807959
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0009777545928955078,
+              0.041748046875,
+              0.05994415283203125,
+              0.11449909210205078,
+              0.13571619987487793,
+              0.01152801513671875
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.02100467681884764,
+              0.40435791015625,
+              0.5603790283203125,
+              1.9874572753906232,
+              1.997199058532722,
+              0.23073196411132793
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.04044633358716965,
+              0.4351458251476288,
+              0.6096606254577637,
+              1.7994310855865479,
+              2.6632230281829834,
+              10.067917823791504
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 21.592747667377402,
+            "final_20s_distance_mm": 6.556845333509896,
+            "final_20s_speed_mm_s": 6.2917606187052835
+          },
+          {
+            "scenario": 5,
+            "start_xy_mm": [
+              30,
+              -30
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -6.777171045541763,
+              3.083997406065464
+            ],
+            "last_valid_distance_mm": 7.445877206961457,
+            "last_valid_speed_mm_s": 4.937477833114346,
+            "position_rmse_mm": 18.92440110740602,
+            "radial_overshoot_mm": 38.74958861578326,
+            "radial_crossings_hysteresis_2mm": 1,
+            "x_crossings_hysteresis_2mm": 1,
+            "y_crossings_hysteresis_2mm": 1,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              0.00011390611302044561,
+              0.029500659147656087,
+              0.04427993899937652,
+              0.02827148111834653,
+              0.042445712448544774,
+              0.0005849681615209262
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0016613006591796875,
+              0.041748046875,
+              0.0599365234375,
+              0.11466789245605469,
+              0.13636255264282227,
+              0.009311676025390625
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.03732681274414059,
+              0.4044342041015625,
+              0.5602264404296875,
+              1.9936561584472638,
+              1.998701095581053,
+              0.18648147583007796
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.07316682487726212,
+              0.43519699573516846,
+              0.6095713973045349,
+              1.80392324924469,
+              2.664945602416992,
+              0.6561669707298279
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 18.92440110740602,
+            "final_20s_distance_mm": 7.445877206961457,
+            "final_20s_speed_mm_s": 4.937477833114346
+          },
+          {
+            "scenario": 6,
+            "start_xy_mm": [
+              55,
+              0
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": true,
+            "last_valid_xy_mm": [
+              -7.423290051519871,
+              -4.965607076883316
+            ],
+            "last_valid_distance_mm": 8.930984762666856,
+            "last_valid_speed_mm_s": 5.181619898944313,
+            "position_rmse_mm": 45.36112039068449,
+            "radial_overshoot_mm": 65.30081480741501,
+            "radial_crossings_hysteresis_2mm": 5,
+            "x_crossings_hysteresis_2mm": 5,
+            "y_crossings_hysteresis_2mm": 4,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": true,
+            "joint_tracking_rmse_deg": [
+              0.00045169025930513523,
+              0.029617187328027393,
+              0.04426945504837617,
+              0.054064519646292754,
+              0.08058989458869709,
+              0.0006650445896672722
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.0035047531127929688,
+              0.045497894287109375,
+              0.064453125,
+              0.11958789825439453,
+              0.14079928398132324,
+              0.01039886474609375
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.07302284240722683,
+              0.4389190673828125,
+              0.6034088134765625,
+              2.006034851074226,
+              2.013235092163093,
+              0.20830154418945293
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.17014633119106293,
+              0.4746514558792114,
+              0.6589898467063904,
+              1.823224425315857,
+              2.819046974182129,
+              0.539151132106781
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 45.36112039068449,
+            "final_20s_distance_mm": 8.930984762666856,
+            "final_20s_speed_mm_s": 5.181619898944313
+          },
+          {
+            "scenario": 7,
+            "start_xy_mm": [
+              55,
+              40
+            ],
+            "valid_samples": 400,
+            "last_valid_time_s": 20.0,
+            "failed": false,
+            "first_failure_s": -1.0,
+            "final_sampled_stable": false,
+            "last_valid_xy_mm": [
+              -29.750969260931015,
+              -25.207849219441414
+            ],
+            "last_valid_distance_mm": 38.994305151328895,
+            "last_valid_speed_mm_s": 6.306398823478668,
+            "position_rmse_mm": 47.19964892494812,
+            "radial_overshoot_mm": 87.36286166446543,
+            "radial_crossings_hysteresis_2mm": 7,
+            "x_crossings_hysteresis_2mm": 7,
+            "y_crossings_hysteresis_2mm": 3,
+            "first_failure_reason": null,
+            "dropped": false,
+            "final_official_stable": false,
+            "joint_tracking_rmse_deg": [
+              0.0004324426253625268,
+              0.02961164236324718,
+              0.04422278368550909,
+              0.06368245514979376,
+              0.08832803841440962,
+              0.0014998842138252153
+            ],
+            "joint_tracking_peak_error_deg": [
+              0.003507852554321289,
+              0.045497894287109375,
+              0.06446456909179688,
+              0.11965179443359375,
+              0.14044928550720215,
+              0.015119552612304688
+            ],
+            "joint_actual_peak_sampled_speed_deg_s": [
+              0.0758266448974612,
+              0.4388427734375,
+              0.6035614013671875,
+              2.0113182067871525,
+              2.002520561218269,
+              0.3026962280273502
+            ],
+            "joint_logged_peak_velocity_deg_s": [
+              0.3938646912574768,
+              0.474708616733551,
+              0.6591630578041077,
+              2.686358690261841,
+              2.8175320625305176,
+              1.5284382104873657
+            ],
+            "full_20s": true,
+            "rmse_20s_mm": 47.19964892494812,
+            "final_20s_distance_mm": 38.994305151328895,
+            "final_20s_speed_mm_s": 6.306398823478668
+          }
+        ]
+      },
+      "common_complete_scene_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "common_complete_rmse_delta_mm": -8.649334500213843
+    }
+  }
+}

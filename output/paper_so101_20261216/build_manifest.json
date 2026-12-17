@@ -1,0 +1,23 @@
+{
+  "pages": 35,
+  "figures": 24,
+  "tables": 11,
+  "chinese_characters": 16855,
+  "footnotes": 16,
+  "pdf_rendering": "ReportLab from identical manuscript; not a DOCX conversion",
+  "sources": [
+    {
+      "path": "manuscript.md",
+      "sha256": "f0257df2b263d3b9462939e66f5dc8bd8ba0af840c16837e78b24947fceda790"
+    },
+    {
+      "path": "SO101_dynamic_balance_paper_illustrated_v9.docx",
+      "sha256": "ef3fa1f1387f2405a7abd8cefaedd4cefa6356a88ff3fa73b1a8289cd660b6c6"
+    },
+    {
+      "path": "SO101_dynamic_balance_paper_illustrated_v9.pdf",
+      "sha256": "96325610ccc08123faaf17a5a5b5884c5365c4825374b588e6b957c1fcb045eb"
+    }
+  ],
+  "docx_visual_status": "Native editable DOCX with checked footnote structure; bundled LibreOffice unavailable, Word pagination not visually verified."
+}

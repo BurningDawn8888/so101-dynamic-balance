@@ -1,0 +1,267 @@
+{
+  "urdf": "C:\\PlayBall\\rebot-b601-pingpong\\assets\\so101\\contact_v1\\so101_contact_v1.urdf",
+  "gravity": false,
+  "radius_mm": 20,
+  "steps_per_case": 120,
+  "dt": 0.004166666666666667,
+  "reference": "2026-12-16T10:20:16",
+  "cases": [
+    {
+      "case": "free_center",
+      "initial_paddle_mm": [
+        0,
+        0,
+        21
+      ],
+      "final_paddle_mm": [
+        -7.118034461210581e-07,
+        -5.91238986406737e-07,
+        21.00010191577136
+      ],
+      "displacement_mm": 0.00010191997193673801,
+      "max_speed_m_s": 9.255902000404603e-08,
+      "collision_response_detected": false
+    },
+    {
+      "case": "free_display",
+      "initial_paddle_mm": [
+        35,
+        0,
+        21
+      ],
+      "final_paddle_mm": [
+        35.00000593292638,
+        6.171502280955246e-07,
+        21.00012369163648
+      ],
+      "displacement_mm": 0.00012383538034559433,
+      "max_speed_m_s": 1.097055019272375e-06,
+      "collision_response_detected": false
+    },
+    {
+      "case": "near_finger_tip",
+      "initial_paddle_mm": [
+        -8,
+        0,
+        21
+      ],
+      "final_paddle_mm": [
+        -7.319817196876189,
+        0.012901414318654911,
+        21.80161005496913
+      ],
+      "displacement_mm": 1.0513770838212146,
+      "max_speed_m_s": 4.1235689423047006e-05,
+      "collision_response_detected": true
+    },
+    {
+      "case": "under_finger",
+      "initial_paddle_mm": [
+        -24,
+        0,
+        21
+      ],
+      "final_paddle_mm": [
+        28.71090744620827,
+        3.0342705454064833,
+        115.54039697632498
+      ],
+      "displacement_mm": 108.28450130090906,
+      "max_speed_m_s": 0.20496463775634766,
+      "collision_response_detected": true
+    },
+    {
+      "case": "clamp_region",
+      "initial_paddle_mm": [
+        -40,
+        0,
+        21
+      ],
+      "final_paddle_mm": [
+        -11.923617928226708,
+        4.599129859567356,
+        117.02118850193757
+      ],
+      "displacement_mm": 100.14741068559879,
+      "max_speed_m_s": 0.17639917135238647,
+      "collision_response_detected": true
+    },
+    {
+      "case": "far_rim_overlap",
+      "initial_paddle_mm": [
+        76,
+        0,
+        21
+      ],
+      "final_paddle_mm": [
+        65.61466838666642,
+        -0.0016799420403531093,
+        38.38474168550724
+      ],
+      "displacement_mm": 20.250539721521598,
+      "max_speed_m_s": 0.02494320645928383,
+      "collision_response_detected": true
+    },
+    {
+      "case": "side_rim_overlap",
+      "initial_paddle_mm": [
+        35,
+        76,
+        21
+      ],
+      "final_paddle_mm": [
+        35.27314241385459,
+        59.47536161528281,
+        53.648050722749744
+      ],
+      "displacement_mm": 36.59280662260214,
+      "max_speed_m_s": 0.058925796300172806,
+      "collision_response_detected": true
+    },
+    {
+      "case": "base_overlap",
+      "initial_paddle_mm": [
+        35,
+        0,
+        19
+      ],
+      "final_paddle_mm": [
+        35.01055768092638,
+        3.646487701218706e-05,
+        28.469586391519808
+      ],
+      "displacement_mm": 9.469592276989193,
+      "max_speed_m_s": 0.015141479671001434,
+      "collision_response_detected": true
+    },
+    {
+      "case": "free_reset_0",
+      "initial_paddle_mm": [
+        0,
+        0,
+        21
+      ],
+      "final_paddle_mm": [
+        -7.118034461210581e-07,
+        -5.91238986406737e-07,
+        21.00010191577136
+      ],
+      "displacement_mm": 0.00010191997193673801,
+      "max_speed_m_s": 9.255902000404603e-08,
+      "collision_response_detected": false
+    },
+    {
+      "case": "free_reset_1",
+      "initial_paddle_mm": [
+        35,
+        0,
+        21
+      ],
+      "final_paddle_mm": [
+        35.00000593292638,
+        6.171502280955246e-07,
+        21.00012369163648
+      ],
+      "displacement_mm": 0.00012383538034559433,
+      "max_speed_m_s": 1.097055019272375e-06,
+      "collision_response_detected": false
+    },
+    {
+      "case": "free_reset_2",
+      "initial_paddle_mm": [
+        5,
+        40,
+        21
+      ],
+      "final_paddle_mm": [
+        5.000040815469233,
+        39.99942727172571,
+        21.00010244590648
+      ],
+      "displacement_mm": 0.0005832484397386144,
+      "max_speed_m_s": 1.1056785069740727e-06,
+      "collision_response_detected": false
+    },
+    {
+      "case": "free_reset_3",
+      "initial_paddle_mm": [
+        5,
+        -40,
+        21
+      ],
+      "final_paddle_mm": [
+        4.999974044299321,
+        -39.99958877428093,
+        21.000107717797217
+      ],
+      "displacement_mm": 0.00042589131742681586,
+      "max_speed_m_s": 1.0791006843646755e-06,
+      "collision_response_detected": false
+    },
+    {
+      "case": "free_reset_4",
+      "initial_paddle_mm": [
+        30,
+        30,
+        21
+      ],
+      "final_paddle_mm": [
+        30.00000415299866,
+        29.999712017857007,
+        21.000118547375255
+      ],
+      "displacement_mm": 0.00031145536158568173,
+      "max_speed_m_s": 1.1772323205150315e-06,
+      "collision_response_detected": false
+    },
+    {
+      "case": "free_reset_5",
+      "initial_paddle_mm": [
+        30,
+        -30,
+        21
+      ],
+      "final_paddle_mm": [
+        29.999965608285837,
+        -29.999614611974792,
+        21.000122546042956
+      ],
+      "displacement_mm": 0.0004058623567429755,
+      "max_speed_m_s": 1.1967362070208765e-06,
+      "collision_response_detected": false
+    },
+    {
+      "case": "free_reset_6",
+      "initial_paddle_mm": [
+        55,
+        0,
+        21
+      ],
+      "final_paddle_mm": [
+        54.99998850136253,
+        -2.9597086872392507e-07,
+        21.000136134867276
+      ],
+      "displacement_mm": 0.00013661994126279718,
+      "max_speed_m_s": 1.0411533821752528e-06,
+      "collision_response_detected": false
+    },
+    {
+      "case": "free_reset_7",
+      "initial_paddle_mm": [
+        55,
+        40,
+        21
+      ],
+      "final_paddle_mm": [
+        55.00003160710043,
+        39.99959045797833,
+        21.00013344301054
+      ],
+      "displacement_mm": 0.0004318920158725679,
+      "max_speed_m_s": 1.9869178231601836e-06,
+      "collision_response_detected": false
+    }
+  ],
+  "scope": "Actual PhysX separation response in static-pose test; no pairwise force/manifold measurement. Finger cases can be true physical occupancy. Compare original and derivative before judging defects."
+}

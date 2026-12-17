@@ -1,0 +1,113 @@
+{
+  "model": "asymmetric_play_then_first_order",
+  "units": "degrees and seconds",
+  "training_runs": [
+    "live_20261216_154238.jsonl",
+    "live_20261216_154444.jsonl",
+    "live_20261216_154551.jsonl",
+    "live_20261216_154643.jsonl",
+    "live_20261216_154744.jsonl"
+  ],
+  "heldout_runs": [
+    "live_20261216_154348.jsonl",
+    "live_20261216_154852.jsonl"
+  ],
+  "source_hashes": {
+    "logs\\real\\so101_neural\\live_20261216_154238.jsonl": "d8df3d3aee7cf089a13bbf57ab92f4d1b8af3c1620b90625b6768e760cdbe1cd",
+    "logs\\real\\so101_neural\\live_20261216_154348.jsonl": "7027de6308738736ab31f354d6360f93d132eab31a6ea2af2441276ed7b6bd19",
+    "logs\\real\\so101_neural\\live_20261216_154444.jsonl": "f347df8c6830245d64012200087851d6dc44c5fbaf7f4b5aa8129d7fd2a47b78",
+    "logs\\real\\so101_neural\\live_20261216_154551.jsonl": "260f939be6b1bde2c9c08e06d746496045e8fa14335fce791f8fbf6c0c9a8a03",
+    "logs\\real\\so101_neural\\live_20261216_154643.jsonl": "f03e009bb142ed3c2b099152ee3c305023f90919b8eaa0473697456815300342",
+    "logs\\real\\so101_neural\\live_20261216_154744.jsonl": "1f8afc9ea51137803e911b41fe6c74b931f993d111d8593273f4440217c7c2de",
+    "logs\\real\\so101_neural\\live_20261216_154852.jsonl": "53c499399292b46cbff9521f7fe1896ee201f82d6a7083774d09711b0c2edcfe"
+  },
+  "limitations": "Effective encoder response only; ball friction not identified by this fit. Closed-loop correlated data; fits do not prove causal delay. Initial hidden play state approximated by first encoder sample. References never changed. Held-out runs never used for optimizer.",
+  "joints": {
+    "wrist_flex": {
+      "positive_width_deg": 1.8153551868877773,
+      "negative_width_deg": 0.0,
+      "delay_s": 0.028527778512842814,
+      "tau_s": 0.04666551867165672,
+      "per_run": {
+        "154238": {
+          "split": "train",
+          "new_rmse_deg": 0.14735006002367204,
+          "v5_rmse_deg": 0.1801304944152815
+        },
+        "154348": {
+          "split": "heldout",
+          "new_rmse_deg": 0.09983922490458648,
+          "v5_rmse_deg": 0.15611824396696034
+        },
+        "154444": {
+          "split": "train",
+          "new_rmse_deg": 0.12602989290122077,
+          "v5_rmse_deg": 0.17805390445284108
+        },
+        "154551": {
+          "split": "train",
+          "new_rmse_deg": 0.034934012780497056,
+          "v5_rmse_deg": 0.02364310459412575
+        },
+        "154643": {
+          "split": "train",
+          "new_rmse_deg": 0.07972067802983947,
+          "v5_rmse_deg": 0.10249671479581945
+        },
+        "154744": {
+          "split": "train",
+          "new_rmse_deg": 0.10242854295489229,
+          "v5_rmse_deg": 0.14928836116992455
+        },
+        "154852": {
+          "split": "heldout",
+          "new_rmse_deg": 0.12585893334951231,
+          "v5_rmse_deg": 0.14985070656790958
+        }
+      }
+    },
+    "wrist_roll": {
+      "positive_width_deg": 0.43623489925762887,
+      "negative_width_deg": 0.5904519405966622,
+      "delay_s": 0.04642793068561439,
+      "tau_s": 0.033176985544727575,
+      "per_run": {
+        "154238": {
+          "split": "train",
+          "new_rmse_deg": 0.16924590265889264,
+          "v5_rmse_deg": 0.13985620986224218
+        },
+        "154348": {
+          "split": "heldout",
+          "new_rmse_deg": 0.16505625421350953,
+          "v5_rmse_deg": 0.1553918782035922
+        },
+        "154444": {
+          "split": "train",
+          "new_rmse_deg": 0.15930522753872023,
+          "v5_rmse_deg": 0.16453834454218103
+        },
+        "154551": {
+          "split": "train",
+          "new_rmse_deg": 0.06945427859955601,
+          "v5_rmse_deg": 0.15789187907084282
+        },
+        "154643": {
+          "split": "train",
+          "new_rmse_deg": 0.39043072418760594,
+          "v5_rmse_deg": 0.4366981038165585
+        },
+        "154744": {
+          "split": "train",
+          "new_rmse_deg": 0.3335412199219959,
+          "v5_rmse_deg": 0.3778569089253969
+        },
+        "154852": {
+          "split": "heldout",
+          "new_rmse_deg": 0.15860543057764154,
+          "v5_rmse_deg": 0.1438076061147369
+        }
+      }
+    }
+  }
+}

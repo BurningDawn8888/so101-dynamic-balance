@@ -1,0 +1,7 @@
+SO-101 dynamic ball-center evaluation: 16 episodes, 4.0s
+checkpoint: C:\PlayBall\rebot-b601-pingpong\logs\rsl_rl\so101_ball_center\2026-12-15_21-00-29\model_999.pt
+tail position: mean=6.8 mm, p95=6.8 mm
+tail speed: mean=0.2 mm/s, p95=0.5 mm/s
+max abs position: mean=32.2 mm, p95=53.0 mm
+success (tail pos<=10mm and speed<=15mm/s): 100.0%
+ball out of tray: 0.0%

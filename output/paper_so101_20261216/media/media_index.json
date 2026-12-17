@@ -1,0 +1,30 @@
+[
+  {
+    "profile": "nominal",
+    "source_sha256": "0db6e63962cf9ce39ade92705fcf7f346fc83b1b69a41557e53af88b5eab2547",
+    "frames": 300,
+    "fps": 10,
+    "selected_times_s": [
+      0.05,
+      8.05,
+      9.05,
+      18.05,
+      19.05,
+      29.950000000000003
+    ]
+  },
+  {
+    "profile": "stress",
+    "source_sha256": "24c100fe4df76e80015ee5a479f52b86f811c5dbd602764c9d0b664bf13639f3",
+    "frames": 300,
+    "fps": 10,
+    "selected_times_s": [
+      0.05,
+      8.05,
+      9.05,
+      18.05,
+      19.05,
+      29.950000000000003
+    ]
+  }
+]

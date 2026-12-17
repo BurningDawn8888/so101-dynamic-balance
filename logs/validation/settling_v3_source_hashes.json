@@ -1,0 +1,18 @@
+[
+  {
+    "path": "source/rebot_lab/tasks/so101_dynamic_balance_real_response/settling.py",
+    "sha256": "46E95D863656D90B31BA48873B9DD7D95AA48C577734B8E3B552213D280A45C3"
+  },
+  {
+    "path": "output/real_actuator_fit_20261216/fit.json",
+    "sha256": "0B14F86F2F4023A4874ACC87035D30601A21A01FBDDED4FCBDDDACACA6AB19A5"
+  },
+  {
+    "path": "assets/so101/contact_v1/so101_contact_v1.urdf",
+    "sha256": "96DBE6361BE1B76B71F2CE1C2E515D8B353DCD406DFE670E8ED058B4C75BE222"
+  },
+  {
+    "path": "docs/so101_ab/accepted_static_20261216/static_review.json",
+    "sha256": "7D11130AF91DA932F8AE18E028C69B429BD0175EF7B283434CF1070908EEC62C"
+  }
+]

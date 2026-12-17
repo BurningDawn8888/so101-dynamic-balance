@@ -1,0 +1,9 @@
+ERROR:root:Neural interface operation failed: live
+Traceback (most recent call last):
+  File "C:\PlayBall\rebot-b601-pingpong\real\so101_neural_policy_gui.py", line 192, in worker
+    self.passed=False; self.run(bus,command)
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\PlayBall\rebot-b601-pingpong\real\so101_neural_policy_gui.py", line 341, in run
+    if now-last_frame>.15: raise camera_timeout('控制前检查')
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: 控制前检查：有效帧超过 150 ms，已停止输出。最后阶段：识别球报错，距该记录 94 ms；最后标记结果：已识别 [0, 1, 2, 3]，缺失 []；当前使用帧：采集 44 ms，处理 4 ms，发布后等待/控制耗时 125 ms。未据此判定相机断开。

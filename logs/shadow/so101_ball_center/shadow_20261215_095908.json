@@ -1,0 +1,96 @@
+{
+  "mode": "camera-only-fixed-pose-no-serial",
+  "frames": 293,
+  "ball_frames": 293,
+  "four_marker_frames": 0,
+  "two_or_more_marker_frames": 293,
+  "cached_homography_frames": 0,
+  "detection_rate": 1.0,
+  "max_abs_action": [
+    0.513397753238678,
+    0.2167360782623291,
+    0.40904057025909424,
+    0.05883985757827759,
+    0.3269345760345459
+  ],
+  "joint_map": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\calib\\so101_sim_real_joint_map.json",
+  "max_abs_real_target_delta_deg": [
+    32.192867279052734,
+    0.6353492736816406,
+    7.065303802490234,
+    3.072101593017578,
+    34.10792541503906
+  ],
+  "max_abs_one_step_intent_delta_deg": [
+    5.913486003875732,
+    0.3757209777832031,
+    1.5207290649414062,
+    0.9395637512207031,
+    5.6010284423828125
+  ],
+  "last": {
+    "t": 10.01600000000326,
+    "found": 1,
+    "markers": 3,
+    "homography_cached": 0,
+    "camera_x_m": 0.038681885125184085,
+    "camera_y_m": 0.0020029455081001374,
+    "x_m": 0.002002945402637124,
+    "y_m": 0.03868188336491585,
+    "vx_m_s": -0.0015294841723516583,
+    "vy_m_s": 0.0009517410071566701,
+    "action_1": -0.4293591380119324,
+    "action_2": 0.19826430082321167,
+    "action_3": -0.3650176227092743,
+    "action_4": -0.014517730101943016,
+    "action_5": -0.31040313839912415,
+    "target_rad_1": -0.5780264735221863,
+    "target_rad_2": 0.244767963886261,
+    "target_rad_3": -0.4341593086719513,
+    "target_rad_4": -0.024554885923862457,
+    "target_rad_5": -0.5580258369445801,
+    "target_real_deg_1": -28.959558486938477,
+    "target_real_deg_2": -48.19777297973633,
+    "target_real_deg_3": 33.6205940246582,
+    "target_real_deg_4": 18.651458740234375,
+    "target_real_deg_5": 53.890830993652344,
+    "target_real_delta_deg_1": -32.124393463134766,
+    "target_real_delta_deg_2": -0.5054664611816406,
+    "target_real_delta_deg_3": -7.038745880126953,
+    "target_real_delta_deg_4": -2.930959701538086,
+    "target_real_delta_deg_5": -33.97730255126953,
+    "intent_real_delta_deg_1": -5.72224235534668,
+    "intent_real_delta_deg_2": -0.34290313720703125,
+    "intent_real_delta_deg_3": -1.4635543823242188,
+    "intent_real_delta_deg_4": -0.7726421356201172,
+    "intent_real_delta_deg_5": -5.351753234863281
+  },
+  "csv": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\shadow\\so101_ball_center\\shadow_20261215_095908.csv",
+  "pose": {
+    "description": "SO-101 pose saved from the manual J2-J5 tuner",
+    "saved_at": "2026-12-15T09:38:00",
+    "joint_names": [
+      "shoulder_pan",
+      "shoulder_lift",
+      "elbow_flex",
+      "wrist_flex",
+      "wrist_roll"
+    ],
+    "measured_arm_deg": [
+      3.1648351648351647,
+      -47.69230769230769,
+      40.65934065934066,
+      21.582417582417584,
+      87.86813186813187
+    ],
+    "desired_arm_deg": [
+      3.2527472527472527,
+      -49.9,
+      36.4,
+      21.6,
+      88.0
+    ],
+    "j1_locked": true,
+    "gripper_commanded": false
+  }
+}

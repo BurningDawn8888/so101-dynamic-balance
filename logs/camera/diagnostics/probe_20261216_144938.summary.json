@@ -1,0 +1,17 @@
+{
+  "event": "probe_summary",
+  "elapsed_s": 0.3440000000409782,
+  "validated_frames": 0,
+  "raw_frames": 0,
+  "failure_stages": {
+    "open": 1
+  },
+  "stage_over_150ms": {},
+  "frames_over_150ms": 0,
+  "max_frame_age_ms": null,
+  "worker_still_blocked": false,
+  "errors": [
+    "camera 0 could not be opened"
+  ],
+  "conditions": "GUI previous fault stopped camera and disconnected per coordinator; simulation replay 64132 exited; concurrent short GPU physics verification may run; camera only, no serial."
+}

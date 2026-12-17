@@ -1,0 +1,33 @@
+{
+  "measured_deg": {
+    "shoulder_pan": 3.6043956043956045,
+    "shoulder_lift": -47.42857142857143,
+    "elbow_flex": 46.285714285714285,
+    "wrist_flex": 15.692307692307692,
+    "wrist_roll": 88.04395604395604,
+    "gripper": 0.7529089664613279
+  },
+  "goal_deg": {
+    "shoulder_pan": 3.78021978021978,
+    "shoulder_lift": -47.604395604395606,
+    "elbow_flex": 41.714285714285715,
+    "wrist_flex": 15.780219780219781,
+    "wrist_roll": 88.3076923076923,
+    "gripper": 0.0
+  },
+  "frozen_measured_reference": {
+    "shoulder_pan": 3.6043956043956045,
+    "shoulder_lift": -47.42857142857143,
+    "elbow_flex": 46.285714285714285,
+    "wrist_flex": 15.692307692307692,
+    "wrist_roll": 88.04395604395604
+  },
+  "frozen_goal_reference": {
+    "shoulder_pan": 3.78021978021978,
+    "shoulder_lift": -47.55494505494506,
+    "elbow_flex": 41.78021978021978,
+    "wrist_flex": 13.934065934065934,
+    "wrist_roll": 88.04395604395604
+  },
+  "issues": []
+}

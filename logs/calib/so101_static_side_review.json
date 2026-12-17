@@ -1,0 +1,80 @@
+{
+  "status": "static_review_only",
+  "source_reference": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\calib\\so101_manual_level_reference.json",
+  "saved_at": "2026-12-16T10:20:16",
+  "real_reference_deg": {
+    "shoulder_pan": 3.6043956043956045,
+    "shoulder_lift": -47.42857142857143,
+    "elbow_flex": 46.285714285714285,
+    "wrist_flex": 15.692307692307692,
+    "wrist_roll": 88.04395604395604
+  },
+  "sim_reference_deg": {
+    "shoulder_pan": 3.6043956043956045,
+    "shoulder_lift": -63.36859095498851,
+    "elbow_flex": 50.65970924881851,
+    "wrist_flex": 12.712676915982533,
+    "wrist_roll": 2.750174553877389
+  },
+  "offset_candidate_deg": {
+    "shoulder_pan": 0.0,
+    "shoulder_lift": -15.940019526417082,
+    "elbow_flex": 4.373994963104224,
+    "wrist_flex": -2.979630776325159,
+    "wrist_roll": -85.29378149007866
+  },
+  "direction_verified": false,
+  "eligible_for_training": false,
+  "method": "Side-photo XZ similarity fit, level-tray constraint; top photo used to check jaw orientation.",
+  "limitations": "Manual landmarks and approximate side projection; offsets are visual-fit candidates, not motor calibration. Direction cannot be identified from a static pose.",
+  "observed_px": [
+    [
+      609.0,
+      702.0
+    ],
+    [
+      698.0,
+      626.0
+    ],
+    [
+      569.0,
+      585.0
+    ],
+    [
+      279.0,
+      586.0
+    ],
+    [
+      465.0,
+      594.0
+    ]
+  ],
+  "projected_px": [
+    [
+      607.7015762113354,
+      703.2561515066081
+    ],
+    [
+      702.3803300803326,
+      625.6667304578733
+    ],
+    [
+      565.5636403180383,
+      585.9673976445997
+    ],
+    [
+      282.50206010156455,
+      587.0805975642597
+    ],
+    [
+      461.852393301169,
+      591.0291228296855
+    ]
+  ],
+  "max_error_px": 4.392989893042726,
+  "tray_normal": [
+    5.708657729813254e-05,
+    -0.0006825522024667861,
+    0.9999997654317794
+  ]
+}

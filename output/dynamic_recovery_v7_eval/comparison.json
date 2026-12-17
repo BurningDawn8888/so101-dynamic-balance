@@ -1,0 +1,98 @@
+[
+  {
+    "condition": "nominal",
+    "policy": "baseline",
+    "lost": 0,
+    "scenarios": 22,
+    "mean_distance_complete_mm": 28.2271547316627,
+    "recovery_counts": [
+      17,
+      19,
+      22
+    ],
+    "all_three_recoveries": 16,
+    "mean_travel_deg": 110.49645374339501,
+    "mean_hold_fraction": 0.0015176809834572772,
+    "mean_target_reversals": 203.27272727272728
+  },
+  {
+    "condition": "nominal",
+    "policy": "candidate",
+    "lost": 0,
+    "scenarios": 22,
+    "mean_distance_complete_mm": 16.606856230090465,
+    "recovery_counts": [
+      19,
+      21,
+      22
+    ],
+    "all_three_recoveries": 19,
+    "mean_travel_deg": 102.56096062428213,
+    "mean_hold_fraction": 0.0029594779177416902,
+    "mean_target_reversals": 280.1363636363636
+  },
+  {
+    "condition": "nominal",
+    "policy": "hold",
+    "lost": 0,
+    "scenarios": 22,
+    "mean_distance_complete_mm": 78.49838675195275,
+    "recovery_counts": [
+      6,
+      2,
+      0
+    ],
+    "all_three_recoveries": 0,
+    "mean_travel_deg": 0.0,
+    "mean_hold_fraction": 1.0,
+    "mean_target_reversals": 0.0
+  },
+  {
+    "condition": "stress",
+    "policy": "baseline",
+    "lost": 0,
+    "scenarios": 22,
+    "mean_distance_complete_mm": 35.248198166241565,
+    "recovery_counts": [
+      17,
+      21,
+      22
+    ],
+    "all_three_recoveries": 17,
+    "mean_travel_deg": 110.86783926644175,
+    "mean_hold_fraction": 0.0019729852784944606,
+    "mean_target_reversals": 166.8181818181818
+  },
+  {
+    "condition": "stress",
+    "policy": "candidate",
+    "lost": 0,
+    "scenarios": 22,
+    "mean_distance_complete_mm": 31.503383426412913,
+    "recovery_counts": [
+      20,
+      20,
+      22
+    ],
+    "all_three_recoveries": 19,
+    "mean_travel_deg": 107.65643873364819,
+    "mean_hold_fraction": 0.0034906662619517376,
+    "mean_target_reversals": 217.4090909090909
+  },
+  {
+    "condition": "stress",
+    "policy": "hold",
+    "lost": 0,
+    "scenarios": 22,
+    "mean_distance_complete_mm": 78.47933416437068,
+    "recovery_counts": [
+      6,
+      2,
+      0
+    ],
+    "all_three_recoveries": 0,
+    "mean_travel_deg": 0.0,
+    "mean_hold_fraction": 1.0,
+    "mean_target_reversals": 0.0
+  }
+]

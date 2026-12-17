@@ -1,0 +1,105 @@
+[2026-12-16 10:54:48.268] [CoACD] [info] threshold               0.05
+[2026-12-16 10:54:48.268] [CoACD] [info] max # convex hull       -1
+[2026-12-16 10:54:48.268] [CoACD] [info] preprocess mode         auto
+[2026-12-16 10:54:48.268] [CoACD] [info] preprocess resolution   50
+[2026-12-16 10:54:48.268] [CoACD] [info] pca                     false
+[2026-12-16 10:54:48.268] [CoACD] [info] mcts max depth          3
+[2026-12-16 10:54:48.268] [CoACD] [info] mcts nodes              20
+[2026-12-16 10:54:48.268] [CoACD] [info] mcts iterations         20
+[2026-12-16 10:54:48.268] [CoACD] [info] merge                   false
+[2026-12-16 10:54:48.268] [CoACD] [info] decimate                false
+[2026-12-16 10:54:48.268] [CoACD] [info] max_ch_vertex           256
+[2026-12-16 10:54:48.268] [CoACD] [info] extrude                 false
+[2026-12-16 10:54:48.268] [CoACD] [info] extrude margin          0.01
+[2026-12-16 10:54:48.268] [CoACD] [info] approximate mode        ch
+[2026-12-16 10:54:48.268] [CoACD] [info] seed                    0
+[2026-12-16 10:54:48.269] [CoACD] [info]  - Manifold Check
+[2026-12-16 10:54:48.339] [CoACD] [info] [1/3] Edge check finish
+[2026-12-16 10:54:49.896] [CoACD] [info] [2/3] Self-intersection check finish
+[2026-12-16 10:54:49.897] [CoACD] [info] [3/3] Triangle orientation check finish. Reversed: false
+[2026-12-16 10:54:49.897] [CoACD] [info] Manifold Check Time: 1.627s
+[2026-12-16 10:54:49.901] [CoACD] [info] Mesh Manifoldness: true
+[2026-12-16 10:54:49.902] [CoACD] [info] # Points: 14354
+[2026-12-16 10:54:49.902] [CoACD] [info] # Triangles: 28796
+[2026-12-16 10:54:49.902] [CoACD] [info]  - Decomposition (MCTS)
+[2026-12-16 10:54:49.902] [CoACD] [info] iter 0 ---- waiting pool: 1
+[2026-12-16 10:54:49.902] [CoACD] [info] Processing [0.0%]
+[2026-12-16 10:54:56.616] [CoACD] [info] Processing [100.0%]
+[2026-12-16 10:54:56.616] [CoACD] [info] iter 1 ---- waiting pool: 2
+[2026-12-16 10:54:56.616] [CoACD] [info] Processing [0.0%]
+[2026-12-16 10:54:56.616] [CoACD] [info] Processing [50.0%]
+[2026-12-16 10:55:00.591] [CoACD] [info] Processing [100.0%]
+[2026-12-16 10:55:00.591] [CoACD] [info] iter 2 ---- waiting pool: 4
+[2026-12-16 10:55:00.591] [CoACD] [info] Processing [0.0%]
+[2026-12-16 10:55:00.591] [CoACD] [info] Processing [25.0%]
+[2026-12-16 10:55:00.591] [CoACD] [info] Processing [50.0%]
+[2026-12-16 10:55:00.591] [CoACD] [info] Processing [75.0%]
+[2026-12-16 10:55:04.032] [CoACD] [info] Processing [100.0%]
+[2026-12-16 10:55:04.033] [CoACD] [info] iter 3 ---- waiting pool: 8
+[2026-12-16 10:55:04.033] [CoACD] [info] Processing [25.0%]
+[2026-12-16 10:55:04.033] [CoACD] [info] Processing [12.5%]
+[2026-12-16 10:55:04.033] [CoACD] [info] Processing [62.5%]
+[2026-12-16 10:55:04.033] [CoACD] [info] Processing [0.0%]
+[2026-12-16 10:55:04.033] [CoACD] [info] Processing [37.5%]
+[2026-12-16 10:55:04.033] [CoACD] [info] Processing [87.5%]
+[2026-12-16 10:55:04.033] [CoACD] [info] Processing [75.0%]
+[2026-12-16 10:55:04.033] [CoACD] [info] Processing [50.0%]
+[2026-12-16 10:55:07.015] [CoACD] [info] Processing [100.0%]
+[2026-12-16 10:55:07.016] [CoACD] [info] iter 4 ---- waiting pool: 14
+[2026-12-16 10:55:07.016] [CoACD] [info] Processing [14.3%]
+[2026-12-16 10:55:07.016] [CoACD] [info] Processing [0.0%]
+[2026-12-16 10:55:07.016] [CoACD] [info] Processing [42.9%]
+[2026-12-16 10:55:07.016] [CoACD] [info] Processing [71.4%]
+[2026-12-16 10:55:07.016] [CoACD] [info] Processing [57.1%]
+[2026-12-16 10:55:07.016] [CoACD] [info] Processing [85.7%]
+[2026-12-16 10:55:07.016] [CoACD] [info] Processing [28.6%]
+[2026-12-16 10:55:09.317] [CoACD] [info] Processing [100.0%]
+[2026-12-16 10:55:09.318] [CoACD] [info] iter 5 ---- waiting pool: 24
+[2026-12-16 10:55:09.318] [CoACD] [info] Processing [50.0%]
+[2026-12-16 10:55:09.318] [CoACD] [info] Processing [87.5%]
+[2026-12-16 10:55:09.318] [CoACD] [info] Processing [0.0%]
+[2026-12-16 10:55:09.318] [CoACD] [info] Processing [25.0%]
+[2026-12-16 10:55:09.318] [CoACD] [info] Processing [75.0%]
+[2026-12-16 10:55:09.318] [CoACD] [info] Processing [12.5%]
+[2026-12-16 10:55:09.318] [CoACD] [info] Processing [62.5%]
+[2026-12-16 10:55:09.318] [CoACD] [info] Processing [37.5%]
+[2026-12-16 10:55:11.343] [CoACD] [info] Processing [100.0%]
+[2026-12-16 10:55:11.344] [CoACD] [info] iter 6 ---- waiting pool: 40
+[2026-12-16 10:55:11.344] [CoACD] [info] Processing [75.0%]
+[2026-12-16 10:55:11.344] [CoACD] [info] Processing [0.0%]
+[2026-12-16 10:55:11.344] [CoACD] [info] Processing [62.5%]
+[2026-12-16 10:55:11.344] [CoACD] [info] Processing [50.0%]
+[2026-12-16 10:55:11.344] [CoACD] [info] Processing [25.0%]
+[2026-12-16 10:55:11.344] [CoACD] [info] Processing [87.5%]
+[2026-12-16 10:55:11.403] [CoACD] [info] Processing [12.5%]
+[2026-12-16 10:55:12.257] [CoACD] [info] Processing [37.5%]
+[2026-12-16 10:55:13.057] [CoACD] [info] Processing [100.0%]
+[2026-12-16 10:55:13.058] [CoACD] [info] iter 7 ---- waiting pool: 32
+[2026-12-16 10:55:13.058] [CoACD] [info] Processing [87.5%]
+[2026-12-16 10:55:13.058] [CoACD] [info] Processing [0.0%]
+[2026-12-16 10:55:13.058] [CoACD] [info] Processing [62.5%]
+[2026-12-16 10:55:13.058] [CoACD] [info] Processing [50.0%]
+[2026-12-16 10:55:13.058] [CoACD] [info] Processing [37.5%]
+[2026-12-16 10:55:13.058] [CoACD] [info] Processing [75.0%]
+[2026-12-16 10:55:13.058] [CoACD] [info] Processing [25.0%]
+[2026-12-16 10:55:13.058] [CoACD] [info] Processing [12.5%]
+[2026-12-16 10:55:14.675] [CoACD] [info] Processing [100.0%]
+[2026-12-16 10:55:14.675] [CoACD] [info] iter 8 ---- waiting pool: 14
+[2026-12-16 10:55:14.675] [CoACD] [info] Processing [0.0%]
+[2026-12-16 10:55:14.675] [CoACD] [info] Processing [14.3%]
+[2026-12-16 10:55:14.675] [CoACD] [info] Processing [28.6%]
+[2026-12-16 10:55:14.675] [CoACD] [info] Processing [57.1%]
+[2026-12-16 10:55:14.675] [CoACD] [info] Processing [85.7%]
+[2026-12-16 10:55:14.675] [CoACD] [info] Processing [71.4%]
+[2026-12-16 10:55:14.675] [CoACD] [info] Processing [42.9%]
+[2026-12-16 10:55:14.942] [CoACD] [info] Processing [100.0%]
+[2026-12-16 10:55:14.942] [CoACD] [info] iter 9 ---- waiting pool: 4
+[2026-12-16 10:55:14.942] [CoACD] [info] Processing [25.0%]
+[2026-12-16 10:55:14.942] [CoACD] [info] Processing [50.0%]
+[2026-12-16 10:55:14.943] [CoACD] [info] Processing [0.0%]
+[2026-12-16 10:55:14.943] [CoACD] [info] Processing [75.0%]
+[2026-12-16 10:55:14.969] [CoACD] [info] Processing [100.0%]
+[2026-12-16 10:55:14.969] [CoACD] [info] Compute Time: 25.066915199975483s
+[2026-12-16 10:55:14.969] [CoACD] [info] # Convex Hulls: 72
+{'body': 'gripper_link', 'source': 'C:\\PlayBall\\rebot-b601-pingpong\\external\\SO-ARM100\\Simulation\\SO101\\assets\\wrist_roll_follower_so101_v1.stl', 'sha256': '4b17b410a12d64ec39554abc3e8054d8a97384b2dc4a8d95a5ecb2a93670f5f4', 'watertight': True, 'hull_inside_samples': 4972, 'hull_false_fill_samples': 3016, 'sample_count': 12000, 'hull_false_fill_estimate_mm3': 89835.05747240581, 'convex_parts': 72, 'part_files': ['assets\\so101\\contact_v1\\gripper_link_1_0.stl', 'assets\\so101\\contact_v1\\gripper_link_1_1.stl', 'assets\\so101\\contact_v1\\gripper_link_1_2.stl', 'assets\\so101\\contact_v1\\gripper_link_1_3.stl', 'assets\\so101\\contact_v1\\gripper_link_1_4.stl', 'assets\\so101\\contact_v1\\gripper_link_1_5.stl', 'assets\\so101\\contact_v1\\gripper_link_1_6.stl', 'assets\\so101\\contact_v1\\gripper_link_1_7.stl', 'assets\\so101\\contact_v1\\gripper_link_1_8.stl', 'assets\\so101\\contact_v1\\gripper_link_1_9.stl', 'assets\\so101\\contact_v1\\gripper_link_1_10.stl', 'assets\\so101\\contact_v1\\gripper_link_1_11.stl', 'assets\\so101\\contact_v1\\gripper_link_1_12.stl', 'assets\\so101\\contact_v1\\gripper_link_1_13.stl', 'assets\\so101\\contact_v1\\gripper_link_1_14.stl', 'assets\\so101\\contact_v1\\gripper_link_1_15.stl', 'assets\\so101\\contact_v1\\gripper_link_1_16.stl', 'assets\\so101\\contact_v1\\gripper_link_1_17.stl', 'assets\\so101\\contact_v1\\gripper_link_1_18.stl', 'assets\\so101\\contact_v1\\gripper_link_1_19.stl', 'assets\\so101\\contact_v1\\gripper_link_1_20.stl', 'assets\\so101\\contact_v1\\gripper_link_1_21.stl', 'assets\\so101\\contact_v1\\gripper_link_1_22.stl', 'assets\\so101\\contact_v1\\gripper_link_1_23.stl', 'assets\\so101\\contact_v1\\gripper_link_1_24.stl', 'assets\\so101\\contact_v1\\gripper_link_1_25.stl', 'assets\\so101\\contact_v1\\gripper_link_1_26.stl', 'assets\\so101\\contact_v1\\gripper_link_1_27.stl', 'assets\\so101\\contact_v1\\gripper_link_1_28.stl', 'assets\\so101\\contact_v1\\gripper_link_1_29.stl', 'assets\\so101\\contact_v1\\gripper_link_1_30.stl', 'assets\\so101\\contact_v1\\gripper_link_1_31.stl', 'assets\\so101\\contact_v1\\gripper_link_1_32.stl', 'assets\\so101\\contact_v1\\gripper_link_1_33.stl', 'assets\\so101\\contact_v1\\gripper_link_1_34.stl', 'assets\\so101\\contact_v1\\gripper_link_1_35.stl', 'assets\\so101\\contact_v1\\gripper_link_1_36.stl', 'assets\\so101\\contact_v1\\gripper_link_1_37.stl', 'assets\\so101\\contact_v1\\gripper_link_1_38.stl', 'assets\\so101\\contact_v1\\gripper_link_1_39.stl', 'assets\\so101\\contact_v1\\gripper_link_1_40.stl', 'assets\\so101\\contact_v1\\gripper_link_1_41.stl', 'assets\\so101\\contact_v1\\gripper_link_1_42.stl', 'assets\\so101\\contact_v1\\gripper_link_1_43.stl', 'assets\\so101\\contact_v1\\gripper_link_1_44.stl', 'assets\\so101\\contact_v1\\gripper_link_1_45.stl', 'assets\\so101\\contact_v1\\gripper_link_1_46.stl', 'assets\\so101\\contact_v1\\gripper_link_1_47.stl', 'assets\\so101\\contact_v1\\gripper_link_1_48.stl', 'assets\\so101\\contact_v1\\gripper_link_1_49.stl', 'assets\\so101\\contact_v1\\gripper_link_1_50.stl', 'assets\\so101\\contact_v1\\gripper_link_1_51.stl', 'assets\\so101\\contact_v1\\gripper_link_1_52.stl', 'assets\\so101\\contact_v1\\gripper_link_1_53.stl', 'assets\\so101\\contact_v1\\gripper_link_1_54.stl', 'assets\\so101\\contact_v1\\gripper_link_1_55.stl', 'assets\\so101\\contact_v1\\gripper_link_1_56.stl', 'assets\\so101\\contact_v1\\gripper_link_1_57.stl', 'assets\\so101\\contact_v1\\gripper_link_1_58.stl', 'assets\\so101\\contact_v1\\gripper_link_1_59.stl', 'assets\\so101\\contact_v1\\gripper_link_1_60.stl', 'assets\\so101\\contact_v1\\gripper_link_1_61.stl', 'assets\\so101\\contact_v1\\gripper_link_1_62.stl', 'assets\\so101\\contact_v1\\gripper_link_1_63.stl', 'assets\\so101\\contact_v1\\gripper_link_1_64.stl', 'assets\\so101\\contact_v1\\gripper_link_1_65.stl', 'assets\\so101\\contact_v1\\gripper_link_1_66.stl', 'assets\\so101\\contact_v1\\gripper_link_1_67.stl', 'assets\\so101\\contact_v1\\gripper_link_1_68.stl', 'assets\\so101\\contact_v1\\gripper_link_1_69.stl', 'assets\\so101\\contact_v1\\gripper_link_1_70.stl', 'assets\\so101\\contact_v1\\gripper_link_1_71.stl']}
+C:\PlayBall\rebot-b601-pingpong\assets\so101\contact_v1\so101_contact_v1.urdf

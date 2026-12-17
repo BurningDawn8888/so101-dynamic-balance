@@ -1,0 +1,9 @@
+{
+  "created_at": "2026-12-16T16:55:54.120859+00:00",
+  "library": "rsl_rl",
+  "metadata": {
+    "agent": "rsl_rl_cfg_entry_point"
+  },
+  "task": "Rebot-SO101-Dynamic-Balance-Robust-v1",
+  "version": 1
+}

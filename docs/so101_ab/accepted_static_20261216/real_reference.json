@@ -1,0 +1,27 @@
+{
+  "description": "SO-101 pose saved from the manual J2-J5 tuner",
+  "saved_at": "2026-12-16T10:20:16",
+  "joint_names": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex",
+    "wrist_roll"
+  ],
+  "measured_arm_deg": [
+    3.6043956043956045,
+    -47.42857142857143,
+    46.285714285714285,
+    15.692307692307692,
+    88.04395604395604
+  ],
+  "desired_arm_deg": [
+    3.78021978021978,
+    -47.55494505494506,
+    41.78021978021978,
+    13.934065934065934,
+    88.04395604395604
+  ],
+  "j1_locked": true,
+  "gripper_commanded": false
+}

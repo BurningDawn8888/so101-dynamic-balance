@@ -1,0 +1,31 @@
+{
+  "description": "Local SO-101 mapping: loaded real tray reference corresponds to the stable simulated level pose.",
+  "joint_names": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex",
+    "wrist_roll"
+  ],
+  "real_reference_deg": [
+    2.10989010989011,
+    -104.13186813186813,
+    96.3076923076923,
+    23.34065934065934,
+    89.01098901098901
+  ],
+  "sim_reference_rad": [
+    -0.01735,
+    0.25359,
+    -0.31131,
+    0.02660,
+    0.03499
+  ],
+  "direction": [1, 1, 1, 1, 1],
+  "camera_xy_to_policy_xy": [
+    [0, 1],
+    [1, 0]
+  ],
+  "source_real_log": "strict read-only sample after user manually restored physical tray level, 2026-12-14 23:31",
+  "notes": "Direction follows the official SO101 new-calibration convention. Ball tests show J4+ rolls toward camera y+ and J5+ toward camera x+, so camera x/y are swapped for the policy. J4 has about 1-1.5 deg reversal deadband. Physical level must be verified, not inferred from a returned servo target."
+}

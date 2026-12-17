@@ -1,0 +1,413 @@
+{
+  "axis": "J5",
+  "joint": "wrist_roll",
+  "home_deg": {
+    "shoulder_pan": 2.10989010989011,
+    "shoulder_lift": -104.21978021978022,
+    "elbow_flex": 96.3076923076923,
+    "wrist_flex": 27.47252747252747,
+    "wrist_roll": 88.74725274725274
+  },
+  "samples": [
+    {
+      "t": 261265.5419949,
+      "phase": "baseline",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": 3.3799705449190043,
+      "ball_y_mm": 70.72901325478645,
+      "axis": "J5",
+      "joint_deg": 88.74725274725274,
+      "markers": 4
+    },
+    {
+      "t": 261265.7299966,
+      "phase": "baseline",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": 3.2070019459338255,
+      "ball_y_mm": 70.46102577175765,
+      "axis": "J5",
+      "joint_deg": 88.74725274725274,
+      "markers": 4
+    },
+    {
+      "t": 261265.9389771,
+      "phase": "baseline",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": 3.208423103253864,
+      "ball_y_mm": 70.29360427069909,
+      "axis": "J5",
+      "joint_deg": 88.74725274725274,
+      "markers": 4
+    },
+    {
+      "t": 261266.1311798,
+      "phase": "baseline",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": 3.2293966346707066,
+      "ball_y_mm": 70.19386347685014,
+      "axis": "J5",
+      "joint_deg": 88.74725274725274,
+      "markers": 4
+    },
+    {
+      "t": 261266.3389829,
+      "phase": "baseline",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": 3.169356558214062,
+      "ball_y_mm": 70.26343906048646,
+      "axis": "J5",
+      "joint_deg": 88.74725274725274,
+      "markers": 4
+    },
+    {
+      "t": 261266.530616,
+      "phase": "baseline",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": 3.1372353465286693,
+      "ball_y_mm": 70.37077464130385,
+      "axis": "J5",
+      "joint_deg": 88.74725274725274,
+      "markers": 4
+    },
+    {
+      "t": 261266.7382966,
+      "phase": "tilt_positive",
+      "command_offset_deg": 4.00003045797348e-07,
+      "ball_x_mm": 3.237052546685149,
+      "ball_y_mm": 70.32462523155607,
+      "axis": "J5",
+      "joint_deg": 88.74725274725274,
+      "markers": 4
+    },
+    {
+      "t": 261266.9309932,
+      "phase": "tilt_positive",
+      "command_offset_deg": 0.4153711999533698,
+      "ball_x_mm": 3.3756688698050965,
+      "ball_y_mm": 70.4274986840137,
+      "axis": "J5",
+      "joint_deg": 88.74725274725274,
+      "markers": 4
+    },
+    {
+      "t": 261267.1389664,
+      "phase": "tilt_positive",
+      "command_offset_deg": 0.8007557999808341,
+      "ball_x_mm": 3.7208649265924265,
+      "ball_y_mm": 70.29640074155466,
+      "axis": "J5",
+      "joint_deg": 89.45054945054945,
+      "markers": 4
+    },
+    {
+      "t": 261267.3299663,
+      "phase": "tilt_positive",
+      "command_offset_deg": 1.2167049999698065,
+      "ball_x_mm": 3.768901572136187,
+      "ball_y_mm": 70.41270642287603,
+      "axis": "J5",
+      "joint_deg": 89.8021978021978,
+      "markers": 4
+    },
+    {
+      "t": 261267.5379715,
+      "phase": "tilt_positive",
+      "command_offset_deg": 1.59870360000059,
+      "ball_x_mm": 3.871148492872109,
+      "ball_y_mm": 70.50731271285898,
+      "axis": "J5",
+      "joint_deg": 90.24175824175825,
+      "markers": 4
+    },
+    {
+      "t": 261267.7295884,
+      "phase": "tilt_positive",
+      "command_offset_deg": 2.0147006000042893,
+      "ball_x_mm": 5.007363770250365,
+      "ball_y_mm": 70.85419734904269,
+      "axis": "J5",
+      "joint_deg": 90.5934065934066,
+      "markers": 4
+    },
+    {
+      "t": 261267.9379699,
+      "phase": "tilt_positive",
+      "command_offset_deg": 2.397945199976675,
+      "ball_x_mm": 5.4076564153971844,
+      "ball_y_mm": 69.9696568080357,
+      "axis": "J5",
+      "joint_deg": 90.94505494505495,
+      "markers": 3
+    },
+    {
+      "t": 261268.1309725,
+      "phase": "tilt_positive",
+      "command_offset_deg": 2.8148201999720186,
+      "ball_x_mm": 5.669623081392672,
+      "ball_y_mm": 70.26045921449284,
+      "axis": "J5",
+      "joint_deg": 91.47252747252747,
+      "markers": 3
+    },
+    {
+      "t": 261268.3382292,
+      "phase": "tilt_positive",
+      "command_offset_deg": 3.200698399974499,
+      "ball_x_mm": 9.273082075835319,
+      "ball_y_mm": 69.887413058611,
+      "axis": "J5",
+      "joint_deg": 91.82417582417582,
+      "markers": 3
+    },
+    {
+      "t": 261268.530054,
+      "phase": "tilt_positive",
+      "command_offset_deg": 3.6152213999885134,
+      "ball_x_mm": 20.405007363770252,
+      "ball_y_mm": 69.47717231222387,
+      "axis": "J5",
+      "joint_deg": 92.17582417582418,
+      "markers": 3
+    },
+    {
+      "t": 261268.7379777,
+      "phase": "tilt_positive",
+      "command_offset_deg": 3.998877600010019,
+      "ball_x_mm": 46.533045817896266,
+      "ball_y_mm": 68.22060945985595,
+      "axis": "J5",
+      "joint_deg": 92.61538461538461,
+      "markers": 3
+    },
+    {
+      "t": 261268.9309587,
+      "phase": "tilt_positive",
+      "command_offset_deg": 4.414715599967167,
+      "ball_x_mm": 71.57162201422128,
+      "ball_y_mm": 66.06376636712997,
+      "axis": "J5",
+      "joint_deg": 93.05494505494505,
+      "markers": 3
+    },
+    {
+      "t": 261269.1385122,
+      "phase": "tilt_positive",
+      "command_offset_deg": 4.800677199964412,
+      "ball_x_mm": 69.71462783476392,
+      "ball_y_mm": 66.98640309307115,
+      "axis": "J5",
+      "joint_deg": 93.4065934065934,
+      "markers": 3
+    },
+    {
+      "t": 261269.3302175,
+      "phase": "tilt_positive",
+      "command_offset_deg": 5.0,
+      "ball_x_mm": 70.50106267690308,
+      "ball_y_mm": 66.84830633284241,
+      "axis": "J5",
+      "joint_deg": 93.4065934065934,
+      "markers": 3
+    },
+    {
+      "t": 261269.5382225,
+      "phase": "tilt_hold",
+      "command_offset_deg": 5.0,
+      "ball_x_mm": 70.72068496726573,
+      "ball_y_mm": 67.09350945496595,
+      "axis": "J5",
+      "joint_deg": 93.4065934065934,
+      "markers": 3
+    },
+    {
+      "t": 261269.7302547,
+      "phase": "tilt_hold",
+      "command_offset_deg": 5.0,
+      "ball_x_mm": 69.939247097639,
+      "ball_y_mm": 67.23930797099365,
+      "axis": "J5",
+      "joint_deg": 93.4065934065934,
+      "markers": 3
+    },
+    {
+      "t": 261269.9379584,
+      "phase": "tilt_hold",
+      "command_offset_deg": 5.0,
+      "ball_x_mm": 70.82331391953932,
+      "ball_y_mm": 66.66632178956877,
+      "axis": "J5",
+      "joint_deg": 93.4065934065934,
+      "markers": 3
+    },
+    {
+      "t": 261270.1302891,
+      "phase": "return",
+      "command_offset_deg": 4.999999799998477,
+      "ball_x_mm": 69.73855829028213,
+      "ball_y_mm": 66.97321536439156,
+      "axis": "J5",
+      "joint_deg": 93.4065934065934,
+      "markers": 3
+    },
+    {
+      "t": 261270.3382377,
+      "phase": "return",
+      "command_offset_deg": 4.6153378000017256,
+      "ball_x_mm": 71.08877999441964,
+      "ball_y_mm": 66.59792286306839,
+      "axis": "J5",
+      "joint_deg": 93.4065934065934,
+      "markers": 3
+    },
+    {
+      "t": 261270.5300303,
+      "phase": "return",
+      "command_offset_deg": 4.199436399969272,
+      "ball_x_mm": 70.49372767138024,
+      "ball_y_mm": 66.31482221241026,
+      "axis": "J5",
+      "joint_deg": 93.23076923076923,
+      "markers": 3
+    },
+    {
+      "t": 261270.7382452,
+      "phase": "return",
+      "command_offset_deg": 3.8158408000017516,
+      "ball_x_mm": 70.0217506285093,
+      "ball_y_mm": 66.6183997534863,
+      "axis": "J5",
+      "joint_deg": 92.7032967032967,
+      "markers": 3
+    },
+    {
+      "t": 261270.9291986,
+      "phase": "return",
+      "command_offset_deg": 3.3994067999883555,
+      "ball_x_mm": 70.40711348116486,
+      "ball_y_mm": 67.04502201220777,
+      "axis": "J5",
+      "joint_deg": 92.35164835164835,
+      "markers": 3
+    },
+    {
+      "t": 261271.1389517,
+      "phase": "return",
+      "command_offset_deg": 3.0174066000035964,
+      "ball_x_mm": 69.67093870811857,
+      "ball_y_mm": 68.03101484835236,
+      "axis": "J5",
+      "joint_deg": 92.0,
+      "markers": 4
+    },
+    {
+      "t": 261271.3299613,
+      "phase": "return",
+      "command_offset_deg": 2.597838199988473,
+      "ball_x_mm": 69.33912139577964,
+      "ball_y_mm": 67.94175699989646,
+      "axis": "J5",
+      "joint_deg": 91.64835164835165,
+      "markers": 4
+    },
+    {
+      "t": 261271.5379477,
+      "phase": "return",
+      "command_offset_deg": 2.2159760000067763,
+      "ball_x_mm": 69.35542650180642,
+      "ball_y_mm": 67.95630476085006,
+      "axis": "J5",
+      "joint_deg": 91.12087912087912,
+      "markers": 4
+    },
+    {
+      "t": 261271.7299454,
+      "phase": "return",
+      "command_offset_deg": 1.7999931999947876,
+      "ball_x_mm": 69.12998205081001,
+      "ball_y_mm": 67.86278344043401,
+      "axis": "J5",
+      "joint_deg": 90.68131868131869,
+      "markers": 4
+    },
+    {
+      "t": 261271.9375488,
+      "phase": "return",
+      "command_offset_deg": 1.416010599990841,
+      "ball_x_mm": 69.05956599779088,
+      "ball_y_mm": 67.84977908689248,
+      "axis": "J5",
+      "joint_deg": 90.50549450549451,
+      "markers": 4
+    },
+    {
+      "t": 261272.1299541,
+      "phase": "return",
+      "command_offset_deg": 1.0008059999672696,
+      "ball_x_mm": 69.1395022767282,
+      "ball_y_mm": 68.27013602839654,
+      "axis": "J5",
+      "joint_deg": 89.97802197802197,
+      "markers": 4
+    },
+    {
+      "t": 261272.3385276,
+      "phase": "return",
+      "command_offset_deg": 0.6160017999936827,
+      "ball_x_mm": 69.09132045920012,
+      "ball_y_mm": 68.23483631431793,
+      "axis": "J5",
+      "joint_deg": 89.62637362637362,
+      "markers": 4
+    },
+    {
+      "t": 261272.5295324,
+      "phase": "return",
+      "command_offset_deg": 0.1988452000077814,
+      "ball_x_mm": 68.73204271993512,
+      "ball_y_mm": 68.0051895164074,
+      "axis": "J5",
+      "joint_deg": 89.0989010989011,
+      "markers": 4
+    },
+    {
+      "t": 261272.738917,
+      "phase": "return",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": 68.83580248556012,
+      "ball_y_mm": 67.90129221942885,
+      "axis": "J5",
+      "joint_deg": 89.0989010989011,
+      "markers": 4
+    },
+    {
+      "t": 261272.929539,
+      "phase": "settle",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": 68.66194757340759,
+      "ball_y_mm": 67.84461402050349,
+      "axis": "J5",
+      "joint_deg": 89.0989010989011,
+      "markers": 4
+    },
+    {
+      "t": 261273.1384678,
+      "phase": "settle",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": 68.77120859317469,
+      "ball_y_mm": 68.04200207537508,
+      "axis": "J5",
+      "joint_deg": 89.0989010989011,
+      "markers": 4
+    },
+    {
+      "t": 261273.3305231,
+      "phase": "settle",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": 68.63085020624308,
+      "ball_y_mm": 67.84977908689248,
+      "axis": "J5",
+      "joint_deg": 89.0989010989011,
+      "markers": 4
+    }
+  ]
+}

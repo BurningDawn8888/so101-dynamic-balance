@@ -1,0 +1,23 @@
+[
+  {
+    "path": "external/ReBot_Arm_DigitalTwin_RS",
+    "url": "https://github.com/Yang-Ci/ReBot_Arm_DigitalTwin_RS.git",
+    "commit": "f1b95a6d748a403bd4a5f447d4a925f1789b083e",
+    "included": false,
+    "note": "Install separately using the upstream instructions."
+  },
+  {
+    "path": "external/reBotArm_control_py",
+    "url": "https://github.com/Seeed-Projects/reBotArm_control_py.git",
+    "commit": "131dcf2c252802be54903e3f14c3222e16ce4125",
+    "included": false,
+    "note": "Install separately using the upstream instructions."
+  },
+  {
+    "path": "external/SO-ARM100",
+    "url": "https://github.com/TheRobotStudio/SO-ARM100.git",
+    "commit": "141aea7bcac2744d92998e30268c413202a56f96",
+    "included": true,
+    "note": "SO101 simulation subtree, license and README included; generated paddle URDF is a local derivative."
+  }
+]

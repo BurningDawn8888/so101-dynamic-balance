@@ -7,7 +7,11 @@ from .actions import (  # noqa: F401
     DelayedEMAJointPositionToLimitsActionCfg,
     joint_pos_rel_believed,
 )
-from .rewards import ee_orientation_error, ee_position_error, ee_position_tanh, pose_command_wxyz  # noqa: F401
+from .rewards import (  # noqa: F401
+    ee_orientation_error, ee_position_error, ee_position_tanh,
+    paddle_angular_velocity_l2, paddle_normal_b as paddle_normal_base, paddle_tilt_error, paddle_tilt_tanh,
+    pose_command_wxyz, position_command,
+)
 from .ball import (  # noqa: F401
     BallApexEvent,
     BallStateObservation,
@@ -63,4 +67,8 @@ from .table_tennis import (  # noqa: F401
     tt_wall,
     tt_zone_out,
     zone_violation,
+)
+from .tray_ball import (  # noqa: F401
+    ball_center_distance, ball_centered_tanh, ball_out_of_tray,
+    ball_planar_speed, ball_pos_paddle, ball_vel_paddle, reset_ball_on_tray,
 )

@@ -1,0 +1,1 @@
+C:\PlayBall\rebot-b601-pingpong\logs\rsl_rl\so101_dynamic_balance_real_response_v2\2026-12-16_13-16-19_real_response_fit_v2\model_599.pt

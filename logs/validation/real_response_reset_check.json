@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "partial_reset_cycles": 20,
+  "shape": [
+    8,
+    48
+  ],
+  "fit_path": "C:\\PlayBall\\rebot-b601-pingpong\\output\\real_actuator_fit_20261216\\fit.json",
+  "fit_sha256": "0b14f86f2f4023a4874acc87035d30601a21a01fbdded4fcbdddacaca6ab19a5",
+  "maximum_material_readback_error": 0.0,
+  "scales_seen": [
+    0.800000011920929,
+    1.0,
+    1.2000000476837158
+  ],
+  "reference_pose_unchanged": true,
+  "nonreset_filter_memory_unchanged": true
+}

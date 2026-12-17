@@ -1,0 +1,630 @@
+{
+  "old_nominal": {
+    "paired": {
+      "seed": true,
+      "num_envs": true,
+      "seconds": true,
+      "control_dt": true,
+      "physics_dt": true,
+      "obs_delay_ms_effective": true,
+      "command_delay_ms_effective": true,
+      "deadband_deg": true,
+      "friction_scale": true,
+      "response_enabled": true,
+      "response_scale": true,
+      "response_fit_sha256": true,
+      "response_parameters": true,
+      "materials": true,
+      "starts": true
+    },
+    "baseline": {
+      "checks": {
+        "starts_correct": true,
+        "600_frames": true,
+        "timing": true,
+        "stable_agrees": true,
+        "checkpoint_hash": true,
+        "fit_hash": true
+      },
+      "groups": {
+        "original8": {
+          "stable": 8,
+          "total": 8,
+          "complete": 8,
+          "mean_final_distance_mm": 7.51715852616249,
+          "mean_final_speed_mm_s": 2.3185420351777974,
+          "mean_radial_overshoot_mm": 38.33158648032062,
+          "max_radial_overshoot_mm": 89.40788408533355
+        },
+        "far3": {
+          "stable": 2,
+          "total": 3,
+          "complete": 3,
+          "mean_final_distance_mm": 6.971616116051834,
+          "mean_final_speed_mm_s": 4.6700632578258885,
+          "mean_radial_overshoot_mm": 45.745983985703305,
+          "max_radial_overshoot_mm": 64.97403234243393
+        }
+      },
+      "final_distance_mm": [
+        7.076159994255274,
+        6.703928095114573,
+        6.563074353357892,
+        9.739142367394816,
+        9.64822726919125,
+        6.486692392316951,
+        6.816221536925209,
+        7.103822200743961,
+        6.745698416722292,
+        6.866497749371913,
+        7.302652182061296
+      ],
+      "final_speed_mm_s": [
+        0.803117449421224,
+        3.851726913005476,
+        3.1383201714565225,
+        1.4483311668211,
+        1.8226999927297687,
+        2.742222021373769,
+        4.4283914730526925,
+        0.31352709356182834,
+        4.096453349786834,
+        8.983980685192256,
+        0.9297557384985786
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    "candidate": {
+      "checks": {
+        "starts_correct": true,
+        "600_frames": true,
+        "timing": true,
+        "stable_agrees": true,
+        "checkpoint_hash": true,
+        "fit_hash": true
+      },
+      "groups": {
+        "original8": {
+          "stable": 3,
+          "total": 8,
+          "complete": 8,
+          "mean_final_distance_mm": 10.14426818316695,
+          "mean_final_speed_mm_s": 2.195944262089125,
+          "mean_radial_overshoot_mm": 33.77071304971271,
+          "max_radial_overshoot_mm": 74.28578612646473
+        },
+        "far3": {
+          "stable": 0,
+          "total": 3,
+          "complete": 3,
+          "mean_final_distance_mm": 20.20251277395289,
+          "mean_final_speed_mm_s": 5.6784051365508,
+          "mean_radial_overshoot_mm": 67.58624450296793,
+          "max_radial_overshoot_mm": 88.06741783615422
+        }
+      },
+      "final_distance_mm": [
+        12.001025513030724,
+        10.172091087456428,
+        8.652045428084346,
+        9.258500301398328,
+        10.657000679528032,
+        10.404257014960177,
+        12.349273033879873,
+        7.659952406997699,
+        8.62425847419458,
+        39.636012930449624,
+        12.347266917214473
+      ],
+      "final_speed_mm_s": [
+        1.9814700171002368,
+        0.39767861202371796,
+        3.111363601281279,
+        2.945914325112188,
+        1.4260537940302462,
+        5.2323026860327495,
+        0.9634332649845093,
+        1.5093377961480736,
+        1.3278750209493437,
+        15.464970198675607,
+        0.2423701900274478
+      ],
+      "stable": [
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  "long_j5_nominal": {
+    "paired": {
+      "seed": true,
+      "num_envs": true,
+      "seconds": true,
+      "control_dt": true,
+      "physics_dt": true,
+      "obs_delay_ms_effective": true,
+      "command_delay_ms_effective": true,
+      "deadband_deg": true,
+      "friction_scale": true,
+      "response_enabled": true,
+      "response_scale": true,
+      "response_fit_sha256": true,
+      "response_parameters": true,
+      "materials": true,
+      "starts": true
+    },
+    "baseline": {
+      "checks": {
+        "starts_correct": true,
+        "600_frames": true,
+        "timing": true,
+        "stable_agrees": true,
+        "checkpoint_hash": true,
+        "fit_hash": true
+      },
+      "groups": {
+        "original8": {
+          "stable": 6,
+          "total": 8,
+          "complete": 8,
+          "mean_final_distance_mm": 8.780711678497436,
+          "mean_final_speed_mm_s": 1.8271851540023012,
+          "mean_radial_overshoot_mm": 50.44616553620251,
+          "max_radial_overshoot_mm": 85.87610457293474
+        },
+        "far3": {
+          "stable": 2,
+          "total": 3,
+          "complete": 3,
+          "mean_final_distance_mm": 14.710910717575645,
+          "mean_final_speed_mm_s": 6.9592323615766345,
+          "mean_radial_overshoot_mm": 57.02082196206442,
+          "max_radial_overshoot_mm": 78.57990672108286
+        }
+      },
+      "final_distance_mm": [
+        7.072525074695072,
+        6.602228894021621,
+        7.041620046602276,
+        7.236100559385562,
+        17.15089133785551,
+        10.161231254373414,
+        8.14529123276282,
+        6.835805028283224,
+        28.381416920657756,
+        7.251104163183927,
+        8.500211068885259
+      ],
+      "final_speed_mm_s": [
+        1.3933224516732472,
+        0.17126338912009445,
+        3.3340310445143717,
+        4.764164290109612,
+        1.5088620884522133,
+        2.4660843134355774,
+        0.33483339206038265,
+        0.6449202626529091,
+        11.601263266044745,
+        7.1947803283594975,
+        2.0816534903256607
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    "candidate": {
+      "checks": {
+        "starts_correct": true,
+        "600_frames": true,
+        "timing": true,
+        "stable_agrees": true,
+        "checkpoint_hash": true,
+        "fit_hash": true
+      },
+      "groups": {
+        "original8": {
+          "stable": 8,
+          "total": 8,
+          "complete": 8,
+          "mean_final_distance_mm": 6.733236287092032,
+          "mean_final_speed_mm_s": 2.728807362194947,
+          "mean_radial_overshoot_mm": 42.06445207216975,
+          "max_radial_overshoot_mm": 86.88408379195442
+        },
+        "far3": {
+          "stable": 3,
+          "total": 3,
+          "complete": 3,
+          "mean_final_distance_mm": 7.563176523663764,
+          "mean_final_speed_mm_s": 1.201531249317432,
+          "mean_radial_overshoot_mm": 47.66665954223246,
+          "max_radial_overshoot_mm": 72.39296799646027
+        }
+      },
+      "final_distance_mm": [
+        7.507535961059178,
+        6.458989017492949,
+        6.757040986505226,
+        6.878042909359886,
+        6.4587502014125215,
+        6.456869464271376,
+        6.721363514009163,
+        6.627298242625951,
+        6.462702366107801,
+        8.622149974244916,
+        7.6046772306385755
+      ],
+      "final_speed_mm_s": [
+        2.9888929469090733,
+        2.485631370676654,
+        3.2701198790456907,
+        0.5102006468462,
+        4.825060475916313,
+        5.545774953831045,
+        0.6753097238047747,
+        1.529468900529827,
+        0.6193508557315576,
+        1.5885716639637502,
+        1.3966712282569886
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "long_j5_high": {
+    "paired": {
+      "seed": true,
+      "num_envs": true,
+      "seconds": true,
+      "control_dt": true,
+      "physics_dt": true,
+      "obs_delay_ms_effective": true,
+      "command_delay_ms_effective": true,
+      "deadband_deg": true,
+      "friction_scale": true,
+      "response_enabled": true,
+      "response_scale": true,
+      "response_fit_sha256": true,
+      "response_parameters": true,
+      "materials": true,
+      "starts": true
+    },
+    "baseline": {
+      "checks": {
+        "starts_correct": true,
+        "600_frames": true,
+        "timing": true,
+        "stable_agrees": true,
+        "checkpoint_hash": true,
+        "fit_hash": true
+      },
+      "groups": {
+        "original8": {
+          "stable": 0,
+          "total": 8,
+          "complete": 8,
+          "mean_final_distance_mm": 14.085603627496901,
+          "mean_final_speed_mm_s": 19.121157706241007,
+          "mean_radial_overshoot_mm": 59.70857767006028,
+          "max_radial_overshoot_mm": 89.93701202964654
+        },
+        "far3": {
+          "stable": 1,
+          "total": 3,
+          "complete": 3,
+          "mean_final_distance_mm": 8.309464283400926,
+          "mean_final_speed_mm_s": 10.153718974434968,
+          "mean_radial_overshoot_mm": 71.18394515695411,
+          "max_radial_overshoot_mm": 75.18798893902085
+        }
+      },
+      "final_distance_mm": [
+        7.912227036010273,
+        9.327832272558013,
+        31.391649842067356,
+        18.280467160146035,
+        15.598457950760531,
+        6.799020324631619,
+        12.842231426313898,
+        10.532943007487496,
+        7.239701898488345,
+        8.794159428636418,
+        8.894531523078014
+      ],
+      "final_speed_mm_s": [
+        3.956212007590416,
+        46.76279500129896,
+        35.25170254622552,
+        1.7383915608686888,
+        5.0473756119085875,
+        35.03142701252092,
+        11.832741389864653,
+        13.348616519650298,
+        26.410972836927456,
+        3.815859360074871,
+        0.23432472630257742
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    "candidate": {
+      "checks": {
+        "starts_correct": true,
+        "600_frames": true,
+        "timing": true,
+        "stable_agrees": true,
+        "checkpoint_hash": true,
+        "fit_hash": true
+      },
+      "groups": {
+        "original8": {
+          "stable": 6,
+          "total": 8,
+          "complete": 8,
+          "mean_final_distance_mm": 8.697787693755732,
+          "mean_final_speed_mm_s": 2.281243928673526,
+          "mean_radial_overshoot_mm": 55.9366482682398,
+          "max_radial_overshoot_mm": 91.05580061714866
+        },
+        "far3": {
+          "stable": 2,
+          "total": 3,
+          "complete": 3,
+          "mean_final_distance_mm": 7.893618829827777,
+          "mean_final_speed_mm_s": 8.705263678108025,
+          "mean_radial_overshoot_mm": 62.79926255436066,
+          "max_radial_overshoot_mm": 77.69789962229538
+        }
+      },
+      "final_distance_mm": [
+        9.124064511674003,
+        7.264486681832694,
+        11.8656652027915,
+        12.995959483777115,
+        6.5547038330265766,
+        7.040641755794406,
+        7.166956299717852,
+        7.569823781431701,
+        9.55251522212852,
+        6.480781371357244,
+        7.647559895997568
+      ],
+      "final_speed_mm_s": [
+        3.8922550187511677,
+        1.3607174410266702,
+        0.5045282086938818,
+        1.7158117766040508,
+        4.226740777590209,
+        0.7964364566463414,
+        2.9412772014102018,
+        2.8121845486656856,
+        2.9726959099895303,
+        15.74853774310961,
+        7.394557381224937
+      ],
+      "stable": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ]
+    }
+  },
+  "long_j5_combined": {
+    "paired": {
+      "seed": true,
+      "num_envs": true,
+      "seconds": true,
+      "control_dt": true,
+      "physics_dt": true,
+      "obs_delay_ms_effective": true,
+      "command_delay_ms_effective": true,
+      "deadband_deg": true,
+      "friction_scale": true,
+      "response_enabled": true,
+      "response_scale": true,
+      "response_fit_sha256": true,
+      "response_parameters": true,
+      "materials": true,
+      "starts": true
+    },
+    "baseline": {
+      "checks": {
+        "starts_correct": true,
+        "600_frames": true,
+        "timing": true,
+        "stable_agrees": true,
+        "checkpoint_hash": true,
+        "fit_hash": true
+      },
+      "groups": {
+        "original8": {
+          "stable": 5,
+          "total": 8,
+          "complete": 8,
+          "mean_final_distance_mm": 10.214556192913058,
+          "mean_final_speed_mm_s": 5.3315770265571265,
+          "mean_radial_overshoot_mm": 60.92401102558648,
+          "max_radial_overshoot_mm": 93.50813080282322
+        },
+        "far3": {
+          "stable": 2,
+          "total": 3,
+          "complete": 3,
+          "mean_final_distance_mm": 9.801228615859467,
+          "mean_final_speed_mm_s": 1.571452956354147,
+          "mean_radial_overshoot_mm": 62.838288295750715,
+          "max_radial_overshoot_mm": 89.35921084047902
+        }
+      },
+      "final_distance_mm": [
+        10.817353552706894,
+        7.838320434021952,
+        6.473525518204267,
+        6.457980928359339,
+        8.388685781245966,
+        15.740846766633151,
+        19.49034777391537,
+        6.509388788217515,
+        13.545747949835741,
+        6.458890638917508,
+        9.399047258825155
+      ],
+      "final_speed_mm_s": [
+        1.060914769628502,
+        0.591749331007382,
+        8.353461187211115,
+        2.278820365252175,
+        3.1920250909316574,
+        17.65892639321842,
+        4.289286060373904,
+        5.227433014833859,
+        1.8781350653539306,
+        0.7971197505420218,
+        2.039104053166489
+      ],
+      "stable": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    "candidate": {
+      "checks": {
+        "starts_correct": true,
+        "600_frames": true,
+        "timing": true,
+        "stable_agrees": true,
+        "checkpoint_hash": true,
+        "fit_hash": true
+      },
+      "groups": {
+        "original8": {
+          "stable": 7,
+          "total": 8,
+          "complete": 8,
+          "mean_final_distance_mm": 7.5332423063323075,
+          "mean_final_speed_mm_s": 2.2197190141300887,
+          "mean_radial_overshoot_mm": 50.082233192752696,
+          "max_radial_overshoot_mm": 90.139459641893
+        },
+        "far3": {
+          "stable": 2,
+          "total": 3,
+          "complete": 3,
+          "mean_final_distance_mm": 8.858910331214924,
+          "mean_final_speed_mm_s": 2.34990681175442,
+          "mean_radial_overshoot_mm": 43.76156453082624,
+          "max_radial_overshoot_mm": 88.42039769243296
+        }
+      },
+      "final_distance_mm": [
+        7.198265438655897,
+        6.763513657531274,
+        8.043433335690937,
+        6.694972395791602,
+        7.083894476518077,
+        10.883259034584281,
+        7.116966556684671,
+        6.481633555201719,
+        6.496029288958404,
+        10.674864715253197,
+        9.405836989433174
+      ],
+      "final_speed_mm_s": [
+        3.5547677832322173,
+        0.33993348679501817,
+        1.2836953105766253,
+        1.8584048592607416,
+        4.043415451452323,
+        0.3141908022468584,
+        4.186261256284739,
+        2.1770831631921865,
+        3.5538981475435203,
+        2.925029822823902,
+        0.5707924648958376
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true
+      ]
+    }
+  }
+}

@@ -1,0 +1,250 @@
+AppLauncher is deprecated; use isaaclab.app.launch_simulation.
+Warning: Possible version incompatibility. Attempting to load carb::ujitso::IFactory with version v0.3 against v0.2.
+[ISAACLAB] KitLauncher initialization complete
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.3
+   Devices:
+     "cpu"      : "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (32 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     \\?\C:\Users\ted88\AppData\Local\NVIDIA\warp\Cache\1.17.0
+[INFO]: Base environment:
+	Environment device    : cuda:0
+	Environment seed      : 20261217
+	Physics step-size     : 0.008333333333333333
+	Rendering step-size   : 0.05
+	Environment step-size : 0.05
+[INFO]: libcarb.so unavailable — Fabric notice suspension disabled (Linux x86_64 only)
+[INFO]: Registered backend 'physx' for factory Articulation.
+[INFO]: Registered backend 'physx' for factory RigidObject.
+[INFO]: Physics scene prim path: /physicsScene
+[INFO]: Time taken for scene creation Last: 3.867365 s, Mean: 3.867365 s, Std: 0.000000 s, N: 1
+[INFO]: Scene manager:  <class InteractiveScene>
+	Number of environments: 22
+	Environment spacing   : 1.0
+	Source prim name      : /World/envs/env_0
+	Global prim paths     : []
+	Replicate physics     : True
+[INFO]: Simulation parameters for joints in /World/envs/env_[^/]+/Robot:
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                               Simulation Joint Information (Prim path: /World/envs/env_[^/]+/Robot)                                                |
++-------+---------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+| Index | Name          | Stiffness | Damping | Armature | Static Friction | Dynamic Friction | Viscous Friction | Position Limits | Velocity Limits | Effort Limits |
++-------+---------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+|   0   | shoulder_pan  |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.920, 1.920] |      2.000      |     3.000     |
+|   1   | shoulder_lift |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.745, 1.745] |      2.000      |     3.000     |
+|   2   | elbow_flex    |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.690, 1.690] |      2.000      |     3.000     |
+|   3   | wrist_flex    |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.658, 1.658] |      2.000      |     3.000     |
+|   4   | wrist_roll    |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-2.744, 2.841] |      2.000      |     3.000     |
+|   5   | gripper       |   4.000   |  0.200  |  0.000   |      0.000      |      0.000       |      0.000       | [-0.175, 1.745] |      1.000      |     1.000     |
++-------+---------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+C:\PlayBall\rebot-b601-pingpong\scripts\evaluate_so101_dynamic_recovery.py:34: DeprecationWarning: The `root_state_w` property will be deprecated in IsaacLab 4.0. Please use `root_link_pose_w` and `root_com_vel_w` instead.
+  b=env.scene['ball'];state=t(b.data.root_state_w).clone()
+C:\PlayBall\rebot-b601-pingpong\scripts\evaluate_so101_dynamic_recovery.py:49: DeprecationWarning: The `root_state_w` property will be deprecated in IsaacLab 4.0. Please use `root_link_pose_w` and `root_com_vel_w` instead.
+  state=t(b.data.root_state_w).clone();delta=torch.zeros_like(local)
+[INFO]: Time taken for simulation start Last: 0.423295 s, Mean: 0.423295 s, Std: 0.000000 s, N: 1
+[INFO] Command Manager:  <CommandManager> contains 0 active terms.
++----------------------+
+| Active Command Terms |
++-------+------+-------+
+| Index | Name |  Type |
++-------+------+-------+
++-------+------+-------+
+
+[INFO] Event Manager:  <EventManager> contains 1 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++------------+------------------------+
+|   Index    | Name                   |
++------------+------------------------+
+|     0      | reset_scene            |
++------------+------------------------+
+
+[INFO] Recorder Manager:  <RecorderManager> contains 0 active terms.
++-----------------------+
+| Active Recorder Terms |
++------------+----------+
+|   Index    | Name     |
++------------+----------+
++------------+----------+
+
+[INFO] Action Manager:  <ActionManager> contains 1 active terms.
++--------------------------------+
+| Active Action Terms (shape: 2) |
++--------+--------+--------------+
+| Index  | Name   |    Dimension |
++--------+--------+--------------+
+|   0    | wrist  |            2 |
++--------+--------+--------------+
+
+[INFO] Observation Manager: <ObservationManager> contains 1 groups.
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'policy' (shape: (48,)) |
++-------------------+-------------------+--------------------+
+|       Index       | Name              |       Shape        |
++-------------------+-------------------+--------------------+
+|         0         | state             |       (48,)        |
++-------------------+-------------------+--------------------+
+
+[INFO] Termination Manager:  <TerminationManager> contains 2 active terms.
++------------------------------+
+|   Active Termination Terms   |
++-------+-----------+----------+
+| Index | Name      | Time Out |
++-------+-----------+----------+
+|   0   | time_out  |   True   |
+|   1   | ball_lost |  False   |
++-------+-----------+----------+
+
+[INFO] Reward Manager:  <RewardManager> contains 6 active terms.
++---------------------------------+
+|       Active Reward Terms       |
++-------+----------------+--------+
+| Index | Name           | Weight |
++-------+----------------+--------+
+|   0   | center         |    3.0 |
+|   1   | speed          |   -0.8 |
+|   2   | action_rate    | -0.005 |
+|   3   | lost           |  -10.0 |
+|   4   | command_effort |  -0.15 |
+|   5   | reversal       |  -0.08 |
++-------+----------------+--------+
+
+[INFO] Curriculum Manager:  <CurriculumManager> contains 0 active terms.
++-------------------------+
+| Active Curriculum Terms |
++-------------+-----------+
+|    Index    | Name      |
++-------------+-----------+
++-------------+-----------+
+
+[INFO]: Completed setting up the environment...
+EVAL_COMPLETE candidate nominal lost 0 mean_mm 16.606856230090465
+[INFO]: SimulationContext cleared
+Loading user config located at: 'c:/playball/isaaclab3/env_isaaclab/lib/site-packages/isaacsim/kit/data/Kit/IsaacLab/3.0/user.config.json'
+2026-12-16T21:37:30Z [0ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+2026-12-16T21:37:32Z [1,178ms] [Warning] [isaaclab.envs.common] env_cfg.viewer is deprecated. Set env_cfg.sim.default_visualizer_cfg = KitVisualizerCfg(eye=..., lookat=...) instead. The viewer values have been automatically forwarded for this run.
+2026-12-16T21:37:33Z [2,561ms] [Warning] [omni.ext._impl._internal] There is already a module 'warp' in 'C:\PlayBall\IsaacLab3\env_isaaclab\Lib\site-packages\warp\__init__.py'. Can't import another module with the same name in public space from 'c:\playball\isaaclab3\env_isaaclab\lib\site-packages\isaacsim\extscache\omni.warp.core-1.17.0+wx64'.
+2026-12-16T21:37:33Z [2,657ms] [Warning] [omni.usd] Encountered USD Warnings but USD Diagnostics are currently muted. To view USD Warnings, please set the '/persistent/app/usd/muteUsdDiagnostics' setting to false in Preferences page.
+2026-12-16T21:37:33Z [3,071ms] [Warning] [isaacsim.asset.importer.utils.impl.urdf_to_mjc_physx_conversion_utils] Stiffness and damping not available joint /so101_cardboard_paddle_proto/Physics/gripper, actuator will be created without gain parameters
+2026-12-16T21:37:33Z [3,072ms] [Warning] [isaacsim.asset.importer.utils.impl.urdf_to_mjc_physx_conversion_utils] Stiffness and damping not available joint /so101_cardboard_paddle_proto/Physics/wrist_roll, actuator will be created without gain parameters
+2026-12-16T21:37:33Z [3,072ms] [Warning] [isaacsim.asset.importer.utils.impl.urdf_to_mjc_physx_conversion_utils] Stiffness and damping not available joint /so101_cardboard_paddle_proto/Physics/wrist_flex, actuator will be created without gain parameters
+2026-12-16T21:37:33Z [3,073ms] [Warning] [isaacsim.asset.importer.utils.impl.urdf_to_mjc_physx_conversion_utils] Stiffness and damping not available joint /so101_cardboard_paddle_proto/Physics/elbow_flex, actuator will be created without gain parameters
+2026-12-16T21:37:33Z [3,073ms] [Warning] [isaacsim.asset.importer.utils.impl.urdf_to_mjc_physx_conversion_utils] Stiffness and damping not available joint /so101_cardboard_paddle_proto/Physics/shoulder_lift, actuator will be created without gain parameters
+2026-12-16T21:37:33Z [3,073ms] [Warning] [isaacsim.asset.importer.utils.impl.urdf_to_mjc_physx_conversion_utils] Stiffness and damping not available joint /so101_cardboard_paddle_proto/Physics/shoulder_pan, actuator will be created without gain parameters
+2026-12-16T21:37:36Z [5,272ms] [Warning] [usdrt.population.plugin] Last global time was not created. Did you call setEnableUsdNoticeHandling?
+2026-12-16T21:37:36Z [5,523ms] [Warning] [isaacsim.asset.transformer.rules.utils] omni.kit.material.library is not available; using hardcoded built-in MDL list (15 basename(s)).
+2026-12-16T21:37:58Z [27,872ms] [Warning] [isaaclab.envs.common] env_cfg.viewer is deprecated. Set env_cfg.sim.default_visualizer_cfg = KitVisualizerCfg(eye=..., lookat=...) instead. The viewer values have been automatically forwarded for this run.
+2026-12-16T21:37:59Z [28,307ms] [Warning] [isaacsim.asset.importer.utils.impl.urdf_to_mjc_physx_conversion_utils] Stiffness and damping not available joint /so101_cardboard_paddle_proto/Physics/gripper, actuator will be created without gain parameters
+2026-12-16T21:37:59Z [28,308ms] [Warning] [isaacsim.asset.importer.utils.impl.urdf_to_mjc_physx_conversion_utils] Stiffness and damping not available joint /so101_cardboard_paddle_proto/Physics/wrist_roll, actuator will be created without gain parameters
+2026-12-16T21:37:59Z [28,308ms] [Warning] [isaacsim.asset.importer.utils.impl.urdf_to_mjc_physx_conversion_utils] Stiffness and damping not available joint /so101_cardboard_paddle_proto/Physics/wrist_flex, actuator will be created without gain parameters
+2026-12-16T21:37:59Z [28,308ms] [Warning] [isaacsim.asset.importer.utils.impl.urdf_to_mjc_physx_conversion_utils] Stiffness and damping not available jo[INFO]: Base environment:
+	Environment device    : cuda:0
+	Environment seed      : 20261217
+	Physics step-size     : 0.008333333333333333
+	Rendering step-size   : 0.05
+	Environment step-size : 0.05
+[INFO]: Physics scene prim path: /physicsScene
+[INFO]: Time taken for scene creation Last: 2.546813 s, Mean: 3.207089 s, Std: 0.933772 s, N: 2
+[INFO]: Scene manager:  <class InteractiveScene>
+	Number of environments: 22
+	Environment spacing   : 1.0
+	Source prim name      : /World/envs/env_0
+	Global prim paths     : []
+	Replicate physics     : True
+[INFO]: Simulation parameters for joints in /World/envs/env_[^/]+/Robot:
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                               Simulation Joint Information (Prim path: /World/envs/env_[^/]+/Robot)                                                |
++-------+---------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+| Index | Name          | Stiffness | Damping | Armature | Static Friction | Dynamic Friction | Viscous Friction | Position Limits | Velocity Limits | Effort Limits |
++-------+---------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+|   0   | shoulder_pan  |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.920, 1.920] |      2.000      |     3.000     |
+|   1   | shoulder_lift |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.745, 1.745] |      2.000      |     3.000     |
+|   2   | elbow_flex    |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.690, 1.690] |      2.000      |     3.000     |
+|   3   | wrist_flex    |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.658, 1.658] |      2.000      |     3.000     |
+|   4   | wrist_roll    |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-2.744, 2.841] |      2.000      |     3.000     |
+|   5   | gripper       |   4.000   |  0.200  |  0.000   |      0.000      |      0.000       |      0.000       | [-0.175, 1.745] |      1.000      |     1.000     |
++-------+---------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+[INFO]: Time taken for simulation start Last: 0.254673 s, Mean: 0.338984 s, Std: 0.119234 s, N: 2
+[INFO] Command Manager:  <CommandManager> contains 0 active terms.
++----------------------+
+| Active Command Terms |
++-------+------+-------+
+| Index | Name |  Type |
++-------+------+-------+
++-------+------+-------+
+
+[INFO] Event Manager:  <EventManager> contains 1 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++------------+------------------------+
+|   Index    | Name                   |
++------------+------------------------+
+|     0      | reset_scene            |
++------------+------------------------+
+
+[INFO] Recorder Manager:  <RecorderManager> contains 0 active terms.
++-----------------------+
+| Active Recorder Terms |
++------------+----------+
+|   Index    | Name     |
++------------+----------+
++------------+----------+
+
+[INFO] Action Manager:  <ActionManager> contains 1 active terms.
++--------------------------------+
+| Active Action Terms (shape: 2) |
++--------+--------+--------------+
+| Index  | Name   |    Dimension |
++--------+--------+--------------+
+|   0    | wrist  |            2 |
++--------+--------+--------------+
+
+[INFO] Observation Manager: <ObservationManager> contains 1 groups.
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'policy' (shape: (48,)) |
++-------------------+-------------------+--------------------+
+|       Index       | Name              |       Shape        |
++-------------------+-------------------+--------------------+
+|         0         | state             |       (48,)        |
++-------------------+-------------------+--------------------+
+
+[INFO] Termination Manager:  <TerminationManager> contains 2 active terms.
++------------------------------+
+|   Active Termination Terms   |
++-------+-----------+----------+
+| Index | Name      | Time Out |
++-------+-----------+----------+
+|   0   | time_out  |   True   |
+|   1   | ball_lost |  False   |
++-------+-----------+----------+
+
+[INFO] Reward Manager:  <RewardManager> contains 6 active terms.
++---------------------------------+
+|       Active Reward Terms       |
++-------+----------------+--------+
+| Index | Name           | Weight |
++-------+----------------+--------+
+|   0   | center         |    3.0 |
+|   1   | speed          |   -0.8 |
+|   2   | action_rate    | -0.005 |
+|   3   | lost           |  -10.0 |
+|   4   | command_effort |  -0.15 |
+|   5   | reversal       |  -0.08 |
++-------+----------------+--------+
+
+[INFO] Curriculum Manager:  <CurriculumManager> contains 0 active terms.
++-------------------------+
+| Active Curriculum Terms |
++-------------+-----------+
+|    Index    | Name      |
++-------------+-----------+
++-------------+-----------+
+
+[INFO]: Completed setting up the environment...
+EVAL_COMPLETE candidate stress lost 0 mean_mm 31.503383426412913
+[INFO]: SimulationContext cleared
+int /so101_cardboard_paddle_proto/Physics/elbow_flex, actuator will be created without gain parameters
+2026-12-16T21:37:59Z [28,309ms] [Warning] [isaacsim.asset.importer.utils.impl.urdf_to_mjc_physx_conversion_utils] Stiffness and damping not available joint /so101_cardboard_paddle_proto/Physics/shoulder_lift, actuator will be created without gain parameters
+2026-12-16T21:37:59Z [28,309ms] [Warning] [isaacsim.asset.importer.utils.impl.urdf_to_mjc_physx_conversion_utils] Stiffness and damping not available joint /so101_cardboard_paddle_proto/Physics/shoulder_pan, actuator will be created without gain parameters
+[INFO] Using Python: "C:\PlayBall\IsaacLab3\env_isaaclab\Scripts\python.exe"

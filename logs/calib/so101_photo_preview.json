@@ -1,0 +1,16 @@
+{
+  "status": "approximate_photo_preview_not_motor_calibration",
+  "joint_deg": {
+    "shoulder_pan": 3.252747,
+    "shoulder_lift": -58.00000000000001,
+    "elbow_flex": 48.00000000000001,
+    "wrist_flex": 10.000516153435468,
+    "wrist_roll": 2.789281693194966
+  },
+  "method": "J2/J3 estimated from photo side-view link slopes; J4/J5 fitted to upward tray normal. Perspective and photo timestamp unverified.",
+  "tray_normal": [
+    -8.067169296060022e-16,
+    5.1463288248484115e-17,
+    1.0000000000000002
+  ]
+}

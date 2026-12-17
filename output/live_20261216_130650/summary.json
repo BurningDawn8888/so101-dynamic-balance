@@ -1,0 +1,47 @@
+{
+  "source": "logs\\real\\so101_neural\\live_20261216_130650.jsonl",
+  "samples": 88,
+  "duration_s": 4.953000000037719,
+  "start_distance_mm": 49.86845207519627,
+  "closest_distance_mm": 1.7175535798387964,
+  "closest_time_s": 2.25,
+  "largest_distance_mm": 75.59056190969841,
+  "final_distance_mm": 36.25152142125919,
+  "final_estimated_speed_mm_s": 112.88554651025413,
+  "max_interval_s": 0.11000000004423782,
+  "mean_interval_s": 0.056931034483192165,
+  "joints": {
+    "wrist_flex": {
+      "target_min_max_deg": [
+        -2.0679999998770615,
+        1.2539999999804419
+      ],
+      "measured_min_max_deg": [
+        -2.021978021978022,
+        0.0
+      ],
+      "final_target_offset_deg": -1.5179999998770626,
+      "final_measured_offset_deg": -2.021978021978022,
+      "max_relative_tracking_gap_deg": 2.022945055054951
+    },
+    "wrist_roll": {
+      "target_min_max_deg": [
+        -0.8779774645093141,
+        1.6800225353350982
+      ],
+      "measured_min_max_deg": [
+        -0.439560439560438,
+        1.4065934065934016
+      ],
+      "final_target_offset_deg": 0.27402253537610477,
+      "final_measured_offset_deg": 0.879120879120876,
+      "max_relative_tracking_gap_deg": 0.9314499920293429
+    }
+  },
+  "ending": {
+    "event": "end",
+    "samples": 88,
+    "stopped": false
+  },
+  "fault_events": []
+}

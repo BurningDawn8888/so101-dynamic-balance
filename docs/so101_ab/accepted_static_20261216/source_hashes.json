@@ -1,0 +1,22 @@
+[
+  {
+    "path": "external\\SO-ARM100\\Simulation\\SO101\\so101_new_calib.urdf",
+    "sha256": "651EA00A3EFE02A3C984B21A1B52273BD1B320ED635B3EAE92FD52E99D0A393B"
+  },
+  {
+    "path": "external\\SO-ARM100\\Simulation\\SO101\\so101_cardboard_paddle_proto.urdf",
+    "sha256": "A199A8A747EDF28F90190CC0B65FB5736A0F5C94A5B12751CBEF1BB3F37B357D"
+  },
+  {
+    "path": "output\\static_model\\so101_static_review.usda",
+    "sha256": "B0DB81C7B98B32375364F0E887158E09F89AA1B8DC97B486A46D0992F56B5C3A"
+  },
+  {
+    "path": "scripts\\view_so101_static_usd.py",
+    "sha256": "538C569CF2FB79D6CB03A93CC440D74D52409F872F582AF90E4EE246C9D54274"
+  },
+  {
+    "path": "source\\rebot_lab\\so101_spec.py",
+    "sha256": "CC63EEC1F83D8FE3F339C52DC91A7BF48730FDC632713FAF4C1C57BA35DFD7BE"
+  }
+]

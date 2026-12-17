@@ -1,0 +1,2754 @@
+[INFO]: Parsing configuration from: rebot_lab.tasks.so101_dynamic_balance_real_response.learned_wait:SO101LearnedWaitEnvCfg
+[INFO]: Parsing configuration from: rebot_lab.tasks.so101_dynamic_balance_real_response.learned_wait:SO101LearnedWaitPPORunnerCfg
+
+╭─ Isaac Lab · train ────────────────────────────╮      [0m
+│ Task          Rebot-SO101-Learned-Wait-v8      │      [0m
+│ Workflow      manager-based                    │      [0m          [38;2;118;185;0m\[0m   [38;2;118;185;0m/[0m
+│ RL library    rsl_rl                           │      [0m        [38;2;232;228;214m.-------.[0m
+│ Physics       nonetype                         │      [0m        [38;2;232;228;214m|[0m [38;2;77;217;232mo[0m   [38;2;77;217;232mo[0m [38;2;232;228;214m|[0m
+│ Renderer      n/a (no camera sensors)          │      [0m        [38;2;232;228;214m|[0m   [38;2;232;228;214m_[0m   [38;2;232;228;214m|[0m
+│ Visualizer    none (headless)                  │      [0m        [38;2;232;228;214m'-------'[0m
+│ Device        cuda:0                           │      [0m
+│ Environments  256                              │      [0m[38;2;150;154;160mWelcome[0m [38;2;150;154;160mto[0m [38;2;150;154;160mIsaac[0m [38;2;150;154;160mLab[0m [38;2;150;154;160m3![0m
+╰────────────────────────────────────────────────╯      [0m
+                                                        [0m
+                                                        [0m
+
+[1/3] Launching simulation
+Warning: Possible version incompatibility. Attempting to load carb::ujitso::IFactory with version v0.3 against v0.2.
+[ISAACLAB] KitLauncher initialization complete
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.3
+   Devices:
+     "cpu"      : "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (32 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     \\?\C:\Users\ted88\AppData\Local\NVIDIA\warp\Cache\1.17.0
+[INFO] Logging experiment in directory: C:\PlayBall\rebot-b601-pingpong\logs\rsl_rl\so101_learned_wait_v8
+Exact experiment name requested from command line: 2026-12-16_17-02-42
+[2/3] Creating environment
+[INFO]: Base environment:
+	Environment device    : cuda:0
+	Environment seed      : 42
+	Physics step-size     : 0.008333333333333333
+	Rendering step-size   : 0.05
+	Environment step-size : 0.05
+[INFO]: libcarb.so unavailable — Fabric notice suspension disabled (Linux x86_64 only)
+[INFO]: Registered backend 'physx' for factory Articulation.
+[INFO]: Registered backend 'physx' for factory RigidObject.
+[INFO]: Physics scene prim path: /physicsScene
+[INFO]: Time taken for scene creation Last: 4.202709 s, Mean: 4.202709 s, Std: 0.000000 s, N: 1
+[INFO]: Scene manager:  <class InteractiveScene>
+	Number of environments: 256
+	Environment spacing   : 1.0
+	Source prim name      : /World/envs/env_0
+	Global prim paths     : []
+	Replicate physics     : True
+[INFO]: Simulation parameters for joints in /World/envs/env_[^/]+/Robot:
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                               Simulation Joint Information (Prim path: /World/envs/env_[^/]+/Robot)                                                |
++-------+---------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+| Index | Name          | Stiffness | Damping | Armature | Static Friction | Dynamic Friction | Viscous Friction | Position Limits | Velocity Limits | Effort Limits |
++-------+---------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+|   0   | shoulder_pan  |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.920, 1.920] |      2.000      |     3.000     |
+|   1   | shoulder_lift |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.745, 1.745] |      2.000      |     3.000     |
+|   2   | elbow_flex    |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.690, 1.690] |      2.000      |     3.000     |
+|   3   | wrist_flex    |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.658, 1.658] |      2.000      |     3.000     |
+|   4   | wrist_roll    |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-2.744, 2.841] |      2.000      |     3.000     |
+|   5   | gripper       |   4.000   |  0.200  |  0.000   |      0.000      |      0.000       |      0.000       | [-0.175, 1.745] |      1.000      |     1.000     |
++-------+---------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+[INFO]: Time taken for simulation start Last: 0.912254 s, Mean: 0.912254 s, Std: 0.000000 s, N: 1
+[INFO] Command Manager:  <CommandManager> contains 0 active terms.
++----------------------+
+| Active Command Terms |
++-------+------+-------+
+| Index | Name |  Type |
++-------+------+-------+
++-------+------+-------+
+
+[INFO] Event Manager:  <EventManager> contains 2 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++------------+------------------------+
+|   Index    | Name                   |
++------------+------------------------+
+|     0      | reset_scene            |
++------------+------------------------+
++------------------------------------------------+
+|     Active Event Terms in Mode: 'interval'     |
++-------+--------------+-------------------------+
+| Index | Name         | Interval time range (s) |
++-------+--------------+-------------------------+
+|   0   | ball_impulse |       (7.0, 11.0)       |
++-------+--------------+-------------------------+
+
+[INFO] Recorder Manager:  <RecorderManager> contains 0 active terms.
++-----------------------+
+| Active Recorder Terms |
++------------+----------+
+|   Index    | Name     |
++------------+----------+
++------------+----------+
+
+[INFO] Action Manager:  <ActionManager> contains 1 active terms.
++--------------------------------+
+| Active Action Terms (shape: 3) |
++--------+--------+--------------+
+| Index  | Name   |    Dimension |
++--------+--------+--------------+
+|   0    | wrist  |            3 |
++--------+--------+--------------+
+
+[INFO] Observation Manager: <ObservationManager> contains 1 groups.
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'policy' (shape: (48,)) |
++-------------------+-------------------+--------------------+
+|       Index       | Name              |       Shape        |
++-------------------+-------------------+--------------------+
+|         0         | state             |       (48,)        |
++-------------------+-------------------+--------------------+
+
+[INFO] Termination Manager:  <TerminationManager> contains 2 active terms.
++------------------------------+
+|   Active Termination Terms   |
++-------+-----------+----------+
+| Index | Name      | Time Out |
++-------+-----------+----------+
+|   0   | time_out  |   True   |
+|   1   | ball_lost |  False   |
++-------+-----------+----------+
+
+[INFO] Reward Manager:  <RewardManager> contains 8 active terms.
++---------------------------------+
+|       Active Reward Terms       |
++-------+----------------+--------+
+| Index | Name           | Weight |
++-------+----------------+--------+
+|   0   | center         |    3.0 |
+|   1   | speed          |   -0.8 |
+|   2   | action_rate    | -0.005 |
+|   3   | lost           |  -10.0 |
+|   4   | command_effort |   -0.2 |
+|   5   | reversal       |   -0.5 |
+|   6   | update         |   -0.6 |
+|   7   | gate_change    |  -0.15 |
++-------+----------------+--------+
+
+[INFO] Curriculum Manager:  <CurriculumManager> contains 0 active terms.
++-------------------------+
+| Active Curriculum Terms |
++-------------+-----------+
+|    Index    | Name      |
++-------------+-----------+
++-------------+-----------+
+
+[INFO]: Completed setting up the environment...
+[3/3] Preparing agent
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['policy']
+	 critic :  ['policy']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=48, out_features=128, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=128, out_features=128, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=128, out_features=3, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=48, out_features=128, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=128, out_features=128, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+[INFO]: Loading model checkpoint from: C:\PlayBall\rebot-b601-pingpong\deploy\policies\so101_learned_wait_v8_warm_start.pt
+Storing git diff for 'IsaacLab3' in: C:\PlayBall\rebot-b601-pingpong\logs\rsl_rl\so101_learned_wait_v8\2026-12-16_17-02-42_recovery_region_hold\git\IsaacLab3.diff
+################################################################################
+[1m                            Learning iteration 0/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 8192 
+                       Steps per second: 4574 
+                        Collection time: 1.598s 
+                          Learning time: 0.193s 
+                        Mean value loss: 0.8452
+                    Mean surrogate loss: 0.0026
+                      Mean entropy loss: 0.3492
+                            Mean reward: 0.84
+                    Mean episode length: 17.41
+                        Mean action std: 0.30
+                  Episode_Reward/center: 0.0528
+                   Episode_Reward/speed: -0.0046
+             Episode_Reward/action_rate: -0.0001
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.0035
+                Episode_Reward/reversal: -0.0012
+                  Episode_Reward/update: -0.0106
+             Episode_Reward/gate_change: -0.0017
+           Episode_Termination/time_out: 0.0323
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.79s
+                           Time elapsed: 0:00:01
+                                    ETA: 0:17:52
+
+################################################################################
+[1m                            Learning iteration 1/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 16384 
+                       Steps per second: 4760 
+                        Collection time: 1.616s 
+                          Learning time: 0.105s 
+                        Mean value loss: 1.0162
+                    Mean surrogate loss: 0.0035
+                      Mean entropy loss: 0.3233
+                            Mean reward: 1.78
+                    Mean episode length: 32.26
+                        Mean action std: 0.30
+                  Episode_Reward/center: 0.1775
+                   Episode_Reward/speed: -0.0362
+             Episode_Reward/action_rate: -0.0003
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.0104
+                Episode_Reward/reversal: -0.0036
+                  Episode_Reward/update: -0.0316
+             Episode_Reward/gate_change: -0.0053
+           Episode_Termination/time_out: 0.1035
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.72s
+                           Time elapsed: 0:00:03
+                                    ETA: 0:17:29
+
+################################################################################
+[1m                            Learning iteration 2/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 24576 
+                       Steps per second: 4955 
+                        Collection time: 1.563s 
+                          Learning time: 0.091s 
+                        Mean value loss: 0.9305
+                    Mean surrogate loss: 0.0034
+                      Mean entropy loss: 0.3306
+                            Mean reward: 2.84
+                    Mean episode length: 49.79
+                        Mean action std: 0.30
+                  Episode_Reward/center: 0.2995
+                   Episode_Reward/speed: -0.0413
+             Episode_Reward/action_rate: -0.0005
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.0167
+                Episode_Reward/reversal: -0.0071
+                  Episode_Reward/update: -0.0509
+             Episode_Reward/gate_change: -0.0090
+           Episode_Termination/time_out: 0.1638
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.65s
+                           Time elapsed: 0:00:05
+                                    ETA: 0:17:07
+
+################################################################################
+[1m                            Learning iteration 3/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 32768 
+                       Steps per second: 5147 
+                        Collection time: 1.498s 
+                          Learning time: 0.093s 
+                        Mean value loss: 0.7951
+                    Mean surrogate loss: -0.0006
+                      Mean entropy loss: 0.2789
+                            Mean reward: 3.72
+                    Mean episode length: 62.73
+                        Mean action std: 0.29
+                  Episode_Reward/center: 0.3936
+                   Episode_Reward/speed: -0.0600
+             Episode_Reward/action_rate: -0.0007
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.0231
+                Episode_Reward/reversal: -0.0101
+                  Episode_Reward/update: -0.0705
+             Episode_Reward/gate_change: -0.0127
+           Episode_Termination/time_out: 0.2343
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 0:00:06
+                                    ETA: 0:16:46
+
+################################################################################
+[1m                            Learning iteration 4/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 40960 
+                       Steps per second: 5116 
+                        Collection time: 1.517s 
+                          Learning time: 0.085s 
+                        Mean value loss: 1.3031
+                    Mean surrogate loss: 0.0107
+                      Mean entropy loss: 0.2757
+                            Mean reward: 4.41
+                    Mean episode length: 75.81
+                        Mean action std: 0.29
+                  Episode_Reward/center: 0.5151
+                   Episode_Reward/speed: -0.0822
+             Episode_Reward/action_rate: -0.0009
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.0299
+                Episode_Reward/reversal: -0.0167
+                  Episode_Reward/update: -0.0918
+             Episode_Reward/gate_change: -0.0159
+           Episode_Termination/time_out: 0.2772
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.60s
+                           Time elapsed: 0:00:08
+                                    ETA: 0:16:34
+
+################################################################################
+[1m                            Learning iteration 5/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 49152 
+                       Steps per second: 5091 
+                        Collection time: 1.524s 
+                          Learning time: 0.085s 
+                        Mean value loss: 0.9057
+                    Mean surrogate loss: 0.0074
+                      Mean entropy loss: 0.2655
+                            Mean reward: 5.00
+                    Mean episode length: 92.24
+                        Mean action std: 0.29
+                  Episode_Reward/center: 0.5842
+                   Episode_Reward/speed: -0.1550
+             Episode_Reward/action_rate: -0.0011
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.0377
+                Episode_Reward/reversal: -0.0151
+                  Episode_Reward/update: -0.1149
+             Episode_Reward/gate_change: -0.0198
+           Episode_Termination/time_out: 0.3328
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 0:00:09
+                                    ETA: 0:16:26
+
+################################################################################
+[1m                            Learning iteration 6/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 57344 
+                       Steps per second: 4907 
+                        Collection time: 1.573s 
+                          Learning time: 0.096s 
+                        Mean value loss: 0.8987
+                    Mean surrogate loss: 0.0010
+                      Mean entropy loss: 0.2366
+                            Mean reward: 6.76
+                    Mean episode length: 125.13
+                        Mean action std: 0.29
+                  Episode_Reward/center: 0.7414
+                   Episode_Reward/speed: -0.1344
+             Episode_Reward/action_rate: -0.0013
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.0434
+                Episode_Reward/reversal: -0.0237
+                  Episode_Reward/update: -0.1333
+             Episode_Reward/gate_change: -0.0235
+           Episode_Termination/time_out: 0.4094
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.67s
+                           Time elapsed: 0:00:11
+                                    ETA: 0:16:25
+
+################################################################################
+[1m                            Learning iteration 7/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 65536 
+                       Steps per second: 5164 
+                        Collection time: 1.498s 
+                          Learning time: 0.089s 
+                        Mean value loss: 0.7709
+                    Mean surrogate loss: 0.0001
+                      Mean entropy loss: 0.1773
+                            Mean reward: 7.82
+                    Mean episode length: 143.94
+                        Mean action std: 0.28
+                  Episode_Reward/center: 0.8684
+                   Episode_Reward/speed: -0.1576
+             Episode_Reward/action_rate: -0.0014
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.0521
+                Episode_Reward/reversal: -0.0249
+                  Episode_Reward/update: -0.1591
+             Episode_Reward/gate_change: -0.0264
+           Episode_Termination/time_out: 0.4583
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 0:00:13
+                                    ETA: 0:16:18
+
+################################################################################
+[1m                            Learning iteration 8/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 73728 
+                       Steps per second: 5039 
+                        Collection time: 1.533s 
+                          Learning time: 0.093s 
+                        Mean value loss: 0.8612
+                    Mean surrogate loss: 0.0056
+                      Mean entropy loss: 0.1599
+                            Mean reward: 9.11
+                    Mean episode length: 170.68
+                        Mean action std: 0.28
+                  Episode_Reward/center: 0.9524
+                   Episode_Reward/speed: -0.2241
+             Episode_Reward/action_rate: -0.0017
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.0594
+                Episode_Reward/reversal: -0.0296
+                  Episode_Reward/update: -0.1817
+             Episode_Reward/gate_change: -0.0291
+           Episode_Termination/time_out: 0.4983
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.63s
+                           Time elapsed: 0:00:14
+                                    ETA: 0:16:14
+
+################################################################################
+[1m                            Learning iteration 9/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 81920 
+                       Steps per second: 5228 
+                        Collection time: 1.476s 
+                          Learning time: 0.091s 
+                        Mean value loss: 0.8724
+                    Mean surrogate loss: 0.0049
+                      Mean entropy loss: 0.1316
+                            Mean reward: 10.98
+                    Mean episode length: 201.91
+                        Mean action std: 0.28
+                  Episode_Reward/center: 1.0834
+                   Episode_Reward/speed: -0.2022
+             Episode_Reward/action_rate: -0.0018
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.0663
+                Episode_Reward/reversal: -0.0336
+                  Episode_Reward/update: -0.2039
+             Episode_Reward/gate_change: -0.0331
+           Episode_Termination/time_out: 0.5542
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.57s
+                           Time elapsed: 0:00:16
+                                    ETA: 0:16:08
+
+################################################################################
+[1m                           Learning iteration 10/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 90112 
+                       Steps per second: 4999 
+                        Collection time: 1.538s 
+                          Learning time: 0.101s 
+                        Mean value loss: 0.8051
+                    Mean surrogate loss: 0.0000
+                      Mean entropy loss: 0.1236
+                            Mean reward: 12.33
+                    Mean episode length: 232.25
+                        Mean action std: 0.28
+                  Episode_Reward/center: 1.1641
+                   Episode_Reward/speed: -0.2780
+             Episode_Reward/action_rate: -0.0020
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.0758
+                Episode_Reward/reversal: -0.0324
+                  Episode_Reward/update: -0.2310
+             Episode_Reward/gate_change: -0.0352
+           Episode_Termination/time_out: 0.6060
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.64s
+                           Time elapsed: 0:00:18
+                                    ETA: 0:16:06
+
+################################################################################
+[1m                           Learning iteration 11/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 98304 
+                       Steps per second: 4906 
+                        Collection time: 1.583s 
+                          Learning time: 0.087s 
+                        Mean value loss: 0.8728
+                    Mean surrogate loss: 0.0041
+                      Mean entropy loss: 0.1069
+                            Mean reward: 14.47
+                    Mean episode length: 266.97
+                        Mean action std: 0.28
+                  Episode_Reward/center: 1.4233
+                   Episode_Reward/speed: -0.1984
+             Episode_Reward/action_rate: -0.0021
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.0819
+                Episode_Reward/reversal: -0.0451
+                  Episode_Reward/update: -0.2507
+             Episode_Reward/gate_change: -0.0397
+           Episode_Termination/time_out: 0.6591
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.67s
+                           Time elapsed: 0:00:19
+                                    ETA: 0:16:06
+
+################################################################################
+[1m                           Learning iteration 12/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 106496 
+                       Steps per second: 5018 
+                        Collection time: 1.538s 
+                          Learning time: 0.094s 
+                        Mean value loss: 0.6267
+                    Mean surrogate loss: 0.0023
+                      Mean entropy loss: 0.0476
+                            Mean reward: 15.65
+                    Mean episode length: 290.75
+                        Mean action std: 0.27
+                  Episode_Reward/center: 1.4548
+                   Episode_Reward/speed: -0.2796
+             Episode_Reward/action_rate: -0.0022
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.0898
+                Episode_Reward/reversal: -0.0492
+                  Episode_Reward/update: -0.2743
+             Episode_Reward/gate_change: -0.0425
+           Episode_Termination/time_out: 0.7007
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.63s
+                           Time elapsed: 0:00:21
+                                    ETA: 0:16:04
+
+################################################################################
+[1m                           Learning iteration 13/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 114688 
+                       Steps per second: 4707 
+                        Collection time: 1.634s 
+                          Learning time: 0.107s 
+                        Mean value loss: 0.6568
+                    Mean surrogate loss: 0.0039
+                      Mean entropy loss: 0.0292
+                            Mean reward: 18.22
+                    Mean episode length: 324.62
+                        Mean action std: 0.27
+                  Episode_Reward/center: 1.6609
+                   Episode_Reward/speed: -0.2174
+             Episode_Reward/action_rate: -0.0025
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.0966
+                Episode_Reward/reversal: -0.0580
+                  Episode_Reward/update: -0.2963
+             Episode_Reward/gate_change: -0.0460
+           Episode_Termination/time_out: 0.7535
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.74s
+                           Time elapsed: 0:00:23
+                                    ETA: 0:16:06
+
+################################################################################
+[1m                           Learning iteration 14/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 122880 
+                       Steps per second: 4816 
+                        Collection time: 1.615s 
+                          Learning time: 0.086s 
+                        Mean value loss: 0.7312
+                    Mean surrogate loss: 0.0041
+                      Mean entropy loss: -0.0281
+                            Mean reward: 21.16
+                    Mean episode length: 373.93
+                        Mean action std: 0.27
+                  Episode_Reward/center: 1.7421
+                   Episode_Reward/speed: -0.2728
+             Episode_Reward/action_rate: -0.0026
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1060
+                Episode_Reward/reversal: -0.0569
+                  Episode_Reward/update: -0.3249
+             Episode_Reward/gate_change: -0.0475
+           Episode_Termination/time_out: 0.8154
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.70s
+                           Time elapsed: 0:00:24
+                                    ETA: 0:16:07
+
+################################################################################
+[1m                           Learning iteration 15/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 131072 
+                       Steps per second: 5222 
+                        Collection time: 1.485s 
+                          Learning time: 0.083s 
+                        Mean value loss: 0.5652
+                    Mean surrogate loss: 0.0074
+                      Mean entropy loss: -0.0091
+                            Mean reward: 22.47
+                    Mean episode length: 399.10
+                        Mean action std: 0.27
+                  Episode_Reward/center: 1.8102
+                   Episode_Reward/speed: -0.3073
+             Episode_Reward/action_rate: -0.0028
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1146
+                Episode_Reward/reversal: -0.0624
+                  Episode_Reward/update: -0.3512
+             Episode_Reward/gate_change: -0.0493
+           Episode_Termination/time_out: 0.8821
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.57s
+                           Time elapsed: 0:00:26
+                                    ETA: 0:16:02
+
+################################################################################
+[1m                           Learning iteration 16/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 139264 
+                       Steps per second: 5252 
+                        Collection time: 1.465s 
+                          Learning time: 0.095s 
+                        Mean value loss: 0.6851
+                    Mean surrogate loss: 0.0035
+                      Mean entropy loss: -0.0301
+                            Mean reward: 23.16
+                    Mean episode length: 411.07
+                        Mean action std: 0.27
+                  Episode_Reward/center: 1.9794
+                   Episode_Reward/speed: -0.2283
+             Episode_Reward/action_rate: -0.0027
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1240
+                Episode_Reward/reversal: -0.0882
+                  Episode_Reward/update: -0.3848
+             Episode_Reward/gate_change: -0.0511
+           Episode_Termination/time_out: 0.9133
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.56s
+                           Time elapsed: 0:00:27
+                                    ETA: 0:15:57
+
+################################################################################
+[1m                           Learning iteration 17/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 147456 
+                       Steps per second: 5108 
+                        Collection time: 1.516s 
+                          Learning time: 0.088s 
+                        Mean value loss: 0.5219
+                    Mean surrogate loss: 0.0022
+                      Mean entropy loss: -0.0455
+                            Mean reward: 25.75
+                    Mean episode length: 448.44
+                        Mean action std: 0.26
+                  Episode_Reward/center: 2.2094
+                   Episode_Reward/speed: -0.2675
+             Episode_Reward/action_rate: -0.0030
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1278
+                Episode_Reward/reversal: -0.0835
+                  Episode_Reward/update: -0.3931
+             Episode_Reward/gate_change: -0.0574
+           Episode_Termination/time_out: 0.9570
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.60s
+                           Time elapsed: 0:00:29
+                                    ETA: 0:15:54
+
+################################################################################
+[1m                           Learning iteration 18/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 155648 
+                       Steps per second: 5177 
+                        Collection time: 1.496s 
+                          Learning time: 0.086s 
+                        Mean value loss: 0.4909
+                    Mean surrogate loss: 0.0061
+                      Mean entropy loss: -0.0874
+                            Mean reward: 26.55
+                    Mean episode length: 468.55
+                        Mean action std: 0.26
+                  Episode_Reward/center: 1.8845
+                   Episode_Reward/speed: -0.5013
+             Episode_Reward/action_rate: -0.0032
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1402
+                Episode_Reward/reversal: -0.0689
+                  Episode_Reward/update: -0.4297
+             Episode_Reward/gate_change: -0.0547
+           Episode_Termination/time_out: 0.9971
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.58s
+                           Time elapsed: 0:00:31
+                                    ETA: 0:15:51
+
+################################################################################
+[1m                           Learning iteration 19/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 163840 
+                       Steps per second: 5014 
+                        Collection time: 1.546s 
+                          Learning time: 0.088s 
+                        Mean value loss: 0.6123
+                    Mean surrogate loss: 0.0024
+                      Mean entropy loss: -0.1257
+                            Mean reward: 29.54
+                    Mean episode length: 512.48
+                        Mean action std: 0.26
+                  Episode_Reward/center: 2.3215
+                   Episode_Reward/speed: -0.3416
+             Episode_Reward/action_rate: -0.0033
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1413
+                Episode_Reward/reversal: -0.0778
+                  Episode_Reward/update: -0.4334
+             Episode_Reward/gate_change: -0.0597
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.63s
+                           Time elapsed: 0:00:32
+                                    ETA: 0:15:49
+
+################################################################################
+[1m                           Learning iteration 20/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 172032 
+                       Steps per second: 4941 
+                        Collection time: 1.564s 
+                          Learning time: 0.094s 
+                        Mean value loss: 0.6072
+                    Mean surrogate loss: 0.0014
+                      Mean entropy loss: -0.1167
+                            Mean reward: 32.46
+                    Mean episode length: 543.35
+                        Mean action std: 0.26
+                  Episode_Reward/center: 2.3321
+                   Episode_Reward/speed: -0.3050
+             Episode_Reward/action_rate: -0.0031
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1440
+                Episode_Reward/reversal: -0.0879
+                  Episode_Reward/update: -0.4416
+             Episode_Reward/gate_change: -0.0571
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.66s
+                           Time elapsed: 0:00:34
+                                    ETA: 0:15:48
+
+################################################################################
+[1m                           Learning iteration 21/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 180224 
+                       Steps per second: 5100 
+                        Collection time: 1.516s 
+                          Learning time: 0.090s 
+                        Mean value loss: 0.8502
+                    Mean surrogate loss: 0.0046
+                      Mean entropy loss: -0.1115
+                            Mean reward: 35.28
+                    Mean episode length: 566.56
+                        Mean action std: 0.26
+                  Episode_Reward/center: 2.4064
+                   Episode_Reward/speed: -0.2380
+             Episode_Reward/action_rate: -0.0031
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1446
+                Episode_Reward/reversal: -0.0979
+                  Episode_Reward/update: -0.4451
+             Episode_Reward/gate_change: -0.0563
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 0:00:36
+                                    ETA: 0:15:45
+
+################################################################################
+[1m                           Learning iteration 22/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 188416 
+                       Steps per second: 5110 
+                        Collection time: 1.518s 
+                          Learning time: 0.086s 
+                        Mean value loss: 1.1132
+                    Mean surrogate loss: 0.0047
+                      Mean entropy loss: -0.1471
+                            Mean reward: 35.96
+                    Mean episode length: 582.18
+                        Mean action std: 0.26
+                  Episode_Reward/center: 2.2618
+                   Episode_Reward/speed: -0.3325
+             Episode_Reward/action_rate: -0.0030
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1452
+                Episode_Reward/reversal: -0.0902
+                  Episode_Reward/update: -0.4470
+             Episode_Reward/gate_change: -0.0545
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.60s
+                           Time elapsed: 0:00:37
+                                    ETA: 0:15:43
+
+################################################################################
+[1m                           Learning iteration 23/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 196608 
+                       Steps per second: 5159 
+                        Collection time: 1.496s 
+                          Learning time: 0.092s 
+                        Mean value loss: 0.4084
+                    Mean surrogate loss: 0.0087
+                      Mean entropy loss: -0.1492
+                            Mean reward: 37.28
+                    Mean episode length: 593.86
+                        Mean action std: 0.26
+                  Episode_Reward/center: 2.4198
+                   Episode_Reward/speed: -0.2475
+             Episode_Reward/action_rate: -0.0030
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1483
+                Episode_Reward/reversal: -0.0992
+                  Episode_Reward/update: -0.4591
+             Episode_Reward/gate_change: -0.0521
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 0:00:39
+                                    ETA: 0:15:40
+
+################################################################################
+[1m                           Learning iteration 24/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 204800 
+                       Steps per second: 5051 
+                        Collection time: 1.523s 
+                          Learning time: 0.099s 
+                        Mean value loss: 0.3907
+                    Mean surrogate loss: 0.0046
+                      Mean entropy loss: -0.1629
+                            Mean reward: 39.19
+                    Mean episode length: 599.77
+                        Mean action std: 0.26
+                  Episode_Reward/center: 2.5430
+                   Episode_Reward/speed: -0.1932
+             Episode_Reward/action_rate: -0.0030
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1489
+                Episode_Reward/reversal: -0.1025
+                  Episode_Reward/update: -0.4593
+             Episode_Reward/gate_change: -0.0531
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.62s
+                           Time elapsed: 0:00:40
+                                    ETA: 0:15:38
+
+################################################################################
+[1m                           Learning iteration 25/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 212992 
+                       Steps per second: 4613 
+                        Collection time: 1.656s 
+                          Learning time: 0.120s 
+                        Mean value loss: 0.4770
+                    Mean surrogate loss: 0.0008
+                      Mean entropy loss: -0.1845
+                            Mean reward: 40.01
+                    Mean episode length: 600.00
+                        Mean action std: 0.25
+                  Episode_Reward/center: 2.2638
+                   Episode_Reward/speed: -0.3154
+             Episode_Reward/action_rate: -0.0029
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1480
+                Episode_Reward/reversal: -0.0867
+                  Episode_Reward/update: -0.4550
+             Episode_Reward/gate_change: -0.0529
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.78s
+                           Time elapsed: 0:00:42
+                                    ETA: 0:15:40
+
+################################################################################
+[1m                           Learning iteration 26/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 221184 
+                       Steps per second: 5090 
+                        Collection time: 1.518s 
+                          Learning time: 0.091s 
+                        Mean value loss: 0.3857
+                    Mean surrogate loss: 0.0027
+                      Mean entropy loss: -0.2103
+                            Mean reward: 39.74
+                    Mean episode length: 600.00
+                        Mean action std: 0.25
+                  Episode_Reward/center: 2.3101
+                   Episode_Reward/speed: -0.3210
+             Episode_Reward/action_rate: -0.0030
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1509
+                Episode_Reward/reversal: -0.0885
+                  Episode_Reward/update: -0.4630
+             Episode_Reward/gate_change: -0.0508
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 0:00:44
+                                    ETA: 0:15:38
+
+################################################################################
+[1m                           Learning iteration 27/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 229376 
+                       Steps per second: 5031 
+                        Collection time: 1.541s 
+                          Learning time: 0.087s 
+                        Mean value loss: 0.3990
+                    Mean surrogate loss: 0.0065
+                      Mean entropy loss: -0.2221
+                            Mean reward: 39.06
+                    Mean episode length: 600.00
+                        Mean action std: 0.25
+                  Episode_Reward/center: 2.2634
+                   Episode_Reward/speed: -0.3483
+             Episode_Reward/action_rate: -0.0030
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1534
+                Episode_Reward/reversal: -0.0849
+                  Episode_Reward/update: -0.4700
+             Episode_Reward/gate_change: -0.0495
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.63s
+                           Time elapsed: 0:00:45
+                                    ETA: 0:15:36
+
+################################################################################
+[1m                           Learning iteration 28/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 237568 
+                       Steps per second: 5260 
+                        Collection time: 1.473s 
+                          Learning time: 0.085s 
+                        Mean value loss: 0.3849
+                    Mean surrogate loss: -0.0001
+                      Mean entropy loss: -0.2275
+                            Mean reward: 39.37
+                    Mean episode length: 600.00
+                        Mean action std: 0.25
+                  Episode_Reward/center: 2.4671
+                   Episode_Reward/speed: -0.2123
+             Episode_Reward/action_rate: -0.0029
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1520
+                Episode_Reward/reversal: -0.1008
+                  Episode_Reward/update: -0.4682
+             Episode_Reward/gate_change: -0.0504
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.56s
+                           Time elapsed: 0:00:47
+                                    ETA: 0:15:33
+
+################################################################################
+[1m                           Learning iteration 29/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 245760 
+                       Steps per second: 5098 
+                        Collection time: 1.521s 
+                          Learning time: 0.086s 
+                        Mean value loss: 0.3376
+                    Mean surrogate loss: -0.0008
+                      Mean entropy loss: -0.2863
+                            Mean reward: 40.01
+                    Mean episode length: 600.00
+                        Mean action std: 0.25
+                  Episode_Reward/center: 2.4425
+                   Episode_Reward/speed: -0.2504
+             Episode_Reward/action_rate: -0.0029
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1522
+                Episode_Reward/reversal: -0.0923
+                  Episode_Reward/update: -0.4683
+             Episode_Reward/gate_change: -0.0491
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 0:00:48
+                                    ETA: 0:15:30
+
+################################################################################
+[1m                           Learning iteration 30/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 253952 
+                       Steps per second: 5202 
+                        Collection time: 1.495s 
+                          Learning time: 0.080s 
+                        Mean value loss: 0.4855
+                    Mean surrogate loss: 0.0039
+                      Mean entropy loss: -0.3308
+                            Mean reward: 39.93
+                    Mean episode length: 600.00
+                        Mean action std: 0.24
+                  Episode_Reward/center: 2.3201
+                   Episode_Reward/speed: -0.3379
+             Episode_Reward/action_rate: -0.0028
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1550
+                Episode_Reward/reversal: -0.0896
+                  Episode_Reward/update: -0.4777
+             Episode_Reward/gate_change: -0.0478
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.57s
+                           Time elapsed: 0:00:50
+                                    ETA: 0:15:28
+
+################################################################################
+[1m                           Learning iteration 31/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 262144 
+                       Steps per second: 5090 
+                        Collection time: 1.521s 
+                          Learning time: 0.089s 
+                        Mean value loss: 0.3126
+                    Mean surrogate loss: 0.0140
+                      Mean entropy loss: -0.3309
+                            Mean reward: 39.58
+                    Mean episode length: 600.00
+                        Mean action std: 0.24
+                  Episode_Reward/center: 2.4189
+                   Episode_Reward/speed: -0.2179
+             Episode_Reward/action_rate: -0.0027
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1535
+                Episode_Reward/reversal: -0.0997
+                  Episode_Reward/update: -0.4721
+             Episode_Reward/gate_change: -0.0487
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 0:00:52
+                                    ETA: 0:15:26
+
+################################################################################
+[1m                           Learning iteration 32/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 270336 
+                       Steps per second: 5172 
+                        Collection time: 1.496s 
+                          Learning time: 0.088s 
+                        Mean value loss: 0.3229
+                    Mean surrogate loss: 0.0011
+                      Mean entropy loss: -0.3340
+                            Mean reward: 39.07
+                    Mean episode length: 600.00
+                        Mean action std: 0.24
+                  Episode_Reward/center: 2.3371
+                   Episode_Reward/speed: -0.2593
+             Episode_Reward/action_rate: -0.0028
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1535
+                Episode_Reward/reversal: -0.0926
+                  Episode_Reward/update: -0.4731
+             Episode_Reward/gate_change: -0.0470
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.58s
+                           Time elapsed: 0:00:53
+                                    ETA: 0:15:23
+
+################################################################################
+[1m                           Learning iteration 33/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 278528 
+                       Steps per second: 5089 
+                        Collection time: 1.520s 
+                          Learning time: 0.090s 
+                        Mean value loss: 0.3906
+                    Mean surrogate loss: -0.0010
+                      Mean entropy loss: -0.3519
+                            Mean reward: 40.73
+                    Mean episode length: 600.00
+                        Mean action std: 0.24
+                  Episode_Reward/center: 2.3887
+                   Episode_Reward/speed: -0.2328
+             Episode_Reward/action_rate: -0.0027
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1567
+                Episode_Reward/reversal: -0.0998
+                  Episode_Reward/update: -0.4841
+             Episode_Reward/gate_change: -0.0441
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 0:00:55
+                                    ETA: 0:15:21
+
+################################################################################
+[1m                           Learning iteration 34/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 286720 
+                       Steps per second: 5243 
+                        Collection time: 1.466s 
+                          Learning time: 0.096s 
+                        Mean value loss: 0.4122
+                    Mean surrogate loss: 0.0036
+                      Mean entropy loss: -0.3332
+                            Mean reward: 41.83
+                    Mean episode length: 600.00
+                        Mean action std: 0.25
+                  Episode_Reward/center: 2.4575
+                   Episode_Reward/speed: -0.2404
+             Episode_Reward/action_rate: -0.0027
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1573
+                Episode_Reward/reversal: -0.1053
+                  Episode_Reward/update: -0.4862
+             Episode_Reward/gate_change: -0.0435
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.56s
+                           Time elapsed: 0:00:56
+                                    ETA: 0:15:19
+
+################################################################################
+[1m                           Learning iteration 35/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 294912 
+                       Steps per second: 5233 
+                        Collection time: 1.478s 
+                          Learning time: 0.087s 
+                        Mean value loss: 0.3987
+                    Mean surrogate loss: 0.0031
+                      Mean entropy loss: -0.3664
+                            Mean reward: 41.22
+                    Mean episode length: 600.00
+                        Mean action std: 0.24
+                  Episode_Reward/center: 2.2442
+                   Episode_Reward/speed: -0.3351
+             Episode_Reward/action_rate: -0.0026
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1566
+                Episode_Reward/reversal: -0.0827
+                  Episode_Reward/update: -0.4819
+             Episode_Reward/gate_change: -0.0447
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.57s
+                           Time elapsed: 0:00:58
+                                    ETA: 0:15:16
+
+################################################################################
+[1m                           Learning iteration 36/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 303104 
+                       Steps per second: 5184 
+                        Collection time: 1.497s 
+                          Learning time: 0.084s 
+                        Mean value loss: 0.3290
+                    Mean surrogate loss: 0.0086
+                      Mean entropy loss: -0.3665
+                            Mean reward: 41.41
+                    Mean episode length: 600.00
+                        Mean action std: 0.24
+                  Episode_Reward/center: 2.5366
+                   Episode_Reward/speed: -0.1905
+             Episode_Reward/action_rate: -0.0027
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1544
+                Episode_Reward/reversal: -0.1143
+                  Episode_Reward/update: -0.4780
+             Episode_Reward/gate_change: -0.0449
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.58s
+                           Time elapsed: 0:01:00
+                                    ETA: 0:15:14
+
+################################################################################
+[1m                           Learning iteration 37/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 311296 
+                       Steps per second: 4967 
+                        Collection time: 1.540s 
+                          Learning time: 0.109s 
+                        Mean value loss: 0.2839
+                    Mean surrogate loss: -0.0022
+                      Mean entropy loss: -0.3763
+                            Mean reward: 41.90
+                    Mean episode length: 600.00
+                        Mean action std: 0.24
+                  Episode_Reward/center: 2.4793
+                   Episode_Reward/speed: -0.2174
+             Episode_Reward/action_rate: -0.0027
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1584
+                Episode_Reward/reversal: -0.1060
+                  Episode_Reward/update: -0.4876
+             Episode_Reward/gate_change: -0.0450
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.65s
+                           Time elapsed: 0:01:01
+                                    ETA: 0:15:12
+
+################################################################################
+[1m                           Learning iteration 38/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 319488 
+                       Steps per second: 4872 
+                        Collection time: 1.586s 
+                          Learning time: 0.095s 
+                        Mean value loss: 0.4144
+                    Mean surrogate loss: 0.0003
+                      Mean entropy loss: -0.3727
+                            Mean reward: 43.11
+                    Mean episode length: 600.00
+                        Mean action std: 0.24
+                  Episode_Reward/center: 2.5404
+                   Episode_Reward/speed: -0.1646
+             Episode_Reward/action_rate: -0.0026
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1576
+                Episode_Reward/reversal: -0.1043
+                  Episode_Reward/update: -0.4880
+             Episode_Reward/gate_change: -0.0439
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.68s
+                           Time elapsed: 0:01:03
+                                    ETA: 0:15:12
+
+################################################################################
+[1m                           Learning iteration 39/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 327680 
+                       Steps per second: 5007 
+                        Collection time: 1.555s 
+                          Learning time: 0.081s 
+                        Mean value loss: 0.5786
+                    Mean surrogate loss: 0.0019
+                      Mean entropy loss: -0.3799
+                            Mean reward: 42.89
+                    Mean episode length: 600.00
+                        Mean action std: 0.24
+                  Episode_Reward/center: 2.4302
+                   Episode_Reward/speed: -0.1927
+             Episode_Reward/action_rate: -0.0026
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1545
+                Episode_Reward/reversal: -0.1084
+                  Episode_Reward/update: -0.4787
+             Episode_Reward/gate_change: -0.0471
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.64s
+                           Time elapsed: 0:01:05
+                                    ETA: 0:15:10
+
+################################################################################
+[1m                           Learning iteration 40/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 335872 
+                       Steps per second: 4957 
+                        Collection time: 1.559s 
+                          Learning time: 0.094s 
+                        Mean value loss: 0.3700
+                    Mean surrogate loss: 0.0046
+                      Mean entropy loss: -0.3926
+                            Mean reward: 43.60
+                    Mean episode length: 600.00
+                        Mean action std: 0.24
+                  Episode_Reward/center: 2.5979
+                   Episode_Reward/speed: -0.1496
+             Episode_Reward/action_rate: -0.0026
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1568
+                Episode_Reward/reversal: -0.1180
+                  Episode_Reward/update: -0.4868
+             Episode_Reward/gate_change: -0.0448
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.65s
+                           Time elapsed: 0:01:06
+                                    ETA: 0:15:09
+
+################################################################################
+[1m                           Learning iteration 41/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 344064 
+                       Steps per second: 5245 
+                        Collection time: 1.479s 
+                          Learning time: 0.083s 
+                        Mean value loss: 0.4095
+                    Mean surrogate loss: 0.0034
+                      Mean entropy loss: -0.4073
+                            Mean reward: 43.50
+                    Mean episode length: 600.00
+                        Mean action std: 0.24
+                  Episode_Reward/center: 2.5676
+                   Episode_Reward/speed: -0.1527
+             Episode_Reward/action_rate: -0.0025
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1588
+                Episode_Reward/reversal: -0.1148
+                  Episode_Reward/update: -0.4914
+             Episode_Reward/gate_change: -0.0445
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.56s
+                           Time elapsed: 0:01:08
+                                    ETA: 0:15:06
+
+################################################################################
+[1m                           Learning iteration 42/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 352256 
+                       Steps per second: 5138 
+                        Collection time: 1.508s 
+                          Learning time: 0.086s 
+                        Mean value loss: 0.4509
+                    Mean surrogate loss: 0.0027
+                      Mean entropy loss: -0.4472
+                            Mean reward: 45.38
+                    Mean episode length: 600.00
+                        Mean action std: 0.23
+                  Episode_Reward/center: 2.5533
+                   Episode_Reward/speed: -0.1772
+             Episode_Reward/action_rate: -0.0026
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1550
+                Episode_Reward/reversal: -0.1225
+                  Episode_Reward/update: -0.4822
+             Episode_Reward/gate_change: -0.0454
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 0:01:09
+                                    ETA: 0:15:04
+
+################################################################################
+[1m                           Learning iteration 43/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 360448 
+                       Steps per second: 5045 
+                        Collection time: 1.537s 
+                          Learning time: 0.087s 
+                        Mean value loss: 0.4328
+                    Mean surrogate loss: 0.0032
+                      Mean entropy loss: -0.4313
+                            Mean reward: 45.87
+                    Mean episode length: 600.00
+                        Mean action std: 0.23
+                  Episode_Reward/center: 2.5941
+                   Episode_Reward/speed: -0.1583
+             Episode_Reward/action_rate: -0.0026
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1576
+                Episode_Reward/reversal: -0.1158
+                  Episode_Reward/update: -0.4885
+             Episode_Reward/gate_change: -0.0431
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.62s
+                           Time elapsed: 0:01:11
+                                    ETA: 0:15:03
+
+################################################################################
+[1m                           Learning iteration 44/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 368640 
+                       Steps per second: 5110 
+                        Collection time: 1.512s 
+                          Learning time: 0.091s 
+                        Mean value loss: 0.4107
+                    Mean surrogate loss: -0.0001
+                      Mean entropy loss: -0.4810
+                            Mean reward: 46.55
+                    Mean episode length: 600.00
+                        Mean action std: 0.23
+                  Episode_Reward/center: 2.6128
+                   Episode_Reward/speed: -0.1482
+             Episode_Reward/action_rate: -0.0025
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1586
+                Episode_Reward/reversal: -0.1179
+                  Episode_Reward/update: -0.4931
+             Episode_Reward/gate_change: -0.0427
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.60s
+                           Time elapsed: 0:01:13
+                                    ETA: 0:15:01
+
+################################################################################
+[1m                           Learning iteration 45/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 376832 
+                       Steps per second: 5119 
+                        Collection time: 1.510s 
+                          Learning time: 0.091s 
+                        Mean value loss: 0.3853
+                    Mean surrogate loss: 0.0032
+                      Mean entropy loss: -0.4920
+                            Mean reward: 46.90
+                    Mean episode length: 600.00
+                        Mean action std: 0.23
+                  Episode_Reward/center: 2.3791
+                   Episode_Reward/speed: -0.2594
+             Episode_Reward/action_rate: -0.0025
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1572
+                Episode_Reward/reversal: -0.0973
+                  Episode_Reward/update: -0.4838
+             Episode_Reward/gate_change: -0.0424
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.60s
+                           Time elapsed: 0:01:14
+                                    ETA: 0:14:59
+
+################################################################################
+[1m                           Learning iteration 46/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 385024 
+                       Steps per second: 5240 
+                        Collection time: 1.477s 
+                          Learning time: 0.086s 
+                        Mean value loss: 0.3676
+                    Mean surrogate loss: 0.0006
+                      Mean entropy loss: -0.5469
+                            Mean reward: 47.55
+                    Mean episode length: 600.00
+                        Mean action std: 0.22
+                  Episode_Reward/center: 2.5853
+                   Episode_Reward/speed: -0.1228
+             Episode_Reward/action_rate: -0.0024
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1600
+                Episode_Reward/reversal: -0.1160
+                  Episode_Reward/update: -0.4966
+             Episode_Reward/gate_change: -0.0415
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.56s
+                           Time elapsed: 0:01:16
+                                    ETA: 0:14:57
+
+################################################################################
+[1m                           Learning iteration 47/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 393216 
+                       Steps per second: 5145 
+                        Collection time: 1.501s 
+                          Learning time: 0.091s 
+                        Mean value loss: 0.3681
+                    Mean surrogate loss: 0.0180
+                      Mean entropy loss: -0.5555
+                            Mean reward: 47.20
+                    Mean episode length: 600.00
+                        Mean action std: 0.22
+                  Episode_Reward/center: 2.4432
+                   Episode_Reward/speed: -0.1991
+             Episode_Reward/action_rate: -0.0024
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1574
+                Episode_Reward/reversal: -0.1065
+                  Episode_Reward/update: -0.4874
+             Episode_Reward/gate_change: -0.0433
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 0:01:17
+                                    ETA: 0:14:55
+
+################################################################################
+[1m                           Learning iteration 48/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 401408 
+                       Steps per second: 4879 
+                        Collection time: 1.585s 
+                          Learning time: 0.094s 
+                        Mean value loss: 0.3153
+                    Mean surrogate loss: 0.0005
+                      Mean entropy loss: -0.5518
+                            Mean reward: 46.68
+                    Mean episode length: 600.00
+                        Mean action std: 0.22
+                  Episode_Reward/center: 2.4989
+                   Episode_Reward/speed: -0.2202
+             Episode_Reward/action_rate: -0.0024
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1566
+                Episode_Reward/reversal: -0.1051
+                  Episode_Reward/update: -0.4857
+             Episode_Reward/gate_change: -0.0423
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.68s
+                           Time elapsed: 0:01:19
+                                    ETA: 0:14:54
+
+################################################################################
+[1m                           Learning iteration 49/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 409600 
+                       Steps per second: 4961 
+                        Collection time: 1.569s 
+                          Learning time: 0.082s 
+                        Mean value loss: 0.2787
+                    Mean surrogate loss: 0.0035
+                      Mean entropy loss: -0.5400
+                            Mean reward: 46.79
+                    Mean episode length: 600.00
+                        Mean action std: 0.23
+                  Episode_Reward/center: 2.6186
+                   Episode_Reward/speed: -0.1249
+             Episode_Reward/action_rate: -0.0023
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1600
+                Episode_Reward/reversal: -0.1167
+                  Episode_Reward/update: -0.4955
+             Episode_Reward/gate_change: -0.0413
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.65s
+                           Time elapsed: 0:01:21
+                                    ETA: 0:14:52
+
+################################################################################
+[1m                           Learning iteration 50/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 417792 
+                       Steps per second: 5108 
+                        Collection time: 1.519s 
+                          Learning time: 0.085s 
+                        Mean value loss: 0.2803
+                    Mean surrogate loss: -0.0004
+                      Mean entropy loss: -0.5410
+                            Mean reward: 46.35
+                    Mean episode length: 600.00
+                        Mean action std: 0.23
+                  Episode_Reward/center: 2.5779
+                   Episode_Reward/speed: -0.1579
+             Episode_Reward/action_rate: -0.0023
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1581
+                Episode_Reward/reversal: -0.1118
+                  Episode_Reward/update: -0.4895
+             Episode_Reward/gate_change: -0.0436
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.60s
+                           Time elapsed: 0:01:22
+                                    ETA: 0:14:51
+
+################################################################################
+[1m                           Learning iteration 51/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 425984 
+                       Steps per second: 4982 
+                        Collection time: 1.558s 
+                          Learning time: 0.087s 
+                        Mean value loss: 0.2874
+                    Mean surrogate loss: 0.0047
+                      Mean entropy loss: -0.5591
+                            Mean reward: 46.82
+                    Mean episode length: 600.00
+                        Mean action std: 0.23
+                  Episode_Reward/center: 2.5279
+                   Episode_Reward/speed: -0.1646
+             Episode_Reward/action_rate: -0.0023
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1563
+                Episode_Reward/reversal: -0.1110
+                  Episode_Reward/update: -0.4850
+             Episode_Reward/gate_change: -0.0434
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.64s
+                           Time elapsed: 0:01:24
+                                    ETA: 0:14:49
+
+################################################################################
+[1m                           Learning iteration 52/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 434176 
+                       Steps per second: 5169 
+                        Collection time: 1.500s 
+                          Learning time: 0.085s 
+                        Mean value loss: 0.2777
+                    Mean surrogate loss: 0.0083
+                      Mean entropy loss: -0.5505
+                            Mean reward: 46.55
+                    Mean episode length: 600.00
+                        Mean action std: 0.23
+                  Episode_Reward/center: 2.5632
+                   Episode_Reward/speed: -0.2063
+             Episode_Reward/action_rate: -0.0024
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1584
+                Episode_Reward/reversal: -0.1109
+                  Episode_Reward/update: -0.4905
+             Episode_Reward/gate_change: -0.0425
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.58s
+                           Time elapsed: 0:01:26
+                                    ETA: 0:14:47
+
+################################################################################
+[1m                           Learning iteration 53/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 442368 
+                       Steps per second: 5344 
+                        Collection time: 1.450s 
+                          Learning time: 0.083s 
+                        Mean value loss: 0.2231
+                    Mean surrogate loss: 0.0099
+                      Mean entropy loss: -0.5725
+                            Mean reward: 45.89
+                    Mean episode length: 600.00
+                        Mean action std: 0.22
+                  Episode_Reward/center: 2.4389
+                   Episode_Reward/speed: -0.2712
+             Episode_Reward/action_rate: -0.0025
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1570
+                Episode_Reward/reversal: -0.1020
+                  Episode_Reward/update: -0.4856
+             Episode_Reward/gate_change: -0.0444
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.53s
+                           Time elapsed: 0:01:27
+                                    ETA: 0:14:45
+
+################################################################################
+[1m                           Learning iteration 54/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 450560 
+                       Steps per second: 5308 
+                        Collection time: 1.457s 
+                          Learning time: 0.086s 
+                        Mean value loss: 0.2681
+                    Mean surrogate loss: 0.0008
+                      Mean entropy loss: -0.5794
+                            Mean reward: 45.86
+                    Mean episode length: 600.00
+                        Mean action std: 0.23
+                  Episode_Reward/center: 2.5869
+                   Episode_Reward/speed: -0.1435
+             Episode_Reward/action_rate: -0.0022
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1578
+                Episode_Reward/reversal: -0.1137
+                  Episode_Reward/update: -0.4903
+             Episode_Reward/gate_change: -0.0423
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.54s
+                           Time elapsed: 0:01:29
+                                    ETA: 0:14:42
+
+################################################################################
+[1m                           Learning iteration 55/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 458752 
+                       Steps per second: 5318 
+                        Collection time: 1.451s 
+                          Learning time: 0.090s 
+                        Mean value loss: 0.3936
+                    Mean surrogate loss: 0.0004
+                      Mean entropy loss: -0.5942
+                            Mean reward: 46.12
+                    Mean episode length: 600.00
+                        Mean action std: 0.22
+                  Episode_Reward/center: 2.5638
+                   Episode_Reward/speed: -0.1350
+             Episode_Reward/action_rate: -0.0022
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1567
+                Episode_Reward/reversal: -0.1165
+                  Episode_Reward/update: -0.4864
+             Episode_Reward/gate_change: -0.0434
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.54s
+                           Time elapsed: 0:01:30
+                                    ETA: 0:14:40
+
+################################################################################
+[1m                           Learning iteration 56/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 466944 
+                       Steps per second: 5193 
+                        Collection time: 1.491s 
+                          Learning time: 0.087s 
+                        Mean value loss: 0.3677
+                    Mean surrogate loss: 0.0019
+                      Mean entropy loss: -0.6101
+                            Mean reward: 47.10
+                    Mean episode length: 600.00
+                        Mean action std: 0.22
+                  Episode_Reward/center: 2.5953
+                   Episode_Reward/speed: -0.1536
+             Episode_Reward/action_rate: -0.0023
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1587
+                Episode_Reward/reversal: -0.1142
+                  Episode_Reward/update: -0.4902
+             Episode_Reward/gate_change: -0.0443
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.58s
+                           Time elapsed: 0:01:32
+                                    ETA: 0:14:38
+
+################################################################################
+[1m                           Learning iteration 57/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 475136 
+                       Steps per second: 5047 
+                        Collection time: 1.533s 
+                          Learning time: 0.091s 
+                        Mean value loss: 0.3329
+                    Mean surrogate loss: 0.0120
+                      Mean entropy loss: -0.6053
+                            Mean reward: 46.73
+                    Mean episode length: 600.00
+                        Mean action std: 0.22
+                  Episode_Reward/center: 2.5307
+                   Episode_Reward/speed: -0.1675
+             Episode_Reward/action_rate: -0.0022
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1570
+                Episode_Reward/reversal: -0.1099
+                  Episode_Reward/update: -0.4868
+             Episode_Reward/gate_change: -0.0443
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.62s
+                           Time elapsed: 0:01:33
+                                    ETA: 0:14:36
+
+################################################################################
+[1m                           Learning iteration 58/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 483328 
+                       Steps per second: 5176 
+                        Collection time: 1.491s 
+                          Learning time: 0.092s 
+                        Mean value loss: 0.3834
+                    Mean surrogate loss: 0.0010
+                      Mean entropy loss: -0.6279
+                            Mean reward: 46.53
+                    Mean episode length: 600.00
+                        Mean action std: 0.22
+                  Episode_Reward/center: 2.5922
+                   Episode_Reward/speed: -0.1402
+             Episode_Reward/action_rate: -0.0022
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1586
+                Episode_Reward/reversal: -0.1176
+                  Episode_Reward/update: -0.4928
+             Episode_Reward/gate_change: -0.0436
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.58s
+                           Time elapsed: 0:01:35
+                                    ETA: 0:14:34
+
+################################################################################
+[1m                           Learning iteration 59/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 491520 
+                       Steps per second: 5204 
+                        Collection time: 1.494s 
+                          Learning time: 0.080s 
+                        Mean value loss: 0.3145
+                    Mean surrogate loss: 0.0049
+                      Mean entropy loss: -0.6870
+                            Mean reward: 46.26
+                    Mean episode length: 600.00
+                        Mean action std: 0.22
+                  Episode_Reward/center: 2.5695
+                   Episode_Reward/speed: -0.1848
+             Episode_Reward/action_rate: -0.0022
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1599
+                Episode_Reward/reversal: -0.1083
+                  Episode_Reward/update: -0.4955
+             Episode_Reward/gate_change: -0.0411
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.57s
+                           Time elapsed: 0:01:36
+                                    ETA: 0:14:32
+
+################################################################################
+[1m                           Learning iteration 60/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 499712 
+                       Steps per second: 5240 
+                        Collection time: 1.481s 
+                          Learning time: 0.082s 
+                        Mean value loss: 0.2586
+                    Mean surrogate loss: 0.0039
+                      Mean entropy loss: -0.7003
+                            Mean reward: 46.96
+                    Mean episode length: 600.00
+                        Mean action std: 0.22
+                  Episode_Reward/center: 2.6101
+                   Episode_Reward/speed: -0.1340
+             Episode_Reward/action_rate: -0.0022
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1558
+                Episode_Reward/reversal: -0.1186
+                  Episode_Reward/update: -0.4852
+             Episode_Reward/gate_change: -0.0450
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.56s
+                           Time elapsed: 0:01:38
+                                    ETA: 0:14:30
+
+################################################################################
+[1m                           Learning iteration 61/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 507904 
+                       Steps per second: 5192 
+                        Collection time: 1.478s 
+                          Learning time: 0.099s 
+                        Mean value loss: 0.2634
+                    Mean surrogate loss: 0.0073
+                      Mean entropy loss: -0.7507
+                            Mean reward: 48.44
+                    Mean episode length: 600.00
+                        Mean action std: 0.22
+                  Episode_Reward/center: 2.6883
+                   Episode_Reward/speed: -0.1020
+             Episode_Reward/action_rate: -0.0022
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1574
+                Episode_Reward/reversal: -0.1224
+                  Episode_Reward/update: -0.4901
+             Episode_Reward/gate_change: -0.0441
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.58s
+                           Time elapsed: 0:01:40
+                                    ETA: 0:14:28
+
+################################################################################
+[1m                           Learning iteration 62/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 516096 
+                       Steps per second: 4798 
+                        Collection time: 1.601s 
+                          Learning time: 0.106s 
+                        Mean value loss: 0.2746
+                    Mean surrogate loss: 0.0097
+                      Mean entropy loss: -0.7559
+                            Mean reward: 49.04
+                    Mean episode length: 600.00
+                        Mean action std: 0.22
+                  Episode_Reward/center: 2.5800
+                   Episode_Reward/speed: -0.1782
+             Episode_Reward/action_rate: -0.0022
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1579
+                Episode_Reward/reversal: -0.1110
+                  Episode_Reward/update: -0.4900
+             Episode_Reward/gate_change: -0.0413
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.71s
+                           Time elapsed: 0:01:41
+                                    ETA: 0:14:27
+
+################################################################################
+[1m                           Learning iteration 63/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 524288 
+                       Steps per second: 5003 
+                        Collection time: 1.532s 
+                          Learning time: 0.105s 
+                        Mean value loss: 0.2585
+                    Mean surrogate loss: 0.0092
+                      Mean entropy loss: -0.7547
+                            Mean reward: 49.55
+                    Mean episode length: 600.00
+                        Mean action std: 0.22
+                  Episode_Reward/center: 2.6455
+                   Episode_Reward/speed: -0.1184
+             Episode_Reward/action_rate: -0.0022
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1566
+                Episode_Reward/reversal: -0.1167
+                  Episode_Reward/update: -0.4867
+             Episode_Reward/gate_change: -0.0437
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.64s
+                           Time elapsed: 0:01:43
+                                    ETA: 0:14:26
+
+################################################################################
+[1m                           Learning iteration 64/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 532480 
+                       Steps per second: 5251 
+                        Collection time: 1.477s 
+                          Learning time: 0.083s 
+                        Mean value loss: 0.2498
+                    Mean surrogate loss: 0.0014
+                      Mean entropy loss: -0.7559
+                            Mean reward: 50.14
+                    Mean episode length: 600.00
+                        Mean action std: 0.22
+                  Episode_Reward/center: 2.5699
+                   Episode_Reward/speed: -0.1765
+             Episode_Reward/action_rate: -0.0022
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1593
+                Episode_Reward/reversal: -0.1100
+                  Episode_Reward/update: -0.4937
+             Episode_Reward/gate_change: -0.0416
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.56s
+                           Time elapsed: 0:01:45
+                                    ETA: 0:14:24
+
+################################################################################
+[1m                           Learning iteration 65/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 540672 
+                       Steps per second: 5242 
+                        Collection time: 1.473s 
+                          Learning time: 0.090s 
+                        Mean value loss: 0.3667
+                    Mean surrogate loss: 0.0008
+                      Mean entropy loss: -0.8008
+                            Mean reward: 50.10
+                    Mean episode length: 600.00
+                        Mean action std: 0.21
+                  Episode_Reward/center: 2.5511
+                   Episode_Reward/speed: -0.1595
+             Episode_Reward/action_rate: -0.0021
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1581
+                Episode_Reward/reversal: -0.1119
+                  Episode_Reward/update: -0.4892
+             Episode_Reward/gate_change: -0.0416
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.56s
+                           Time elapsed: 0:01:46
+                                    ETA: 0:14:22
+
+################################################################################
+[1m                           Learning iteration 66/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 548864 
+                       Steps per second: 5064 
+                        Collection time: 1.528s 
+                          Learning time: 0.090s 
+                        Mean value loss: 0.3394
+                    Mean surrogate loss: 0.0027
+                      Mean entropy loss: -0.8314
+                            Mean reward: 50.66
+                    Mean episode length: 600.00
+                        Mean action std: 0.21
+                  Episode_Reward/center: 2.6909
+                   Episode_Reward/speed: -0.1088
+             Episode_Reward/action_rate: -0.0021
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1580
+                Episode_Reward/reversal: -0.1212
+                  Episode_Reward/update: -0.4933
+             Episode_Reward/gate_change: -0.0418
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.62s
+                           Time elapsed: 0:01:48
+                                    ETA: 0:14:20
+
+################################################################################
+[1m                           Learning iteration 67/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 557056 
+                       Steps per second: 5235 
+                        Collection time: 1.483s 
+                          Learning time: 0.082s 
+                        Mean value loss: 0.3340
+                    Mean surrogate loss: 0.0030
+                      Mean entropy loss: -0.8324
+                            Mean reward: 50.65
+                    Mean episode length: 600.00
+                        Mean action std: 0.21
+                  Episode_Reward/center: 2.5973
+                   Episode_Reward/speed: -0.1317
+             Episode_Reward/action_rate: -0.0020
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1547
+                Episode_Reward/reversal: -0.1097
+                  Episode_Reward/update: -0.4812
+             Episode_Reward/gate_change: -0.0423
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.56s
+                           Time elapsed: 0:01:49
+                                    ETA: 0:14:18
+
+################################################################################
+[1m                           Learning iteration 68/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 565248 
+                       Steps per second: 5225 
+                        Collection time: 1.475s 
+                          Learning time: 0.093s 
+                        Mean value loss: 0.2954
+                    Mean surrogate loss: 0.0109
+                      Mean entropy loss: -0.8584
+                            Mean reward: 50.61
+                    Mean episode length: 600.00
+                        Mean action std: 0.21
+                  Episode_Reward/center: 2.7315
+                   Episode_Reward/speed: -0.0826
+             Episode_Reward/action_rate: -0.0021
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1564
+                Episode_Reward/reversal: -0.1278
+                  Episode_Reward/update: -0.4879
+             Episode_Reward/gate_change: -0.0436
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.57s
+                           Time elapsed: 0:01:51
+                                    ETA: 0:14:16
+
+################################################################################
+[1m                           Learning iteration 69/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 573440 
+                       Steps per second: 5174 
+                        Collection time: 1.491s 
+                          Learning time: 0.092s 
+                        Mean value loss: 0.2986
+                    Mean surrogate loss: 0.0019
+                      Mean entropy loss: -0.8650
+                            Mean reward: 49.87
+                    Mean episode length: 600.00
+                        Mean action std: 0.21
+                  Episode_Reward/center: 2.5977
+                   Episode_Reward/speed: -0.1781
+             Episode_Reward/action_rate: -0.0022
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1585
+                Episode_Reward/reversal: -0.0984
+                  Episode_Reward/update: -0.4915
+             Episode_Reward/gate_change: -0.0421
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.58s
+                           Time elapsed: 0:01:52
+                                    ETA: 0:14:14
+
+################################################################################
+[1m                           Learning iteration 70/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 581632 
+                       Steps per second: 5028 
+                        Collection time: 1.538s 
+                          Learning time: 0.091s 
+                        Mean value loss: 0.3344
+                    Mean surrogate loss: 0.0038
+                      Mean entropy loss: -0.9236
+                            Mean reward: 49.57
+                    Mean episode length: 600.00
+                        Mean action std: 0.21
+                  Episode_Reward/center: 2.5622
+                   Episode_Reward/speed: -0.1871
+             Episode_Reward/action_rate: -0.0022
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1580
+                Episode_Reward/reversal: -0.1002
+                  Episode_Reward/update: -0.4892
+             Episode_Reward/gate_change: -0.0409
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.63s
+                           Time elapsed: 0:01:54
+                                    ETA: 0:14:13
+
+################################################################################
+[1m                           Learning iteration 71/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 589824 
+                       Steps per second: 5202 
+                        Collection time: 1.485s 
+                          Learning time: 0.090s 
+                        Mean value loss: 0.2956
+                    Mean surrogate loss: 0.0022
+                      Mean entropy loss: -0.9490
+                            Mean reward: 49.26
+                    Mean episode length: 600.00
+                        Mean action std: 0.21
+                  Episode_Reward/center: 2.6066
+                   Episode_Reward/speed: -0.1410
+             Episode_Reward/action_rate: -0.0021
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1551
+                Episode_Reward/reversal: -0.1122
+                  Episode_Reward/update: -0.4830
+             Episode_Reward/gate_change: -0.0453
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.57s
+                           Time elapsed: 0:01:56
+                                    ETA: 0:14:11
+
+################################################################################
+[1m                           Learning iteration 72/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 598016 
+                       Steps per second: 5392 
+                        Collection time: 1.429s 
+                          Learning time: 0.090s 
+                        Mean value loss: 0.4156
+                    Mean surrogate loss: 0.0032
+                      Mean entropy loss: -0.9558
+                            Mean reward: 49.50
+                    Mean episode length: 600.00
+                        Mean action std: 0.21
+                  Episode_Reward/center: 2.8066
+                   Episode_Reward/speed: -0.0875
+             Episode_Reward/action_rate: -0.0021
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1599
+                Episode_Reward/reversal: -0.1271
+                  Episode_Reward/update: -0.4981
+             Episode_Reward/gate_change: -0.0411
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.52s
+                           Time elapsed: 0:01:57
+                                    ETA: 0:14:09
+
+################################################################################
+[1m                           Learning iteration 73/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 606208 
+                       Steps per second: 5217 
+                        Collection time: 1.478s 
+                          Learning time: 0.092s 
+                        Mean value loss: 0.2897
+                    Mean surrogate loss: 0.0009
+                      Mean entropy loss: -0.9448
+                            Mean reward: 50.18
+                    Mean episode length: 600.00
+                        Mean action std: 0.21
+                  Episode_Reward/center: 2.5681
+                   Episode_Reward/speed: -0.1694
+             Episode_Reward/action_rate: -0.0022
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1558
+                Episode_Reward/reversal: -0.1016
+                  Episode_Reward/update: -0.4839
+             Episode_Reward/gate_change: -0.0460
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.57s
+                           Time elapsed: 0:01:59
+                                    ETA: 0:14:07
+
+################################################################################
+[1m                           Learning iteration 74/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 614400 
+                       Steps per second: 5324 
+                        Collection time: 1.454s 
+                          Learning time: 0.085s 
+                        Mean value loss: 0.2500
+                    Mean surrogate loss: 0.0018
+                      Mean entropy loss: -0.9724
+                            Mean reward: 49.43
+                    Mean episode length: 600.00
+                        Mean action std: 0.21
+                  Episode_Reward/center: 2.6714
+                   Episode_Reward/speed: -0.1169
+             Episode_Reward/action_rate: -0.0021
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1584
+                Episode_Reward/reversal: -0.1192
+                  Episode_Reward/update: -0.4943
+             Episode_Reward/gate_change: -0.0411
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.54s
+                           Time elapsed: 0:02:00
+                                    ETA: 0:14:05
+
+################################################################################
+[1m                           Learning iteration 75/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 622592 
+                       Steps per second: 5005 
+                        Collection time: 1.544s 
+                          Learning time: 0.093s 
+                        Mean value loss: 0.3603
+                    Mean surrogate loss: 0.0025
+                      Mean entropy loss: -1.0068
+                            Mean reward: 49.45
+                    Mean episode length: 600.00
+                        Mean action std: 0.21
+                  Episode_Reward/center: 2.6992
+                   Episode_Reward/speed: -0.1219
+             Episode_Reward/action_rate: -0.0021
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1587
+                Episode_Reward/reversal: -0.1151
+                  Episode_Reward/update: -0.4948
+             Episode_Reward/gate_change: -0.0402
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.64s
+                           Time elapsed: 0:02:02
+                                    ETA: 0:14:03
+
+################################################################################
+[1m                           Learning iteration 76/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 630784 
+                       Steps per second: 4941 
+                        Collection time: 1.565s 
+                          Learning time: 0.093s 
+                        Mean value loss: 0.3276
+                    Mean surrogate loss: 0.0079
+                      Mean entropy loss: -1.0132
+                            Mean reward: 49.45
+                    Mean episode length: 600.00
+                        Mean action std: 0.20
+                  Episode_Reward/center: 2.5773
+                   Episode_Reward/speed: -0.1514
+             Episode_Reward/action_rate: -0.0021
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1571
+                Episode_Reward/reversal: -0.1131
+                  Episode_Reward/update: -0.4907
+             Episode_Reward/gate_change: -0.0420
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.66s
+                           Time elapsed: 0:02:04
+                                    ETA: 0:14:02
+
+################################################################################
+[1m                           Learning iteration 77/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 638976 
+                       Steps per second: 4950 
+                        Collection time: 1.566s 
+                          Learning time: 0.089s 
+                        Mean value loss: 0.2831
+                    Mean surrogate loss: 0.0005
+                      Mean entropy loss: -1.0569
+                            Mean reward: 49.30
+                    Mean episode length: 600.00
+                        Mean action std: 0.20
+                  Episode_Reward/center: 2.4827
+                   Episode_Reward/speed: -0.2058
+             Episode_Reward/action_rate: -0.0021
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1558
+                Episode_Reward/reversal: -0.1056
+                  Episode_Reward/update: -0.4850
+             Episode_Reward/gate_change: -0.0428
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.65s
+                           Time elapsed: 0:02:05
+                                    ETA: 0:14:01
+
+################################################################################
+[1m                           Learning iteration 78/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 647168 
+                       Steps per second: 5291 
+                        Collection time: 1.462s 
+                          Learning time: 0.086s 
+                        Mean value loss: 0.3209
+                    Mean surrogate loss: 0.0041
+                      Mean entropy loss: -1.0813
+                            Mean reward: 49.46
+                    Mean episode length: 600.00
+                        Mean action std: 0.20
+                  Episode_Reward/center: 2.6647
+                   Episode_Reward/speed: -0.1275
+             Episode_Reward/action_rate: -0.0021
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1573
+                Episode_Reward/reversal: -0.1050
+                  Episode_Reward/update: -0.4894
+             Episode_Reward/gate_change: -0.0427
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.55s
+                           Time elapsed: 0:02:07
+                                    ETA: 0:13:59
+
+################################################################################
+[1m                           Learning iteration 79/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 655360 
+                       Steps per second: 5209 
+                        Collection time: 1.488s 
+                          Learning time: 0.085s 
+                        Mean value loss: 0.2666
+                    Mean surrogate loss: 0.0054
+                      Mean entropy loss: -1.1021
+                            Mean reward: 49.27
+                    Mean episode length: 600.00
+                        Mean action std: 0.20
+                  Episode_Reward/center: 2.6022
+                   Episode_Reward/speed: -0.1836
+             Episode_Reward/action_rate: -0.0021
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1570
+                Episode_Reward/reversal: -0.1086
+                  Episode_Reward/update: -0.4916
+             Episode_Reward/gate_change: -0.0425
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.57s
+                           Time elapsed: 0:02:08
+                                    ETA: 0:13:57
+
+################################################################################
+[1m                           Learning iteration 80/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 663552 
+                       Steps per second: 5284 
+                        Collection time: 1.462s 
+                          Learning time: 0.088s 
+                        Mean value loss: 0.2784
+                    Mean surrogate loss: 0.0069
+                      Mean entropy loss: -1.1091
+                            Mean reward: 49.25
+                    Mean episode length: 600.00
+                        Mean action std: 0.20
+                  Episode_Reward/center: 2.5682
+                   Episode_Reward/speed: -0.1816
+             Episode_Reward/action_rate: -0.0021
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1581
+                Episode_Reward/reversal: -0.1020
+                  Episode_Reward/update: -0.4902
+             Episode_Reward/gate_change: -0.0412
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.55s
+                           Time elapsed: 0:02:10
+                                    ETA: 0:13:55
+
+################################################################################
+[1m                           Learning iteration 81/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 671744 
+                       Steps per second: 5127 
+                        Collection time: 1.509s 
+                          Learning time: 0.089s 
+                        Mean value loss: 0.2883
+                    Mean surrogate loss: -0.0008
+                      Mean entropy loss: -1.1369
+                            Mean reward: 49.05
+                    Mean episode length: 600.00
+                        Mean action std: 0.20
+                  Episode_Reward/center: 2.5607
+                   Episode_Reward/speed: -0.1861
+             Episode_Reward/action_rate: -0.0020
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1560
+                Episode_Reward/reversal: -0.1047
+                  Episode_Reward/update: -0.4858
+             Episode_Reward/gate_change: -0.0444
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.60s
+                           Time elapsed: 0:02:11
+                                    ETA: 0:13:53
+
+################################################################################
+[1m                           Learning iteration 82/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 679936 
+                       Steps per second: 5100 
+                        Collection time: 1.513s 
+                          Learning time: 0.093s 
+                        Mean value loss: 0.4475
+                    Mean surrogate loss: 0.0067
+                      Mean entropy loss: -1.1310
+                            Mean reward: 49.77
+                    Mean episode length: 600.00
+                        Mean action std: 0.20
+                  Episode_Reward/center: 2.7071
+                   Episode_Reward/speed: -0.0940
+             Episode_Reward/action_rate: -0.0019
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1588
+                Episode_Reward/reversal: -0.1146
+                  Episode_Reward/update: -0.4955
+             Episode_Reward/gate_change: -0.0416
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 0:02:13
+                                    ETA: 0:13:51
+
+################################################################################
+[1m                           Learning iteration 83/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 688128 
+                       Steps per second: 5078 
+                        Collection time: 1.522s 
+                          Learning time: 0.092s 
+                        Mean value loss: 0.3099
+                    Mean surrogate loss: 0.0036
+                      Mean entropy loss: -1.1227
+                            Mean reward: 49.99
+                    Mean episode length: 600.00
+                        Mean action std: 0.20
+                  Episode_Reward/center: 2.7148
+                   Episode_Reward/speed: -0.1021
+             Episode_Reward/action_rate: -0.0020
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1585
+                Episode_Reward/reversal: -0.1139
+                  Episode_Reward/update: -0.4957
+             Episode_Reward/gate_change: -0.0418
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 0:02:15
+                                    ETA: 0:13:50
+
+################################################################################
+[1m                           Learning iteration 84/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 696320 
+                       Steps per second: 5247 
+                        Collection time: 1.473s 
+                          Learning time: 0.088s 
+                        Mean value loss: 0.2984
+                    Mean surrogate loss: 0.0031
+                      Mean entropy loss: -1.1453
+                            Mean reward: 50.57
+                    Mean episode length: 600.00
+                        Mean action std: 0.20
+                  Episode_Reward/center: 2.6460
+                   Episode_Reward/speed: -0.1360
+             Episode_Reward/action_rate: -0.0020
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1564
+                Episode_Reward/reversal: -0.1078
+                  Episode_Reward/update: -0.4885
+             Episode_Reward/gate_change: -0.0425
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.56s
+                           Time elapsed: 0:02:16
+                                    ETA: 0:13:48
+
+################################################################################
+[1m                           Learning iteration 85/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 704512 
+                       Steps per second: 5226 
+                        Collection time: 1.485s 
+                          Learning time: 0.083s 
+                        Mean value loss: 0.3124
+                    Mean surrogate loss: 0.0153
+                      Mean entropy loss: -1.1757
+                            Mean reward: 50.30
+                    Mean episode length: 600.00
+                        Mean action std: 0.20
+                  Episode_Reward/center: 2.6826
+                   Episode_Reward/speed: -0.1179
+             Episode_Reward/action_rate: -0.0020
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1559
+                Episode_Reward/reversal: -0.1186
+                  Episode_Reward/update: -0.4870
+             Episode_Reward/gate_change: -0.0440
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.57s
+                           Time elapsed: 0:02:18
+                                    ETA: 0:13:46
+
+################################################################################
+[1m                           Learning iteration 86/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 712704 
+                       Steps per second: 5026 
+                        Collection time: 1.545s 
+                          Learning time: 0.085s 
+                        Mean value loss: 0.3017
+                    Mean surrogate loss: -0.0002
+                      Mean entropy loss: -1.1828
+                            Mean reward: 50.26
+                    Mean episode length: 600.00
+                        Mean action std: 0.19
+                  Episode_Reward/center: 2.6682
+                   Episode_Reward/speed: -0.1561
+             Episode_Reward/action_rate: -0.0019
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1591
+                Episode_Reward/reversal: -0.1128
+                  Episode_Reward/update: -0.4967
+             Episode_Reward/gate_change: -0.0401
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.63s
+                           Time elapsed: 0:02:19
+                                    ETA: 0:13:45
+
+################################################################################
+[1m                           Learning iteration 87/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 720896 
+                       Steps per second: 5314 
+                        Collection time: 1.447s 
+                          Learning time: 0.094s 
+                        Mean value loss: 0.3244
+                    Mean surrogate loss: 0.0005
+                      Mean entropy loss: -1.2319
+                            Mean reward: 50.33
+                    Mean episode length: 600.00
+                        Mean action std: 0.19
+                  Episode_Reward/center: 2.7047
+                   Episode_Reward/speed: -0.1022
+             Episode_Reward/action_rate: -0.0019
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1583
+                Episode_Reward/reversal: -0.1206
+                  Episode_Reward/update: -0.4933
+             Episode_Reward/gate_change: -0.0417
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.54s
+                           Time elapsed: 0:02:21
+                                    ETA: 0:13:43
+
+################################################################################
+[1m                           Learning iteration 88/600                            [0m 
+
+                               Run name: recovery_region_hold
+                            Total steps: 729088 
+                       Steps per second: 5072 
+                        Collection time: 1.526s 
+                          Learning time: 0.090s 
+                        Mean value loss: 0.2959
+                    Mean surrogate loss: 0.0022
+                      Mean entropy loss: -1.2308
+                            Mean reward: 49.93
+                    Mean episode length: 600.00
+                        Mean action std: 0.19
+                  Episode_Reward/center: 2.5522
+                   Episode_Reward/speed: -0.1690
+             Episode_Reward/action_rate: -0.0020
+                    Episode_Reward/lost: 0.0000
+          Episode_Reward/command_effort: -0.1551
+                Episode_Reward/reversal: -0.1074
+                  Episode_Reward/update: -0.4857
+             Episode_Reward/gate_change: -0.0436
+           Episode_Termination/time_out: 1.0000
+          Episode_Termination/ball_lost: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.62s
+                           Time elapsed: 0:02:23
+                                    ETA: 0:13:41

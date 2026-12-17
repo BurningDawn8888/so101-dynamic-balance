@@ -1,0 +1,52 @@
+{
+  "source": "logs\\real\\so101_neural\\live_20261216_143641.jsonl",
+  "source_sha256": "2306f0c7422900088aaf5f61d5a39a6555a4f854d32cf59bf6298a856d896a12",
+  "model": "asymmetric_play_then_first_order",
+  "units": "degrees and seconds",
+  "reset": "play_state=0; filtered_offset=0; delayed command history=0 for reference starts. Fitting uses measured initial output and pre-run held goal.",
+  "limitations": "One long closed-loop trajectory; temporal split is not independent hardware validation. Effective delays include sampling and downstream physics must be checked separately. Initial command offset must be reproduced for replay.",
+  "initial_command_offset_deg": [
+    1.8461538461538467,
+    0.2637362637362628
+  ],
+  "joints": {
+    "wrist_flex": {
+      "positive_width_deg": 1.793417319330287,
+      "negative_width_deg": 0.0020117152099539126,
+      "delay_s": 0.07267740186654002,
+      "tau_s": 0.0023079824366009083,
+      "full_rmse_deg": 0.16005344598321974,
+      "old_fit_long_rmse_deg": 0.18344388504244435,
+      "heldout_start_s": 12.889999999955762,
+      "heldout_fit_rmse_deg": 0.16547683180039796,
+      "heldout_old_rmse_deg": 0.14204859085377539,
+      "temporal_fit_parameters": [
+        1.8057946600080974,
+        0.08720537748434459,
+        0.02010219007925626,
+        0.0274720388763817
+      ],
+      "short_log_new_rmse_deg": 0.13771705328603487,
+      "short_log_old_rmse_deg": 0.13663244788547382
+    },
+    "wrist_roll": {
+      "positive_width_deg": 0.258727755115961,
+      "negative_width_deg": 0.32127245449019853,
+      "delay_s": 0.12310176432096802,
+      "tau_s": 0.032049526734019965,
+      "full_rmse_deg": 0.1300348581373603,
+      "old_fit_long_rmse_deg": 0.1613952205571203,
+      "heldout_start_s": 12.889999999955762,
+      "heldout_fit_rmse_deg": 0.12828870905726034,
+      "heldout_old_rmse_deg": 0.14574032821341276,
+      "temporal_fit_parameters": [
+        0.23181964397717872,
+        0.3043009833462703,
+        0.10922832395131586,
+        0.05502465947674511
+      ],
+      "short_log_new_rmse_deg": 0.1876092603093504,
+      "short_log_old_rmse_deg": 0.1413291571094963
+    }
+  }
+}

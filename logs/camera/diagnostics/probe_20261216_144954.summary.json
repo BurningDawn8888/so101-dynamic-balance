@@ -1,0 +1,16 @@
+{
+  "event": "probe_summary",
+  "elapsed_s": 60.34299999999348,
+  "validated_frames": 1651,
+  "raw_frames": 1651,
+  "failure_stages": {},
+  "stage_over_150ms": {
+    "open": 1,
+    "warmup": 1
+  },
+  "frames_over_150ms": 0,
+  "max_frame_age_ms": 63.000000023748726,
+  "worker_still_blocked": false,
+  "errors": [],
+  "conditions": "Outside sandbox read-only probe after sandbox open failure. GUI camera stopped after fault and disconnected; replay 64132 exited; concurrent short GPU physics verification possible; no serial or motors."
+}

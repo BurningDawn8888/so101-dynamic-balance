@@ -1,0 +1,62 @@
+{
+  "version": "offline_local_mapping_20261216_v1",
+  "status": "local_signs_supported_by_existing_evidence; dynamics_not_validated",
+  "deployment_enabled": false,
+  "training_enabled": false,
+  "real_reference_deg": {
+    "shoulder_pan": 3.6043956043956045,
+    "shoulder_lift": -47.42857142857143,
+    "elbow_flex": 46.285714285714285,
+    "wrist_flex": 15.692307692307692,
+    "wrist_roll": 88.04395604395604
+  },
+  "sim_reference_deg": {
+    "shoulder_pan": 3.6043956043956045,
+    "shoulder_lift": -63.36859095498851,
+    "elbow_flex": 50.65970924881851,
+    "wrist_flex": 12.712676915982533,
+    "wrist_roll": 2.750174553877389
+  },
+  "active_joint_names": [
+    "wrist_flex",
+    "wrist_roll"
+  ],
+  "increment_sign": {
+    "wrist_flex": 1,
+    "wrist_roll": 1
+  },
+  "position_formula": "sim_deg = sim_reference_deg + sign * (real_measured_deg - real_reference_deg)",
+  "command_formula_status": "NOT IDENTIFIED: actual sent command baseline must be treated separately from measured reference",
+  "rectified_camera_mm_to_tray_m": [
+    [
+      0,
+      0.001
+    ],
+    [
+      0.001,
+      0
+    ]
+  ],
+  "rectified_camera_velocity_mm_s_to_tray_m_s": [
+    [
+      0,
+      0.001
+    ],
+    [
+      0.001,
+      0
+    ]
+  ],
+  "input_coordinate_definition": "ArUco rectified, tray-centred x right/y down in mm; NOT raw pixels or phone-photo coordinates",
+  "evidence": "docs/so101_ab/DIRECTION_EVIDENCE_20261216.md",
+  "limits": [
+    "J4 positive response only; no independent negative free-roll trial",
+    "Local reference only, not full-travel zero calibration",
+    "Historical logs did not record marker calibration hash",
+    "Current gravity-on placeholder actuator model does not maintain accepted pose"
+  ],
+  "source_hashes": {
+    "docs\\so101_ab\\accepted_static_20261216\\static_review.json": "7d11130af91da932f8ae18e028c69b429bd0175ef7b283434cf1070908eec62c",
+    "logs\\camera\\so101_tray_ball_tracker\\marker_to_tray.json": "f4d82c3f3690b373d533a9c28d6f1180ee4f78b891591d8511e2c42ebcfb95f3"
+  }
+}

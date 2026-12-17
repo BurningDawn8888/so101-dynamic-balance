@@ -1,0 +1,1129 @@
+AppLauncher is deprecated; use isaaclab.app.launch_simulation.
+Loading user config located at: 'c:/playball/isaaclab3/env_isaaclab/lib/site-packages/isaacsim/kit/data/Kit/IsaacLab/3.0/user.config.json'
+[0.113s] [ext: omni.assets.plugins-0.0.0] startup
+[0.117s] [ext: omni.blobkey-1.1.2] startup
+[0.118s] [ext: omni.kit.async_engine-0.0.5] startup
+[0.184s] [ext: omni.client.lib-1.1.1] startup
+[0.198s] [ext: omni.client-1.3.0] startup
+[0.204s] [ext: omni.protobuf.lib-1.0.1] startup
+[0.205s] [ext: omni.grpc.lib-1.0.1] startup
+[0.205s] [ext: omni.metrics.core-0.0.3] startup
+[0.206s] [ext: omni.datastore-0.0.0] startup
+[0.207s] [ext: omni.gpu_foundation.shadercache.vulkan-1.0.0] startup
+[0.212s] [ext: omni.hsscclient-1.1.4] startup
+[0.213s] [ext: omni.stats-1.0.1] startup
+[0.215s] [ext: omni.ujitso.default-1.0.0] startup
+[0.238s] [ext: omni.gpu_foundation-0.0.0] startup
+[0.255s] [ext: carb.windowing.plugins-1.0.1] startup
+[0.353s] [ext: omni.kit.renderer.init-1.0.1] startup
+[0.354s] [ext: omni.kit.pipapi-0.0.0] startup
+[0.357s] [ext: omni.kit.telemetry-0.5.2] startup
+[0.376s] [ext: omni.kit.loop-isaac-1.6.2] startup
+[0.379s] [ext: omni.kit.test-2.2.3] startup
+[0.455s] [ext: omni.materialx.libs-1.0.9] startup
+[0.467s] [ext: omni.gpucompute.plugins-0.0.0] startup
+[0.469s] [ext: omni.usd.config-1.0.8] startup
+[0.474s] [ext: omni.usd.libs-1.0.3] startup
+[0.533s] [ext: omni.iray.libs-0.0.1] startup
+[0.567s] [ext: omni.mdl-57.0.6] startup
+[0.587s] [ext: omni.mdl.neuraylib-0.2.23] startup
+[0.593s] [ext: omni.kit.usd.mdl-1.1.12] startup
+[0.700s] [ext: omni.appwindow-1.2.2] startup
+[0.720s] [ext: omni.kit.renderer.core-1.3.2] startup
+[0.725s] [ext: omni.kit.renderer.capture-2.0.2] startup
+[0.730s] [ext: omni.kit.renderer.imgui-2.2.1] startup
+[0.740s] [ext: omni.ui-3.3.10] startup
+[0.754s] [ext: omni.kit.mainwindow-1.0.4] startup
+[0.756s] [ext: carb.audio-0.1.0] startup
+[0.757s] [ext: omni.uiaudio-1.0.0] startup
+[0.759s] [ext: omni.kit.uiapp-0.0.0] startup
+[0.759s] [ext: omni.usd.schema.metrics.assembler-110.1.1] startup
+[0.765s] [ext: omni.usd.schema.anim-0.0.1] startup
+[0.790s] [ext: omni.usd.schema.audio-0.0.1] startup
+[0.796s] [ext: omni.usd.schema.geospatial-0.0.1] startup
+[0.800s] [ext: omni.activity.core-1.0.4] startup
+[0.803s] [ext: omni.cubric-0.1.0] startup
+[0.804s] [ext: omni.graph.exec-0.9.6] startup
+[0.805s] [ext: omni.usd_resolver-1.0.0] startup
+[0.812s] [ext: omni.usd.core-1.10.42] startup
+[0.815s] [ext: omni.hydra.scene_delegate-0.3.5] startup
+[0.817s] [ext: usdrt.scenegraph-7.6.3] startup
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 610.88        | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 5090          | Yes: 0 |     | 32187   MB | 10de      | e1f80000.. |
+|     |                                  |        |     |            | 2b85      | 38fe619e.. |
+|     |                                  |        |     |            | 1         |            |
+|=============================================================================================|
+| OS: Windows 11 Pro, Version: 10.0 (26H2), Build: 26300, Kernel: 10.0.26100.10248
+| Processor: AMD Ryzen 9 9950X3D 16-Core Processor          
+| Cores: 16 | Logical Cores: 32
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 64900 | Free Memory: 52428
+| Total Page/Swap (MB): 76164 | Free Page/Swap: 60512
+|---------------------------------------------------------------------------------------------|
+[0.858s] [ext: omni.hydra.usdrt_delegate-7.5.2] startup
+[0.866s] [ext: omni.kit.actions.core-1.2.1] startup
+[0.871s] [ext: omni.kit.audiodeviceenum-1.0.2] startup
+[0.873s] [ext: omni.kit.commands-1.6.2] startup
+[0.881s] [ext: omni.kit.exec.core-0.13.6] startup
+[0.884s] [ext: omni.kit.usd_undo-0.1.8] startup
+[0.885s] [ext: omni.kit.window.popup_dialog-2.0.26] startup
+[0.891s] [ext: omni.kit.widget.connection_manager-1.0.4] startup
+[0.903s] [ext: omni.timeline-1.1.2] startup
+[0.906s] [ext: omni.usd-1.19.11] startup
+[0.948s] [ext: omni.kit.asset_converter-6.1.0] startup
+[0.958s] [ext: omni.usd.schema.newton-1.5.0] startup
+[0.960s] [ext: omni.usd.schema.omni_dome_light-1.0.0] startup
+[0.962s] [ext: omni.usd.schema.omni_projectors-1.0.0] startup
+[0.963s] [ext: omni.usd.schema.omnigraph-1.0.1] startup
+[0.970s] [ext: omni.usd.schema.physical_lighting-0.1.0] startup
+[0.975s] [ext: omni.usd.schema.physx-110.4.4] startup
+[0.998s] [ext: omni.usd.schema.render_settings.rtx-1.0.3] startup
+[1.003s] [ext: omni.usd.schema.usd_particle_field-1.0.0] startup
+[1.004s] [ext: omni.kit.clipboard-1.1.1] startup
+[1.006s] [ext: omni.kit.menu.core-1.3.0] startup
+[1.007s] [ext: omni.kit.usd.layers-2.7.9] startup
+[1.018s] [ext: omni.kit.widget.context_menu-1.5.0] startup
+[1.022s] [ext: omni.kit.context_menu-1.10.0] startup
+[1.025s] [ext: omni.kit.helper.file_utils-0.1.10] startup
+[1.027s] [ext: omni.kit.hotkeys.core-1.6.1] startup
+[1.034s] [ext: omni.kit.menu.utils-2.2.8] startup
+[1.041s] [ext: omni.kit.notification_manager-1.0.17] startup
+[1.045s] [ext: omni.kit.stage_template.core-1.1.23] startup
+[1.046s] [ext: omni.kit.widget.path_field-2.0.14] startup
+[1.048s] [ext: omni.kit.widget.browser_bar-2.0.11] startup
+[1.050s] [ext: omni.kit.widget.filebrowser-2.14.5] startup
+[1.059s] [ext: omni.kit.widget.options_menu-1.1.7] startup
+[1.066s] [ext: omni.kit.widget.filter-1.1.9] startup
+[1.067s] [ext: omni.kit.widget.nucleus_connector-2.4.0] startup
+[1.068s] [ext: omni.kit.widget.options_button-1.0.3] startup
+[1.069s] [ext: omni.kit.widget.prompt-1.0.7] startup
+[1.071s] [ext: omni.kit.widget.searchfield-1.1.8] startup
+[1.074s] [ext: omni.ui.scene-2.1.1] startup
+[1.080s] [ext: omni.kit.window.filepicker-3.0.18] startup
+[1.110s] [ext: omni.kit.window.file_exporter-1.0.38] startup
+[1.114s] [ext: omni.kit.widget.stage-4.7.2] startup
+[1.134s] [ext: omni.kit.window.content_browser_registry-0.0.6] startup
+[1.135s] [ext: omni.kit.window.drop_support-1.0.8] startup
+[1.137s] [ext: omni.kit.window.file_importer-1.1.22] startup
+[1.138s] [ext: omni.kit.window.file-2.0.17] startup
+[1.143s] [ext: omni.kit.window.content_browser-3.1.14] startup
+[1.405s] [ext: omni.kit.widget.layers-1.9.3] startup
+[1.426s] [ext: omni.inspect-1.0.2] startup
+[1.430s] [ext: omni.graph.core-3.1.8] startup
+[1.433s] [ext: isaacsim.core.deprecation_manager-0.4.5] startup
+[1.435s] [ext: isaacsim.core.version-2.2.1] startup
+[1.439s] [ext: omni.graph.tools-1.81.0] startup
+[1.486s] [ext: omni.graph-1.142.6] startup
+[1.536s] [ext: omni.graph.action_core-1.1.9] startup
+[1.540s] [ext: omni.graph.action_nodes_core-2.11.0] startup
+[1.549s] [ext: omni.graph.action_nodes-2.11.0] startup
+[1.579s] [ext: omni.graph.action-2.10.2] startup
+[1.581s] [ext: omni.hydra.engine.stats-1.0.5] startup
+[1.583s] [ext: omni.hydra.rtx.shadercache.vulkan-1.0.0] startup
+[1.586s] [ext: omni.index.libs-392300.2120.0] startup
+[1.586s] [ext: omni.index-1.0.1] startup
+[1.587s] [ext: omni.ujitso.client-0.0.0] startup
+[1.587s] [ext: omni.usd.schema.playback-1.1.0] startup
+[1.589s] [ext: omni.volume-0.5.2] startup
+[1.594s] [ext: omni.hydra.rtx-1.0.5] startup
+[1.631s] [ext: omni.kit.hydra_texture-1.6.2] startup
+[1.635s] [ext: omni.kit.manipulator.viewport-107.0.1] startup
+[1.637s] [ext: omni.kit.material.library-3.1.8] startup
+[1.647s] [ext: omni.kit.raycast.query-1.2.0] startup
+[1.650s] [ext: omni.kit.viewport.legacy_gizmos-1.0.24] startup
+[1.652s] [ext: omni.kit.viewport.registry-104.0.6] startup
+[1.654s] [ext: omni.kit.viewport.scene_camera_model-1.0.7] startup
+[1.656s] [ext: omni.kit.widget.viewport-110.0.1] startup
+[1.663s] [ext: omni.kit.viewport.window-110.0.5] startup
+[1.682s] [ext: omni.kit.viewport.utility-2.1.2] startup
+Warning: Possible version incompatibility. Attempting to load carb::ujitso::IFactory with version v0.3 against v0.2.
+[1.683s] [ext: omni.graph.visualization.nodes-2.1.4] startup
+[1.709s] [ext: omni.kit.property.adapter.core-1.1.1] startup
+[1.714s] [ext: omni.kit.property.adapter.usd-1.0.6] startup
+[1.717s] [ext: omni.kit.widget.highlight_label-1.0.3] startup
+[1.718s] [ext: omni.kit.window.property-1.15.2] startup
+[1.760s] [ext: omni.kit.property.usd-4.9.18] startup
+[1.777s] [ext: omni.kit.widget.text_editor-1.1.1] startup
+[1.780s] [ext: omni.kit.window.extensions-1.7.0] startup
+[1.791s] [ext: omni.physics-110.4.4] startup
+[1.797s] [ext: isaacsim.gui.components-1.8.9] startup
+[1.805s] [ext: isaacsim.simulation_app-2.19.0] startup
+[1.805s] [ext: isaacsim.storage.native-1.12.2] startup
+[1.808s] [ext: omni.kit.primitive.mesh-1.1.1] startup
+[1.815s] [ext: omni.kit.stage_templates-2.0.3] startup
+[1.819s] [ext: omni.anim.curve.core-1.6.1] startup
+[1.834s] [ext: omni.convexdecomposition-110.4.4] startup
+[1.838s] [ext: omni.graph.image.core-0.6.1] startup
+[1.839s] [ext: omni.graph.image.nodes-1.3.2] startup
+[1.841s] [ext: omni.graph.nodes_core-2.11.0] startup
+[1.848s] [ext: omni.graph.nodes-2.12.1] startup
+[1.856s] [ext: omni.graph.scriptnode-2.10.2] startup
+[1.871s] [ext: omni.graph.ui_nodes-2.11.2] startup
+[1.912s] [ext: omni.kit.manipulator.camera-110.1.1] startup
+[1.919s] [ext: omni.kit.manipulator.selector-1.1.4] startup
+[1.922s] [ext: omni.kit.widget.searchable_combobox-1.0.7] startup
+[1.924s] [ext: omni.kit.widget.settings-2.0.1] startup
+[1.928s] [ext: omni.kit.window.preferences-1.8.5] startup
+[1.939s] [ext: omni.kit.manipulator.transform-107.0.1] startup
+[1.948s] [ext: omni.kit.widget.toolbar-2.1.0] startup
+[1.960s] [ext: omni.kit.manipulator.tool.snap-1.5.15] startup
+[1.969s] [ext: omni.kit.viewport.manipulator.transform-107.0.4] startup
+[1.973s] [ext: omni.kit.manipulator.prim.core-108.0.2] startup
+[1.983s] [ext: omni.kit.manipulator.prim.usd-107.0.3] startup
+[1.986s] [ext: omni.kit.manipulator.prim-108.0.0] startup
+[1.986s] [ext: omni.kit.manipulator.selection-110.1.0] startup
+[1.989s] [ext: omni.kit.menu.create-2.0.2] startup
+[1.991s] [ext: omni.kit.widget.stage_icons-1.0.8] startup
+[1.993s] [ext: omni.kit.window.stage-2.6.4] startup
+[1.999s] [ext: omni.kit.menu.stage-1.2.7] startup
+[2.001s] [ext: omni.kit.property.audio-1.0.18] startup
+[2.007s] [ext: omni.kit.property.camera-1.0.14] startup
+[2.009s] [ext: omni.kit.property.geometry-2.1.2] startup
+[2.014s] [ext: omni.kit.property.light-1.0.16] startup
+[2.064s] [ext: omni.kit.property.material-1.15.1] startup
+[2.079s] [ext: omni.kit.property.render-1.2.2] startup
+[2.081s] [ext: omni.kit.property.transform-1.6.13] startup
+[2.087s] [ext: omni.kit.property.bundle-1.5.3] startup
+[2.090s] [ext: omni.kit.stagerecorder.core-110.0.14] startup
+[2.095s] [ext: omni.kit.stagerecorder.ui-110.0.2] startup
+[2.099s] [ext: omni.kit.stagerecorder.bundle-110.0.2] startup
+[2.099s] [ext: omni.kit.usd.collect-3.0.7] startup
+[2.103s] [ext: omni.kit.usdz_export-1.1.1] startup
+[2.107s] [ext: omni.kit.tool.asset_importer-6.0.4] startup
+[2.118s] [ext: omni.kit.tool.collect-2.3.0] startup
+[2.124s] [ext: omni.kit.ui.actions-1.0.5] startup
+[2.132s] [ext: omni.kit.viewport.actions-110.1.1] startup
+[2.136s] [ext: omni.kit.viewport.menubar.core-110.0.4] startup
+[2.162s] [ext: omni.kit.viewport.menubar.camera-107.0.16] startup
+[2.172s] [ext: omni.kit.viewport.menubar.display-110.0.0] startup
+[2.175s] [ext: omni.kit.viewport.menubar.lighting-107.3.4] startup
+[2.179s] [ext: omni.kit.viewport.menubar.render-110.1.1] startup
+[2.184s] [ext: omni.kit.viewport.menubar.settings-110.0.2] startup
+[2.191s] [ext: omni.kit.window.console-1.1.12] startup
+[2.199s] [ext: omni.kit.window.script_editor-2.0.17] startup
+[2.205s] [ext: omni.kit.window.status_bar-0.1.11] startup
+[2.207s] [ext: omni.kit.window.toolbar-3.0.3] startup
+[2.209s] [ext: omni.ocio-0.1.1] startup
+[2.211s] [ext: omni.physx.gpu-110.4.4] startup
+[2.212s] [ext: omni.physx.foundation-110.4.4] startup
+[2.226s] [ext: omni.usdphysics-110.4.4] startup
+[2.228s] [ext: omni.physx.cooking-110.4.4] startup
+[2.232s] [ext: omni.physx-110.4.4] startup
+[2.246s] [ext: omni.physics.physx-110.4.4] startup
+Warning: Possible version incompatibility. Attempting to load omni::fabric::IStageReaderWriter with version v0.16 against v0.14.
+[2.249s] [ext: omni.physics.stageupdate-110.4.4] startup
+[2.253s] [ext: omni.physics.tensors-110.4.4] startup
+[2.260s] [ext: omni.physx.fabric-110.4.4] startup
+[2.265s] [ext: omni.physx.tensors-110.4.4] startup
+[2.269s] [ext: omni.rtx.window.settings-0.8.5] startup
+[2.276s] [ext: omni.rtx.settings.core-0.7.2] startup
+[2.282s] [ext: omni.usd.metrics.assembler-110.1.2] startup
+[2.286s] [ext: omni.usd.metrics.assembler.ui-110.1.3] startup
+[2.295s] [ext: omni.kit.menu.common-2.0.2] startup
+[2.298s] [ext: isaaclab.python-3.0.0] startup
+[2.300s] Simulation App Starting
+2026-12-16T20:05:50Z [1,498ms] [Warning] [rtx.hydra] RenderDelegate : Warning /rtx/hydra/readTransformsFromFabricInRenderDelegate and geometry streaming are enabled together but this can cause issues with dynamic objects not streaming correctly due to problems in the transform update.
+[4.319s] Simulation App Startup Complete
+[4.326s] app ready
+[ISAACLAB] KitLauncher initialization complete
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.3
+   Devices:
+     "cpu"      : "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (32 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     \\?\C:\Users\ted88\AppData\Local\NVIDIA\warp\Cache\1.17.0
+USD REPLAY READY frames=logs\validation\long_v5_eval_20261216\candidate\long_j5_nominal\frames.jsonl scenes=11 duration=30.0
+USD REPLAY scene=1 sim_s=0.00 ball_local_mm=[34.96171161532402, -0.006312597633950645, 20.999690517783165]
+USD REPLAY scene=1 sim_s=1.02 ball_local_mm=[18.847811967134476, 0.6267936551012099, 20.999444648623466]
+USD REPLAY scene=1 sim_s=2.02 ball_local_mm=[-4.63463319465518, 1.5077616553753614, 20.999792963266373]
+USD REPLAY scene=1 sim_s=3.02 ball_local_mm=[-6.5011573024094105, 1.2215387541800737, 20.99982276558876]
+USD REPLAY scene=1 sim_s=4.05 ball_local_mm=[-6.862062960863113, 3.4421351738274097, 20.999902859330177]
+USD REPLAY scene=1 sim_s=5.02 ball_local_mm=[-9.10245068371296, 9.038633666932583, 21.000128239393234]
+USD REPLAY scene=1 sim_s=6.01 ball_local_mm=[-10.390585288405418, 11.442506685853004, 21.000204607844353]
+USD REPLAY scene=1 sim_s=7.03 ball_local_mm=[-9.681662544608116, 10.159792378544807, 21.000027656555176]
+USD REPLAY scene=1 sim_s=8.02 ball_local_mm=[-10.177153162658215, 11.065519414842129, 21.000145003199577]
+USD REPLAY scene=1 sim_s=9.01 ball_local_mm=[-12.46115192770958, 14.43129125982523, 21.00018970668316]
+USD REPLAY scene=1 sim_s=10.02 ball_local_mm=[-20.52730694413185, 20.424222573637962, 20.999792963266373]
+USD REPLAY scene=1 sim_s=11.00 ball_local_mm=[-28.334250673651695, 24.57033284008503, 21.000150591135025]
+USD REPLAY scene=1 sim_s=12.00 ball_local_mm=[-26.757752522826195, 23.754015564918518, 20.999668166041374]
+USD REPLAY scene=1 sim_s=13.02 ball_local_mm=[-19.33671161532402, 19.72743682563305, 20.999833941459656]
+USD REPLAY scene=1 sim_s=14.02 ball_local_mm=[-11.18372194468975, 12.762305326759815, 20.999453961849213]
+USD REPLAY scene=1 sim_s=15.01 ball_local_mm=[-7.3304325342178345, 4.961764439940453, 20.999561995267868]
+USD REPLAY scene=1 sim_s=16.03 ball_local_mm=[-6.850787438452244, 3.4000955056399107, 20.999472588300705]
+USD REPLAY scene=1 sim_s=17.00 ball_local_mm=[-6.582566071301699, 1.984013244509697, 20.999513566493988]
+USD REPLAY scene=1 sim_s=18.03 ball_local_mm=[-6.467803381383419, -0.4405829531606287, 20.999519154429436]
+USD REPLAY scene=1 sim_s=19.00 ball_local_mm=[-6.459225434809923, 0.3995089209638536, 20.999537780880928]
+USD REPLAY scene=1 sim_s=20.01 ball_local_mm=[-6.5437788143754005, -1.4322494389489293, 20.99956013262272]
+USD REPLAY scene=1 sim_s=21.02 ball_local_mm=[-6.498010829091072, -0.9547297959215939, 20.999537780880928]
+USD REPLAY scene=1 sim_s=22.02 ball_local_mm=[-6.462617311626673, -0.2867437433451414, 20.999522879719734]
+USD REPLAY scene=1 sim_s=23.01 ball_local_mm=[-6.552203558385372, -1.510682632215321, 20.99953405559063]
+USD REPLAY scene=1 sim_s=24.02 ball_local_mm=[-6.478663068264723, -0.6621427019126713, 20.99953591823578]
+USD REPLAY scene=1 sim_s=25.00 ball_local_mm=[-6.5022730268538, -1.0048877447843552, 20.999537780880928]
+USD REPLAY scene=1 sim_s=26.01 ball_local_mm=[-6.585783325135708, -1.7682614270597696, 20.999614149332047]
+USD REPLAY scene=1 sim_s=27.03 ball_local_mm=[-6.546324584633112, -1.4554830268025398, 20.99955640733242]
+USD REPLAY scene=1 sim_s=28.00 ball_local_mm=[-6.763868499547243, -2.7826414443552494, 20.99962718784809]
+USD REPLAY scene=1 sim_s=29.01 ball_local_mm=[-6.682375445961952, -2.3736993316560984, 20.999563857913017]
+USD REPLAY scene=2 sim_s=0.03 ball_local_mm=[4.965662490576506, 39.992883801460266, 20.999561995267868]
+USD REPLAY scene=2 sim_s=1.01 ball_local_mm=[-5.069733131676912, 26.609815657138824, 20.999858155846596]
+USD REPLAY scene=2 sim_s=2.02 ball_local_mm=[0.45748677803203464, -9.889757260680199, 20.999427884817123]
+USD REPLAY scene=2 sim_s=3.00 ball_local_mm=[-7.937532849609852, 11.289396323263645, 20.999640226364136]
+USD REPLAY scene=2 sim_s=4.01 ball_local_mm=[-36.40158101916313, 28.285203501582146, 20.999690517783165]
+USD REPLAY scene=2 sim_s=5.02 ball_local_mm=[-23.778386414051056, 22.20994606614113, 20.999621599912643]
+USD REPLAY scene=2 sim_s=6.00 ball_local_mm=[-7.474819663912058, -5.1521919667720795, 20.999686792492867]
+USD REPLAY scene=2 sim_s=7.01 ball_local_mm=[-8.66286363452673, -7.667210418730974, 20.999804139137268]
+USD REPLAY scene=2 sim_s=8.02 ball_local_mm=[-10.034019127488136, -10.064929723739624, 21.000169217586517]
+USD REPLAY scene=2 sim_s=9.01 ball_local_mm=[-12.430394068360329, -13.573480769991875, 21.00023441016674]
+USD REPLAY scene=2 sim_s=10.02 ball_local_mm=[-15.71129634976387, -17.161142081022263, 21.000061184167862]
+USD REPLAY scene=2 sim_s=11.01 ball_local_mm=[-27.77719870209694, -24.240627884864807, 20.99987491965294]
+USD REPLAY scene=2 sim_s=12.02 ball_local_mm=[-39.07448425889015, -29.151953756809235, 20.9998469799757]
+USD REPLAY scene=2 sim_s=13.00 ball_local_mm=[-42.32732206583023, -30.33623844385147, 21.000171080231667]
+USD REPLAY scene=2 sim_s=14.01 ball_local_mm=[-37.77356818318367, -28.658002614974976, 20.999543368816376]
+USD REPLAY scene=2 sim_s=15.03 ball_local_mm=[-26.051107794046402, -23.3498252928257, 20.999498665332794]
+USD REPLAY scene=2 sim_s=16.02 ball_local_mm=[-11.795415543019772, -12.683038599789143, 20.999427884817123]
+USD REPLAY scene=2 sim_s=17.00 ball_local_mm=[-6.913347169756889, -3.4114504233002663, 20.999494940042496]
+USD REPLAY scene=2 sim_s=18.03 ball_local_mm=[-6.643203552812338, -2.147166058421135, 20.999524742364883]
+USD REPLAY scene=2 sim_s=19.00 ball_local_mm=[-6.481254007667303, -0.7081933435983956, 20.999521017074585]
+USD REPLAY scene=2 sim_s=20.01 ball_local_mm=[-6.486672442406416, -0.7946466794237494, 20.99953219294548]
+USD REPLAY scene=2 sim_s=21.02 ball_local_mm=[-6.518431473523378, 1.4253794215619564, 20.999502390623093]
+USD REPLAY scene=2 sim_s=22.00 ball_local_mm=[-6.465206854045391, 0.6164491642266512, 20.99955826997757]
+USD REPLAY scene=2 sim_s=23.02 ball_local_mm=[-6.4581152983009815, -0.08112146315397695, 20.999517291784286]
+USD REPLAY scene=2 sim_s=24.01 ball_local_mm=[-6.457474082708359, 0.2955823438242078, 20.99950611591339]
+USD REPLAY scene=2 sim_s=25.03 ball_local_mm=[-6.630312651395798, 2.3053414188325405, 20.999548956751823]
+USD REPLAY scene=2 sim_s=26.01 ball_local_mm=[-6.769808940589428, 3.0463356524705887, 20.999588072299957]
+USD REPLAY scene=2 sim_s=27.03 ball_local_mm=[-6.598109845072031, 2.0952250342816114, 20.99953591823578]
+USD REPLAY scene=2 sim_s=28.00 ball_local_mm=[-6.48729270324111, -0.8039265521802008, 20.999537780880928]
+USD REPLAY scene=2 sim_s=29.01 ball_local_mm=[-6.470724940299988, 0.7514478638768196, 20.999491214752197]
+USD REPLAY scene=3 sim_s=0.02 ball_local_mm=[4.965704865753651, -40.005553513765335, 20.999625325202942]
+USD REPLAY scene=3 sim_s=1.02 ball_local_mm=[-7.014894392341375, -29.527543112635612, 20.999902859330177]
+USD REPLAY scene=3 sim_s=2.01 ball_local_mm=[-7.09604611620307, -4.050100222229958, 20.999526605010033]
+USD REPLAY scene=3 sim_s=3.01 ball_local_mm=[-7.199471350759268, -4.358050879091024, 20.999735221266747]
+USD REPLAY scene=3 sim_s=4.02 ball_local_mm=[-7.924044504761696, -6.146582774817944, 20.999832078814507]
+USD REPLAY scene=3 sim_s=5.02 ball_local_mm=[-6.994560360908508, -3.7039665039628744, 20.99967747926712]
+USD REPLAY scene=3 sim_s=6.00 ball_local_mm=[-7.025010418146849, -3.8082869723439217, 20.9997296333313]
+USD REPLAY scene=3 sim_s=7.01 ball_local_mm=[-6.476657930761576, -0.6248088320717216, 20.999671891331673]
+USD REPLAY scene=3 sim_s=8.02 ball_local_mm=[-6.516205612570047, -1.1695465072989464, 20.99965699017048]
+USD REPLAY scene=3 sim_s=9.00 ball_local_mm=[-6.47742860019207, -0.6509518134407699, 20.999684929847717]
+USD REPLAY scene=3 sim_s=10.02 ball_local_mm=[-6.538827903568745, -1.3912053545936942, 20.999640226364136]
+USD REPLAY scene=3 sim_s=11.03 ball_local_mm=[-6.476140581071377, -0.6217349437065423, 20.999616011977196]
+USD REPLAY scene=3 sim_s=12.01 ball_local_mm=[-6.507722660899162, -1.0722239967435598, 20.999638363718987]
+USD REPLAY scene=3 sim_s=13.02 ball_local_mm=[-6.480572745203972, 0.9370932239107788, 20.999645814299583]
+USD REPLAY scene=3 sim_s=14.03 ball_local_mm=[-6.459886208176613, -0.20793091971427202, 20.99960669875145]
+USD REPLAY scene=3 sim_s=15.01 ball_local_mm=[-6.6603715531528, -2.24979012273252, 20.99965512752533]
+USD REPLAY scene=3 sim_s=16.02 ball_local_mm=[-6.701555103063583, -2.474043983966112, 20.9997296333313]
+USD REPLAY scene=3 sim_s=17.00 ball_local_mm=[-6.5197390504181385, -1.2053385144099593, 20.99960669875145]
+USD REPLAY scene=3 sim_s=18.02 ball_local_mm=[-6.464827340096235, -0.3549656830728054, 20.999670028686523]
+USD REPLAY scene=3 sim_s=19.03 ball_local_mm=[-6.505781784653664, -1.0476040188223124, 20.999638363718987]
+USD REPLAY scene=3 sim_s=20.01 ball_local_mm=[-6.460048258304596, -0.2191477979067713, 20.999591797590256]
+USD REPLAY scene=3 sim_s=21.02 ball_local_mm=[-6.561894901096821, -1.585902296938002, 20.999638363718987]
+USD REPLAY scene=3 sim_s=22.03 ball_local_mm=[-6.517164409160614, 1.415003091096878, 20.99962905049324]
+USD REPLAY scene=3 sim_s=23.01 ball_local_mm=[-6.456239614635706, 0.01214878102473449, 20.999575033783913]
+USD REPLAY scene=3 sim_s=24.02 ball_local_mm=[-6.471164058893919, -0.5275843432173133, 20.999569445848465]
+USD REPLAY scene=3 sim_s=25.03 ball_local_mm=[-6.460307165980339, -0.22101060312706977, 20.999571308493614]
+USD REPLAY scene=3 sim_s=26.01 ball_local_mm=[-6.491983775049448, 1.1092056520283222, 20.999593660235405]
+USD REPLAY scene=3 sim_s=27.02 ball_local_mm=[-6.475689355283976, -0.6085605127736926, 20.999589934945107]
+USD REPLAY scene=3 sim_s=28.03 ball_local_mm=[-6.484083831310272, -0.752401479985565, 20.99965512752533]
+USD REPLAY scene=3 sim_s=29.01 ball_local_mm=[-6.509627681225538, 1.3287897454574704, 20.999623462557793]
+USD REPLAY scene=4 sim_s=0.01 ball_local_mm=[29.962288215756416, 29.99308705329895, 20.999617874622345]
+USD REPLAY scene=4 sim_s=1.03 ball_local_mm=[14.556345529854298, 17.116812989115715, 20.999807864427567]
+USD REPLAY scene=4 sim_s=2.01 ball_local_mm=[-14.629486948251724, -49.304161220788956, 20.999323576688766]
+USD REPLAY scene=4 sim_s=3.02 ball_local_mm=[-58.64349007606506, -35.42858734726906, 20.999576896429062]
+USD REPLAY scene=4 sim_s=4.01 ball_local_mm=[-28.608018532395363, -24.658160284161568, 20.99960669875145]
+USD REPLAY scene=4 sim_s=5.02 ball_local_mm=[-3.5088059958070517, 0.3778724349103868, 20.999815315008163]
+USD REPLAY scene=4 sim_s=6.01 ball_local_mm=[-6.526388227939606, -1.2611050624400377, 21.00018411874771]
+USD REPLAY scene=4 sim_s=7.02 ball_local_mm=[-7.162228692322969, -4.24422649666667, 21.000228822231293]
+USD REPLAY scene=4 sim_s=8.02 ball_local_mm=[-9.202278219163418, -8.66259727627039, 21.000277251005173]
+USD REPLAY scene=4 sim_s=9.01 ball_local_mm=[-12.521134689450264, -13.694866560399532, 21.00021205842495]
+USD REPLAY scene=4 sim_s=10.02 ball_local_mm=[-16.99194870889187, -18.17571185529232, 20.999737083911896]
+USD REPLAY scene=4 sim_s=11.00 ball_local_mm=[-30.783474445343018, -25.693265721201897, 21.000143140554428]
+USD REPLAY scene=4 sim_s=12.01 ball_local_mm=[-37.65955939888954, -28.61354686319828, 21.000150591135025]
+USD REPLAY scene=4 sim_s=13.02 ball_local_mm=[-38.936566561460495, -29.10061366856098, 21.000180393457413]
+USD REPLAY scene=4 sim_s=14.01 ball_local_mm=[-35.90196371078491, -27.916256338357925, 20.99982276558876]
+USD REPLAY scene=4 sim_s=15.02 ball_local_mm=[-28.721245005726814, -24.709761142730713, 20.999625325202942]
+USD REPLAY scene=4 sim_s=16.01 ball_local_mm=[-18.37482675909996, -19.07370425760746, 20.999617874622345]
+USD REPLAY scene=4 sim_s=17.01 ball_local_mm=[-10.208197869360447, -10.343087837100029, 20.99950611591339]
+USD REPLAY scene=4 sim_s=18.02 ball_local_mm=[-7.505691610276699, -5.1711322739720345, 20.999591797590256]
+USD REPLAY scene=4 sim_s=19.01 ball_local_mm=[-7.184880319982767, -4.3154750019311905, 20.999576896429062]
+USD REPLAY scene=4 sim_s=20.02 ball_local_mm=[-6.551084108650684, -1.4957329258322716, 20.999468863010406]
+USD REPLAY scene=4 sim_s=21.00 ball_local_mm=[-6.489653140306473, -0.8390221046283841, 20.999489352107048]
+USD REPLAY scene=4 sim_s=22.01 ball_local_mm=[-6.674346514046192, -2.32788547873497, 20.999539643526077]
+USD REPLAY scene=4 sim_s=23.02 ball_local_mm=[-6.511580664664507, -1.1173120001330972, 20.999494940042496]
+USD REPLAY scene=4 sim_s=24.03 ball_local_mm=[-6.490232422947884, 1.0909815318882465, 20.999504253268242]
+USD REPLAY scene=4 sim_s=25.00 ball_local_mm=[-6.496465764939785, -0.937535020057112, 20.999476313591003]
+USD REPLAY scene=4 sim_s=26.01 ball_local_mm=[-6.664334796369076, -2.274515572935343, 20.999541506171227]
+USD REPLAY scene=4 sim_s=27.02 ball_local_mm=[-7.136074360460043, -4.16748970746994, 20.999614149332047]
+USD REPLAY scene=4 sim_s=28.01 ball_local_mm=[-6.5578133799135685, -1.553943264298141, 20.999522879719734]
+USD REPLAY scene=4 sim_s=29.02 ball_local_mm=[-6.46814052015543, -0.45767324627377093, 20.99948190152645]
+USD REPLAY scene=5 sim_s=0.03 ball_local_mm=[29.962338507175446, -30.005954205989838, 20.999545231461525]
+USD REPLAY scene=5 sim_s=1.01 ball_local_mm=[13.739138841629028, -19.80181597173214, 20.999470725655556]
+USD REPLAY scene=5 sim_s=2.02 ball_local_mm=[-2.679356373846531, 28.34324911236763, 20.99991776049137]
+USD REPLAY scene=5 sim_s=3.00 ball_local_mm=[-35.17698124051094, 27.773234993219376, 20.999636501073837]
+USD REPLAY scene=5 sim_s=4.01 ball_local_mm=[-18.619954586029053, 19.303027540445328, 20.999612286686897]
+USD REPLAY scene=5 sim_s=5.02 ball_local_mm=[-6.6814119927585125, -2.3654501419514418, 20.999614149332047]
+USD REPLAY scene=5 sim_s=6.00 ball_local_mm=[-9.006127715110779, 8.844979107379913, 21.000035107135773]
+USD REPLAY scene=5 sim_s=7.01 ball_local_mm=[-9.448218159377575, 9.7167594358325, 21.000109612941742]
+USD REPLAY scene=5 sim_s=8.01 ball_local_mm=[-9.280188009142876, 9.3907555565238, 21.000053733587265]
+USD REPLAY scene=5 sim_s=9.02 ball_local_mm=[-8.833923377096653, 8.492868393659592, 20.999828353524208]
+USD REPLAY scene=5 sim_s=10.00 ball_local_mm=[-10.170369409024715, 11.053492315113544, 21.000180393457413]
+USD REPLAY scene=5 sim_s=11.01 ball_local_mm=[-11.069276370108128, 12.586720287799835, 20.999973639845848]
+USD REPLAY scene=5 sim_s=12.02 ball_local_mm=[-13.13465554267168, 15.159393660724163, 21.000225096940994]
+USD REPLAY scene=5 sim_s=13.00 ball_local_mm=[-19.774887710809708, 19.984006881713867, 20.999984815716743]
+USD REPLAY scene=5 sim_s=14.01 ball_local_mm=[-28.33150140941143, 24.568986147642136, 21.000131964683533]
+USD REPLAY scene=5 sim_s=15.02 ball_local_mm=[-24.762209504842758, 22.71995134651661, 20.999640226364136]
+USD REPLAY scene=5 sim_s=16.00 ball_local_mm=[-15.348405577242374, 17.071150243282318, 20.999496802687645]
+USD REPLAY scene=5 sim_s=17.01 ball_local_mm=[-6.952495314180851, 3.7941790651530027, 20.999498665332794]
+USD REPLAY scene=5 sim_s=18.02 ball_local_mm=[-6.632667500525713, 2.3222381714731455, 20.999519154429436]
+USD REPLAY scene=5 sim_s=19.01 ball_local_mm=[-6.465151906013489, 0.6085630739107728, 20.99950984120369]
+USD REPLAY scene=5 sim_s=20.02 ball_local_mm=[-6.456795148551464, 0.16484021034557372, 20.99953405559063]
+USD REPLAY scene=5 sim_s=21.00 ball_local_mm=[-6.457584444433451, 0.2968376502394676, 20.99950797855854]
+USD REPLAY scene=5 sim_s=22.01 ball_local_mm=[-6.461346056312323, 0.48458395758643746, 20.999543368816376]
+USD REPLAY scene=5 sim_s=23.02 ball_local_mm=[-6.481969263404608, -0.7219795952551067, 20.999547094106674]
+USD REPLAY scene=5 sim_s=24.00 ball_local_mm=[-6.473703775554895, -0.5750357522629201, 20.999517291784286]
+USD REPLAY scene=5 sim_s=25.01 ball_local_mm=[-6.471488159149885, 0.763404241297394, 20.999519154429436]
+USD REPLAY scene=5 sim_s=26.02 ball_local_mm=[-6.544952746480703, -1.44398829434067, 20.999539643526077]
+USD REPLAY scene=5 sim_s=27.00 ball_local_mm=[-6.466913502663374, -0.42816883069463074, 20.99948562681675]
+USD REPLAY scene=5 sim_s=28.01 ball_local_mm=[-6.481067277491093, 0.9430982172489166, 20.9994837641716]
+USD REPLAY scene=5 sim_s=29.02 ball_local_mm=[-6.45602447912097, 0.1583214325364679, 20.999493077397346]
+USD REPLAY scene=6 sim_s=0.00 ball_local_mm=[54.95893210172653, -0.00636712093182723, 20.999494940042496]
+USD REPLAY scene=6 sim_s=1.01 ball_local_mm=[37.95628994703293, 1.0564251570031047, 20.99951170384884]
+USD REPLAY scene=6 sim_s=2.02 ball_local_mm=[-6.442486774176359, 11.153746396303177, 20.99970355629921]
+USD REPLAY scene=6 sim_s=3.00 ball_local_mm=[-6.501225754618645, -0.9844540618360043, 21.00015990436077]
+USD REPLAY scene=6 sim_s=4.02 ball_local_mm=[-6.463737692683935, -0.3028045466635376, 21.000182256102562]
+USD REPLAY scene=6 sim_s=5.02 ball_local_mm=[-6.783828604966402, 3.1080881599336863, 21.000202745199203]
+USD REPLAY scene=6 sim_s=6.01 ball_local_mm=[-8.488220162689686, 7.758470252156258, 21.000226959586143]
+USD REPLAY scene=6 sim_s=7.02 ball_local_mm=[-10.405129753053188, 11.468135751783848, 21.00023813545704]
+USD REPLAY scene=6 sim_s=8.00 ball_local_mm=[-11.062001809477806, 12.575550936162472, 21.000169217586517]
+USD REPLAY scene=6 sim_s=9.01 ball_local_mm=[-10.257717221975327, 11.209017597138882, 20.999878644943237]
+USD REPLAY scene=6 sim_s=10.02 ball_local_mm=[-10.144398547708988, 11.007149703800678, 20.999839529395103]
+USD REPLAY scene=6 sim_s=11.01 ball_local_mm=[-11.923936195671558, 13.779062777757645, 21.00020833313465]
+USD REPLAY scene=6 sim_s=12.02 ball_local_mm=[-19.578928127884865, 19.869286566972733, 20.99982276558876]
+USD REPLAY scene=6 sim_s=13.00 ball_local_mm=[-28.702478855848312, 24.75891262292862, 21.00011706352234]
+USD REPLAY scene=6 sim_s=14.01 ball_local_mm=[-24.116165935993195, 22.38495461642742, 20.999664440751076]
+USD REPLAY scene=6 sim_s=15.00 ball_local_mm=[-12.89816852658987, 14.91563580930233, 20.99960669875145]
+USD REPLAY scene=6 sim_s=16.01 ball_local_mm=[-6.935374345630407, 3.7313690409064293, 20.999476313591003]
+USD REPLAY scene=6 sim_s=17.02 ball_local_mm=[-6.644677836447954, 2.3948082234710455, 20.999431610107422]
+USD REPLAY scene=6 sim_s=18.01 ball_local_mm=[-6.459900178015232, 0.4227143945172429, 20.999563857913017]
+USD REPLAY scene=6 sim_s=19.02 ball_local_mm=[-6.564097013324499, 1.840974553488195, 20.999571308493614]
+USD REPLAY scene=6 sim_s=20.03 ball_local_mm=[-6.463413592427969, 0.5566441104747355, 20.999513566493988]
+USD REPLAY scene=6 sim_s=21.01 ball_local_mm=[-6.4666843973100185, 0.6552304257638752, 20.99948190152645]
+USD REPLAY scene=6 sim_s=22.02 ball_local_mm=[-6.4612640999257565, 0.4878601466771215, 20.99946327507496]
+USD REPLAY scene=6 sim_s=23.00 ball_local_mm=[-6.479882635176182, -0.6887942436151206, 20.99950611591339]
+USD REPLAY scene=6 sim_s=24.01 ball_local_mm=[-6.485702469944954, 1.0170522145926952, 20.99946141242981]
+USD REPLAY scene=6 sim_s=25.01 ball_local_mm=[-6.481229793280363, 0.9451464284211397, 20.999524742364883]
+USD REPLAY scene=6 sim_s=26.02 ball_local_mm=[-6.534966640174389, 1.5904390020295978, 20.99951170384884]
+USD REPLAY scene=6 sim_s=27.00 ball_local_mm=[-6.456716451793909, 0.17539346299599856, 20.99951170384884]
+USD REPLAY scene=6 sim_s=28.01 ball_local_mm=[-6.501899566501379, 1.2397869722917676, 20.999517291784286]
+USD REPLAY scene=6 sim_s=29.02 ball_local_mm=[-6.512383930385113, 1.3594671618193388, 20.999472588300705]
+USD REPLAY scene=7 sim_s=0.00 ball_local_mm=[54.95883151888847, 39.992962032556534, 20.999377593398094]
+USD REPLAY scene=7 sim_s=1.01 ball_local_mm=[38.258399814367294, 26.623351499438286, 20.999658852815628]
+USD REPLAY scene=7 sim_s=2.02 ball_local_mm=[-62.16449290513992, -59.766918420791626, 20.999399945139885]
+USD REPLAY scene=7 sim_s=3.00 ball_local_mm=[-32.67151862382889, -26.549842208623886, 20.99970541894436]
+USD REPLAY scene=7 sim_s=4.01 ball_local_mm=[1.8935657572001219, 8.876490406692028, 20.999692380428314]
+USD REPLAY scene=7 sim_s=5.02 ball_local_mm=[-9.203256107866764, 9.239151142537594, 21.000107750296593]
+USD REPLAY scene=7 sim_s=6.00 ball_local_mm=[-9.831646457314491, 10.43870858848095, 21.000122651457787]
+USD REPLAY scene=7 sim_s=7.02 ball_local_mm=[-11.477013118565083, 13.185336254537106, 21.000178530812263]
+USD REPLAY scene=7 sim_s=8.01 ball_local_mm=[-16.089649870991707, 17.621343955397606, 20.99968120455742]
+USD REPLAY scene=7 sim_s=9.02 ball_local_mm=[-26.79639309644699, 23.77398870885372, 20.999975502490997]
+USD REPLAY scene=7 sim_s=10.00 ball_local_mm=[-27.11135894060135, 23.937223479151726, 20.999819040298462]
+USD REPLAY scene=7 sim_s=11.01 ball_local_mm=[-19.52487602829933, 19.837701693177223, 20.99960669875145]
+USD REPLAY scene=7 sim_s=12.00 ball_local_mm=[-11.352268978953362, 13.011470437049866, 20.999496802687645]
+USD REPLAY scene=7 sim_s=13.01 ball_local_mm=[-7.244879379868507, 4.725286737084389, 20.99946141242981]
+USD REPLAY scene=7 sim_s=14.02 ball_local_mm=[-7.020804565399885, 4.031057935208082, 20.99951170384884]
+USD REPLAY scene=7 sim_s=15.00 ball_local_mm=[-6.517852656543255, 1.4270632527768612, 20.999478176236153]
+USD REPLAY scene=7 sim_s=16.01 ball_local_mm=[-6.4607346430420876, 0.46127600944601, 20.999489352107048]
+USD REPLAY scene=7 sim_s=17.02 ball_local_mm=[-6.573987193405628, 1.919246045872569, 20.999519154429436]
+USD REPLAY scene=7 sim_s=18.00 ball_local_mm=[-6.457821931689978, 0.3153762372676283, 20.9994837641716]
+USD REPLAY scene=7 sim_s=19.01 ball_local_mm=[-6.587176118046045, -1.7814240418374538, 20.999537780880928]
+USD REPLAY scene=7 sim_s=20.01 ball_local_mm=[-6.650764029473066, -2.1929398644715548, 20.999573171138763]
+USD REPLAY scene=7 sim_s=21.02 ball_local_mm=[-6.4658792689442635, -0.40264151175506413, 20.9994874894619]
+USD REPLAY scene=7 sim_s=22.00 ball_local_mm=[-6.519859656691551, -1.2063004542142153, 20.999517291784286]
+USD REPLAY scene=7 sim_s=23.01 ball_local_mm=[-6.558102555572987, 1.7954041250050068, 20.999521017074585]
+USD REPLAY scene=7 sim_s=24.02 ball_local_mm=[-6.468187551945448, -0.46132024726830423, 20.999515429139137]
+USD REPLAY scene=7 sim_s=25.02 ball_local_mm=[-6.704556290060282, -2.492128172889352, 20.999571308493614]
+USD REPLAY scene=7 sim_s=26.01 ball_local_mm=[-6.9524128921329975, -3.5547378938645124, 20.999614149332047]
+USD REPLAY scene=7 sim_s=27.02 ball_local_mm=[-7.483558729290962, -5.115686450153589, 20.999783650040627]
+USD REPLAY scene=7 sim_s=28.02 ball_local_mm=[-6.968910340219736, -3.6145090125501156, 20.999599248170853]
+USD REPLAY scene=7 sim_s=29.00 ball_local_mm=[-6.499114912003279, -0.9724257979542017, 20.99950984120369]
+USD REPLAY scene=8 sim_s=0.01 ball_local_mm=[61.95804104208946, 61.992622911930084, 20.99909633398056]
+USD REPLAY scene=8 sim_s=1.02 ball_local_mm=[45.133452862501144, 48.60948398709297, 20.999310538172722]
+USD REPLAY scene=8 sim_s=2.01 ball_local_mm=[-5.814018659293652, -64.19997662305832, 20.999595522880554]
+USD REPLAY scene=8 sim_s=3.02 ball_local_mm=[-55.92536926269531, -34.67204421758652, 20.999524742364883]
+USD REPLAY scene=8 sim_s=4.03 ball_local_mm=[-48.23483154177666, -32.378923147916794, 20.99989727139473]
+USD REPLAY scene=8 sim_s=5.01 ball_local_mm=[3.76031082123518, 0.6676064222119749, 20.999640226364136]
+USD REPLAY scene=8 sim_s=6.02 ball_local_mm=[-9.522520005702972, -9.226975962519646, 20.999804139137268]
+USD REPLAY scene=8 sim_s=7.01 ball_local_mm=[-48.3127236366272, -32.403938472270966, 20.99958434700966]
+USD REPLAY scene=8 sim_s=8.02 ball_local_mm=[-41.098278015851974, -29.891738668084145, 20.99975198507309]
+USD REPLAY scene=8 sim_s=9.03 ball_local_mm=[-11.195860803127289, -11.824702844023705, 20.9997296333313]
+USD REPLAY scene=8 sim_s=10.01 ball_local_mm=[-8.50741658359766, -7.365220226347446, 20.999746397137642]
+USD REPLAY scene=8 sim_s=11.02 ball_local_mm=[-18.135344609618187, -18.931452184915543, 20.999997854232788]
+USD REPLAY scene=8 sim_s=12.00 ball_local_mm=[-33.06838497519493, -26.72249637544155, 20.99994756281376]
+USD REPLAY scene=8 sim_s=13.02 ball_local_mm=[-39.718084037303925, -29.3907318264246, 20.999828353524208]
+USD REPLAY scene=8 sim_s=14.02 ball_local_mm=[-41.52148962020874, -30.044754967093468, 21.000148728489876]
+USD REPLAY scene=8 sim_s=15.00 ball_local_mm=[-39.54910486936569, -29.3284859508276, 20.999742671847343]
+USD REPLAY scene=8 sim_s=16.01 ball_local_mm=[-33.00463780760765, -26.694858446717262, 20.99948562681675]
+USD REPLAY scene=8 sim_s=17.00 ball_local_mm=[-22.543547675013542, -21.414775401353836, 20.999761298298836]
+USD REPLAY scene=8 sim_s=18.01 ball_local_mm=[-12.055810540914536, -13.057113625109196, 20.999504253268242]
+USD REPLAY scene=8 sim_s=19.02 ball_local_mm=[-7.271754555404186, -4.565099719911814, 20.999426022171974]
+USD REPLAY scene=8 sim_s=20.00 ball_local_mm=[-6.660544313490391, -2.249451819807291, 20.999573171138763]
+USD REPLAY scene=8 sim_s=21.01 ball_local_mm=[-6.765270605683327, -2.7930070646107197, 20.999500527977943]
+USD REPLAY scene=8 sim_s=22.02 ball_local_mm=[-6.536275148391724, -1.3705824967473745, 20.999496802687645]
+USD REPLAY scene=8 sim_s=23.01 ball_local_mm=[-6.5151602029800415, -1.1571625946089625, 20.99948190152645]
+USD REPLAY scene=8 sim_s=24.02 ball_local_mm=[-6.486174650490284, 1.0248562321066856, 20.999489352107048]
+USD REPLAY scene=8 sim_s=25.02 ball_local_mm=[-6.515227258205414, 1.3922681100666523, 20.999502390623093]
+USD REPLAY scene=8 sim_s=26.00 ball_local_mm=[-6.463545374572277, -0.3241724625695497, 20.9994874894619]
+USD REPLAY scene=8 sim_s=27.02 ball_local_mm=[-6.557324435561895, -1.5520196175202727, 20.999524742364883]
+USD REPLAY scene=8 sim_s=28.03 ball_local_mm=[-6.4756800420582294, -0.6105295033194125, 20.99948562681675]
+USD REPLAY scene=8 sim_s=29.01 ball_local_mm=[-6.462429650127888, -0.2959108096547425, 20.99948190152645]
+USD REPLAY scene=9 sim_s=0.02 ball_local_mm=[61.95797026157379, -62.00549378991127, 20.99900133907795]
+USD REPLAY scene=9 sim_s=1.00 ball_local_mm=[45.13755068182945, -51.65402218699455, 20.999427884817123]
+USD REPLAY scene=9 sim_s=2.01 ball_local_mm=[21.16265520453453, 50.00833421945572, 20.999370142817497]
+USD REPLAY scene=9 sim_s=3.02 ball_local_mm=[6.990646477788687, 16.32561720907688, 20.999277010560036]
+USD REPLAY scene=9 sim_s=4.03 ball_local_mm=[-61.19151413440704, -52.08199843764305, 20.999673753976822]
+USD REPLAY scene=9 sim_s=5.01 ball_local_mm=[-4.985040053725243, -13.221717439591885, 20.9994874894619]
+USD REPLAY scene=9 sim_s=6.02 ball_local_mm=[50.081800669431686, -4.016093909740448, 20.999375730752945]
+USD REPLAY scene=9 sim_s=7.00 ball_local_mm=[-54.39068004488945, -34.44145247340202, 20.999398082494736]
+USD REPLAY scene=9 sim_s=8.01 ball_local_mm=[-64.67942893505096, -37.61617839336395, 20.999763160943985]
+USD REPLAY scene=9 sim_s=9.02 ball_local_mm=[-34.5495231449604, -27.35844999551773, 20.999465137720108]
+USD REPLAY scene=9 sim_s=10.01 ball_local_mm=[-7.6858242973685265, -5.604270845651627, 20.999643951654434]
+USD REPLAY scene=9 sim_s=11.02 ball_local_mm=[-9.132959879934788, -8.539474569261074, 21.000105887651443]
+USD REPLAY scene=9 sim_s=12.00 ball_local_mm=[-15.163165517151356, -16.666481271386147, 21.0002101957798]
+USD REPLAY scene=9 sim_s=13.01 ball_local_mm=[-27.804825454950333, -24.254441261291504, 20.999819040298462]
+USD REPLAY scene=9 sim_s=14.02 ball_local_mm=[-38.98795694112778, -29.119862243533134, 20.999561995267868]
+USD REPLAY scene=9 sim_s=15.03 ball_local_mm=[-43.1540347635746, -30.635453760623932, 21.000145003199577]
+USD REPLAY scene=9 sim_s=16.01 ball_local_mm=[-36.57812997698784, -28.188098222017288, 20.999498665332794]
+USD REPLAY scene=9 sim_s=17.02 ball_local_mm=[-21.65311388671398, -20.91665007174015, 20.999591797590256]
+USD REPLAY scene=9 sim_s=18.03 ball_local_mm=[-8.771407417953014, -7.875735871493816, 20.99950797855854]
+USD REPLAY scene=9 sim_s=19.02 ball_local_mm=[-7.962979376316071, -6.232555024325848, 20.999617874622345]
+USD REPLAY scene=9 sim_s=20.01 ball_local_mm=[-6.831986829638481, -3.0860877595841885, 20.999543368816376]
+USD REPLAY scene=9 sim_s=21.02 ball_local_mm=[-6.720065139234066, -2.5692509952932596, 20.999567583203316]
+USD REPLAY scene=9 sim_s=22.00 ball_local_mm=[-6.887689232826233, -3.3096065744757652, 20.99960669875145]
+USD REPLAY scene=9 sim_s=23.01 ball_local_mm=[-6.490663625299931, -0.857934879604727, 20.999496802687645]
+USD REPLAY scene=9 sim_s=24.02 ball_local_mm=[-6.520869210362434, -1.2133679119870067, 20.999528467655182]
+USD REPLAY scene=9 sim_s=25.01 ball_local_mm=[-6.564903538674116, -1.6124898102134466, 20.999521017074585]
+USD REPLAY scene=9 sim_s=26.01 ball_local_mm=[-6.564676761627197, -1.60850933752954, 20.99953033030033]
+USD REPLAY scene=9 sim_s=27.02 ball_local_mm=[-6.456152535974979, 0.11708328383974731, 20.99953219294548]
+USD REPLAY scene=9 sim_s=28.00 ball_local_mm=[-6.623140536248684, 2.2599094081670046, 20.999543368816376]
+USD REPLAY scene=9 sim_s=29.01 ball_local_mm=[-6.99392706155777, 3.9405026473104954, 20.9996085613966]
+USD REPLAY scene=10 sim_s=0.02 ball_local_mm=[61.958055943250656, -0.0063208708525053225, 20.999468863010406]
+USD REPLAY scene=10 sim_s=1.00 ball_local_mm=[45.11736333370209, 1.1280407197773457, 20.999541506171227]
+USD REPLAY scene=10 sim_s=2.01 ball_local_mm=[-4.92434948682785, 12.648985721170902, 20.999999716877937]
+USD REPLAY scene=10 sim_s=3.02 ball_local_mm=[-7.338271476328373, -4.744065925478935, 21.00011520087719]
+USD REPLAY scene=10 sim_s=4.00 ball_local_mm=[-9.980742819607258, -9.97903011739254, 21.00008726119995]
+USD REPLAY scene=10 sim_s=5.02 ball_local_mm=[-11.309076100587845, -11.986053548753262, 21.000264212489128]
+USD REPLAY scene=10 sim_s=6.00 ball_local_mm=[-12.316234409809113, -13.418731279671192, 21.000204607844353]
+USD REPLAY scene=10 sim_s=7.01 ball_local_mm=[-13.830498792231083, -15.283646993339062, 21.000174805521965]
+USD REPLAY scene=10 sim_s=8.03 ball_local_mm=[-17.543813213706017, -18.5562651604414, 20.999757573008537]
+USD REPLAY scene=10 sim_s=9.01 ball_local_mm=[-30.89728206396103, -25.746650993824005, 20.99979668855667]
+USD REPLAY scene=10 sim_s=10.02 ball_local_mm=[-39.42177817225456, -29.2812529951334, 21.00011706352234]
+USD REPLAY scene=10 sim_s=11.00 ball_local_mm=[-43.136924505233765, -30.629251152276993, 21.000167354941368]
+USD REPLAY scene=10 sim_s=12.02 ball_local_mm=[-35.557836294174194, -27.776211500167847, 20.999494940042496]
+USD REPLAY scene=10 sim_s=13.03 ball_local_mm=[-18.356559798121452, -19.063791260123253, 20.999819040298462]
+USD REPLAY scene=10 sim_s=14.01 ball_local_mm=[-7.450584787875414, -5.033909343183041, 20.999446511268616]
+USD REPLAY scene=10 sim_s=15.02 ball_local_mm=[-8.166973479092121, -6.670725531876087, 20.999725908041]
+USD REPLAY scene=10 sim_s=16.02 ball_local_mm=[-7.382208481431007, -4.860961344093084, 20.99955454468727]
+USD REPLAY scene=10 sim_s=17.00 ball_local_mm=[-7.1237962692976, -4.12818742915988, 20.999513566493988]
+USD REPLAY scene=10 sim_s=18.01 ball_local_mm=[-7.316664792597294, -4.686120897531509, 20.99956013262272]
+USD REPLAY scene=10 sim_s=19.02 ball_local_mm=[-8.263889700174332, -6.872822530567646, 20.999746397137642]
+USD REPLAY scene=10 sim_s=20.02 ball_local_mm=[-8.069857023656368, -6.464099045842886, 20.999712869524956]
+USD REPLAY scene=10 sim_s=21.00 ball_local_mm=[-7.026122882962227, -3.811967559158802, 20.99950797855854]
+USD REPLAY scene=10 sim_s=22.01 ball_local_mm=[-6.527184974402189, -1.2828848557546735, 20.999498665332794]
+USD REPLAY scene=10 sim_s=23.02 ball_local_mm=[-6.458235438913107, -0.10580806701909751, 20.99950611591339]
+USD REPLAY scene=10 sim_s=24.00 ball_local_mm=[-6.5976642072200775, 2.0905695855617523, 20.999550819396973]
+USD REPLAY scene=10 sim_s=25.01 ball_local_mm=[-6.533879786729813, 1.5783667331561446, 20.999539643526077]
+USD REPLAY scene=10 sim_s=26.02 ball_local_mm=[-6.495347246527672, -0.916088989470154, 20.99950984120369]
+USD REPLAY scene=10 sim_s=27.03 ball_local_mm=[-6.8823788315057755, -3.289105836302042, 20.999593660235405]
+USD REPLAY scene=10 sim_s=28.01 ball_local_mm=[-7.923821918666363, -6.145398132503033, 20.999819040298462]
+USD REPLAY scene=10 sim_s=29.01 ball_local_mm=[-7.462814450263977, -5.063878837972879, 20.999697968363762]
+USD REPLAY scene=0 sim_s=0.02 ball_local_mm=[-0.03350444239913486, -0.00621878461970482, 20.99970355629921]
+USD REPLAY scene=0 sim_s=1.02 ball_local_mm=[-5.9097809717059135, -1.6621589893475175, 20.99989540874958]
+USD REPLAY scene=0 sim_s=2.01 ball_local_mm=[-6.572282407432795, -1.668537617661059, 20.999684929847717]
+USD REPLAY scene=0 sim_s=3.02 ball_local_mm=[-6.565584801137447, -1.6149190487340093, 20.999683067202568]
+USD REPLAY scene=0 sim_s=4.02 ball_local_mm=[-6.937161553651094, -3.499467158690095, 20.999766886234283]
+USD REPLAY scene=0 sim_s=5.00 ball_local_mm=[-6.725702900439501, -2.5981636717915535, 20.999716594815254]
+USD REPLAY scene=0 sim_s=6.01 ball_local_mm=[-6.456769537180662, 0.00955101950239623, 20.999658852815628]
+USD REPLAY scene=0 sim_s=7.02 ball_local_mm=[-6.544288247823715, -1.4397342456504703, 20.999686792492867]
+USD REPLAY scene=0 sim_s=8.01 ball_local_mm=[-6.456723436713219, 0.11356218601576984, 20.99965699017048]
+USD REPLAY scene=0 sim_s=9.01 ball_local_mm=[-6.499714683741331, 1.2099314481019974, 20.999666303396225]
+USD REPLAY scene=0 sim_s=10.02 ball_local_mm=[-6.548616569489241, 1.7113620415329933, 20.999686792492867]
+USD REPLAY scene=0 sim_s=11.02 ball_local_mm=[-6.882285233587027, 3.5253483802080154, 20.999731495976448]
+USD REPLAY scene=0 sim_s=12.00 ball_local_mm=[-6.870131939649582, 3.4786087926477194, 20.999716594815254]
+USD REPLAY scene=0 sim_s=13.01 ball_local_mm=[-6.5640113316476345, 1.8400384578853846, 20.99968120455742]
+USD REPLAY scene=0 sim_s=14.02 ball_local_mm=[-6.493900902569294, 1.1403693351894617, 20.999660715460777]
+USD REPLAY scene=0 sim_s=15.01 ball_local_mm=[-6.539408583194017, 1.6312564257532358, 20.99968120455742]
+USD REPLAY scene=0 sim_s=16.02 ball_local_mm=[-6.460082717239857, -0.18483381427358836, 20.999645814299583]
+USD REPLAY scene=0 sim_s=17.03 ball_local_mm=[-6.465167738497257, 0.6142627098597586, 20.999666303396225]
+USD REPLAY scene=0 sim_s=18.01 ball_local_mm=[-6.45669549703598, 0.06249971193028614, 20.999645814299583]
+USD REPLAY scene=0 sim_s=19.02 ball_local_mm=[-6.653871387243271, -2.212001709267497, 20.99972777068615]
+USD REPLAY scene=0 sim_s=20.02 ball_local_mm=[-7.162938360124826, -4.248384386301041, 20.999785512685776]
+USD REPLAY scene=0 sim_s=21.01 ball_local_mm=[-7.7637555077672005, -5.784217268228531, 20.999915897846222]
+USD REPLAY scene=0 sim_s=22.01 ball_local_mm=[-7.874701172113419, -6.036296486854553, 20.999914035201073]
+USD REPLAY scene=0 sim_s=23.02 ball_local_mm=[-7.606925908476114, -5.416009109467268, 20.999860018491745]
+USD REPLAY scene=0 sim_s=24.03 ball_local_mm=[-6.76162401214242, -2.7724034152925014, 20.999660715460777]
+USD REPLAY scene=0 sim_s=25.01 ball_local_mm=[-6.458118557929993, -0.08098935359157622, 20.99962718784809]
+USD REPLAY scene=0 sim_s=26.01 ball_local_mm=[-6.5537746995687485, 1.7571357311680913, 20.99965699017048]
+USD REPLAY scene=0 sim_s=27.02 ball_local_mm=[-6.459865253418684, 0.4192342166788876, 20.99957875907421]
+USD REPLAY scene=0 sim_s=28.01 ball_local_mm=[-6.576030515134335, -1.6967650735750794, 20.999643951654434]
+USD REPLAY scene=0 sim_s=29.02 ball_local_mm=[-7.1222116239368916, -4.12263348698616, 20.999817177653313]
+USD REPLAY scene=1 sim_s=0.01 ball_local_mm=[34.96171161532402, -0.006312597633950645, 20.999690517783165]
+USD REPLAY scene=1 sim_s=1.02 ball_local_mm=[18.847811967134476, 0.6267936551012099, 20.999444648623466]
+USD REPLAY scene=1 sim_s=2.03 ball_local_mm=[-4.63463319465518, 1.5077616553753614, 20.999792963266373]
+USD REPLAY scene=1 sim_s=3.00 ball_local_mm=[-6.5011573024094105, 1.2215387541800737, 20.99982276558876]
+USD REPLAY scene=1 sim_s=4.01 ball_local_mm=[-6.862062960863113, 3.4421351738274097, 20.999902859330177]
+USD REPLAY scene=1 sim_s=5.02 ball_local_mm=[-9.10245068371296, 9.038633666932583, 21.000128239393234]
+USD REPLAY scene=1 sim_s=6.03 ball_local_mm=[-10.390585288405418, 11.442506685853004, 21.000204607844353]
+USD REPLAY scene=1 sim_s=7.01 ball_local_mm=[-9.681662544608116, 10.159792378544807, 21.000027656555176]
+USD REPLAY scene=1 sim_s=8.02 ball_local_mm=[-10.177153162658215, 11.065519414842129, 21.000145003199577]
+USD REPLAY scene=1 sim_s=9.00 ball_local_mm=[-12.46115192770958, 14.43129125982523, 21.00018970668316]
+USD REPLAY scene=1 sim_s=10.01 ball_local_mm=[-20.52730694413185, 20.424222573637962, 20.999792963266373]
+USD REPLAY scene=1 sim_s=11.02 ball_local_mm=[-28.334250673651695, 24.57033284008503, 21.000150591135025]
+USD REPLAY scene=1 sim_s=12.03 ball_local_mm=[-26.757752522826195, 23.754015564918518, 20.999668166041374]
+USD REPLAY scene=1 sim_s=13.01 ball_local_mm=[-19.33671161532402, 19.72743682563305, 20.999833941459656]
+USD REPLAY scene=1 sim_s=14.02 ball_local_mm=[-11.18372194468975, 12.762305326759815, 20.999453961849213]
+USD REPLAY scene=1 sim_s=15.00 ball_local_mm=[-7.3304325342178345, 4.961764439940453, 20.999561995267868]
+USD REPLAY scene=1 sim_s=16.02 ball_local_mm=[-6.850787438452244, 3.4000955056399107, 20.999472588300705]
+USD REPLAY scene=1 sim_s=17.00 ball_local_mm=[-6.582566071301699, 1.984013244509697, 20.999513566493988]
+USD REPLAY scene=1 sim_s=18.01 ball_local_mm=[-6.467803381383419, -0.4405829531606287, 20.999519154429436]
+USD REPLAY scene=1 sim_s=19.02 ball_local_mm=[-6.459225434809923, 0.3995089209638536, 20.999537780880928]
+USD REPLAY scene=1 sim_s=20.00 ball_local_mm=[-6.5437788143754005, -1.4322494389489293, 20.99956013262272]
+USD REPLAY scene=1 sim_s=21.01 ball_local_mm=[-6.498010829091072, -0.9547297959215939, 20.999537780880928]
+USD REPLAY scene=1 sim_s=22.02 ball_local_mm=[-6.462617311626673, -0.2867437433451414, 20.999522879719734]
+USD REPLAY scene=1 sim_s=23.01 ball_local_mm=[-6.552203558385372, -1.510682632215321, 20.99953405559063]
+USD REPLAY scene=1 sim_s=24.01 ball_local_mm=[-6.478663068264723, -0.6621427019126713, 20.99953591823578]
+USD REPLAY scene=1 sim_s=25.02 ball_local_mm=[-6.5022730268538, -1.0048877447843552, 20.999537780880928]
+USD REPLAY scene=1 sim_s=26.01 ball_local_mm=[-6.585783325135708, -1.7682614270597696, 20.999614149332047]
+USD REPLAY scene=1 sim_s=27.02 ball_local_mm=[-6.546324584633112, -1.4554830268025398, 20.99955640733242]
+USD REPLAY scene=1 sim_s=28.00 ball_local_mm=[-6.763868499547243, -2.7826414443552494, 20.99962718784809]
+USD REPLAY scene=1 sim_s=29.01 ball_local_mm=[-6.682375445961952, -2.3736993316560984, 20.999563857913017]
+USD REPLAY scene=2 sim_s=0.02 ball_local_mm=[4.965662490576506, 39.992883801460266, 20.999561995267868]
+USD REPLAY scene=2 sim_s=1.00 ball_local_mm=[-5.069733131676912, 26.609815657138824, 20.999858155846596]
+USD REPLAY scene=2 sim_s=2.01 ball_local_mm=[0.45748677803203464, -9.889757260680199, 20.999427884817123]
+USD REPLAY scene=2 sim_s=3.02 ball_local_mm=[-7.937532849609852, 11.289396323263645, 20.999640226364136]
+USD REPLAY scene=2 sim_s=4.00 ball_local_mm=[-36.40158101916313, 28.285203501582146, 20.999690517783165]
+USD REPLAY scene=2 sim_s=5.02 ball_local_mm=[-23.778386414051056, 22.20994606614113, 20.999621599912643]
+USD REPLAY scene=2 sim_s=6.00 ball_local_mm=[-7.474819663912058, -5.1521919667720795, 20.999686792492867]
+USD REPLAY scene=2 sim_s=7.01 ball_local_mm=[-8.66286363452673, -7.667210418730974, 20.999804139137268]
+USD REPLAY scene=2 sim_s=8.02 ball_local_mm=[-10.034019127488136, -10.064929723739624, 21.000169217586517]
+USD REPLAY scene=2 sim_s=9.01 ball_local_mm=[-12.430394068360329, -13.573480769991875, 21.00023441016674]
+USD REPLAY scene=2 sim_s=10.02 ball_local_mm=[-15.71129634976387, -17.161142081022263, 21.000061184167862]
+USD REPLAY scene=2 sim_s=11.00 ball_local_mm=[-27.77719870209694, -24.240627884864807, 20.99987491965294]
+USD REPLAY scene=2 sim_s=12.02 ball_local_mm=[-39.07448425889015, -29.151953756809235, 20.9998469799757]
+USD REPLAY scene=2 sim_s=13.02 ball_local_mm=[-42.32732206583023, -30.33623844385147, 21.000171080231667]
+USD REPLAY scene=2 sim_s=14.01 ball_local_mm=[-37.77356818318367, -28.658002614974976, 20.999543368816376]
+USD REPLAY scene=2 sim_s=15.02 ball_local_mm=[-26.051107794046402, -23.3498252928257, 20.999498665332794]
+USD REPLAY scene=2 sim_s=16.01 ball_local_mm=[-11.795415543019772, -12.683038599789143, 20.999427884817123]
+USD REPLAY scene=2 sim_s=17.02 ball_local_mm=[-6.913347169756889, -3.4114504233002663, 20.999494940042496]
+USD REPLAY scene=2 sim_s=18.02 ball_local_mm=[-6.643203552812338, -2.147166058421135, 20.999524742364883]
+USD REPLAY scene=2 sim_s=19.00 ball_local_mm=[-6.481254007667303, -0.7081933435983956, 20.999521017074585]
+USD REPLAY scene=2 sim_s=20.01 ball_local_mm=[-6.486672442406416, -0.7946466794237494, 20.99953219294548]
+USD REPLAY scene=2 sim_s=21.02 ball_local_mm=[-6.518431473523378, 1.4253794215619564, 20.999502390623093]
+USD REPLAY scene=2 sim_s=22.01 ball_local_mm=[-6.465206854045391, 0.6164491642266512, 20.99955826997757]
+USD REPLAY scene=2 sim_s=23.01 ball_local_mm=[-6.4581152983009815, -0.08112146315397695, 20.999517291784286]
+USD REPLAY scene=2 sim_s=24.02 ball_local_mm=[-6.457474082708359, 0.2955823438242078, 20.99950611591339]
+USD REPLAY scene=2 sim_s=25.01 ball_local_mm=[-6.630312651395798, 2.3053414188325405, 20.999548956751823]
+USD REPLAY scene=2 sim_s=26.02 ball_local_mm=[-6.769808940589428, 3.0463356524705887, 20.999588072299957]
+USD REPLAY scene=2 sim_s=27.02 ball_local_mm=[-6.598109845072031, 2.0952250342816114, 20.99953591823578]
+USD REPLAY scene=2 sim_s=28.01 ball_local_mm=[-6.48729270324111, -0.8039265521802008, 20.999537780880928]
+USD REPLAY scene=2 sim_s=29.02 ball_local_mm=[-6.470724940299988, 0.7514478638768196, 20.999491214752197]
+USD REPLAY scene=3 sim_s=0.00 ball_local_mm=[4.965704865753651, -40.005553513765335, 20.999625325202942]
+USD REPLAY scene=3 sim_s=1.01 ball_local_mm=[-7.014894392341375, -29.527543112635612, 20.999902859330177]
+USD REPLAY scene=3 sim_s=2.02 ball_local_mm=[-7.09604611620307, -4.050100222229958, 20.999526605010033]
+USD REPLAY scene=3 sim_s=3.00 ball_local_mm=[-7.199471350759268, -4.358050879091024, 20.999735221266747]
+USD REPLAY scene=3 sim_s=4.01 ball_local_mm=[-7.924044504761696, -6.146582774817944, 20.999832078814507]
+USD REPLAY scene=3 sim_s=5.03 ball_local_mm=[-6.994560360908508, -3.7039665039628744, 20.99967747926712]
+USD REPLAY scene=3 sim_s=6.01 ball_local_mm=[-7.025010418146849, -3.8082869723439217, 20.9997296333313]
+USD REPLAY scene=3 sim_s=7.02 ball_local_mm=[-6.476657930761576, -0.6248088320717216, 20.999671891331673]
+USD REPLAY scene=3 sim_s=8.00 ball_local_mm=[-6.516205612570047, -1.1695465072989464, 20.99965699017048]
+USD REPLAY scene=3 sim_s=9.02 ball_local_mm=[-6.47742860019207, -0.6509518134407699, 20.999684929847717]
+USD REPLAY scene=3 sim_s=10.03 ball_local_mm=[-6.538827903568745, -1.3912053545936942, 20.999640226364136]
+USD REPLAY scene=3 sim_s=11.01 ball_local_mm=[-6.476140581071377, -0.6217349437065423, 20.999616011977196]
+USD REPLAY scene=3 sim_s=12.02 ball_local_mm=[-6.507722660899162, -1.0722239967435598, 20.999638363718987]
+USD REPLAY scene=3 sim_s=13.02 ball_local_mm=[-6.480572745203972, 0.9370932239107788, 20.999645814299583]
+USD REPLAY scene=3 sim_s=14.01 ball_local_mm=[-6.459886208176613, -0.20793091971427202, 20.99960669875145]
+USD REPLAY scene=3 sim_s=15.02 ball_local_mm=[-6.6603715531528, -2.24979012273252, 20.99965512752533]
+USD REPLAY scene=3 sim_s=16.03 ball_local_mm=[-6.701555103063583, -2.474043983966112, 20.9997296333313]
+USD REPLAY scene=3 sim_s=17.01 ball_local_mm=[-6.5197390504181385, -1.2053385144099593, 20.99960669875145]
+USD REPLAY scene=3 sim_s=18.02 ball_local_mm=[-6.464827340096235, -0.3549656830728054, 20.999670028686523]
+USD REPLAY scene=3 sim_s=19.01 ball_local_mm=[-6.505781784653664, -1.0476040188223124, 20.999638363718987]
+USD REPLAY scene=3 sim_s=20.02 ball_local_mm=[-6.460048258304596, -0.2191477979067713, 20.999591797590256]
+USD REPLAY scene=3 sim_s=21.00 ball_local_mm=[-6.561894901096821, -1.585902296938002, 20.999638363718987]
+USD REPLAY scene=3 sim_s=22.01 ball_local_mm=[-6.517164409160614, 1.415003091096878, 20.99962905049324]
+USD REPLAY scene=3 sim_s=23.02 ball_local_mm=[-6.456239614635706, 0.01214878102473449, 20.999575033783913]
+USD REPLAY scene=3 sim_s=24.00 ball_local_mm=[-6.471164058893919, -0.5275843432173133, 20.999569445848465]
+USD REPLAY scene=3 sim_s=25.01 ball_local_mm=[-6.460307165980339, -0.22101060312706977, 20.999571308493614]
+USD REPLAY scene=3 sim_s=26.02 ball_local_mm=[-6.491983775049448, 1.1092056520283222, 20.999593660235405]
+USD REPLAY scene=3 sim_s=27.00 ball_local_mm=[-6.475689355283976, -0.6085605127736926, 20.999589934945107]
+USD REPLAY scene=3 sim_s=28.01 ball_local_mm=[-6.484083831310272, -0.752401479985565, 20.99965512752533]
+USD REPLAY scene=3 sim_s=29.02 ball_local_mm=[-6.509627681225538, 1.3287897454574704, 20.999623462557793]
+USD REPLAY scene=4 sim_s=0.02 ball_local_mm=[29.962288215756416, 29.99308705329895, 20.999617874622345]
+USD REPLAY scene=4 sim_s=1.01 ball_local_mm=[14.556345529854298, 17.116812989115715, 20.999807864427567]
+USD REPLAY scene=4 sim_s=2.02 ball_local_mm=[-14.629486948251724, -49.304161220788956, 20.999323576688766]
+USD REPLAY scene=4 sim_s=3.00 ball_local_mm=[-58.64349007606506, -35.42858734726906, 20.999576896429062]
+USD REPLAY scene=4 sim_s=4.01 ball_local_mm=[-28.608018532395363, -24.658160284161568, 20.99960669875145]
+USD REPLAY scene=4 sim_s=5.02 ball_local_mm=[-3.5088059958070517, 0.3778724349103868, 20.999815315008163]
+USD REPLAY scene=4 sim_s=6.00 ball_local_mm=[-6.526388227939606, -1.2611050624400377, 21.00018411874771]
+USD REPLAY scene=4 sim_s=7.01 ball_local_mm=[-7.162228692322969, -4.24422649666667, 21.000228822231293]
+USD REPLAY scene=4 sim_s=8.02 ball_local_mm=[-9.202278219163418, -8.66259727627039, 21.000277251005173]
+USD REPLAY scene=4 sim_s=9.03 ball_local_mm=[-12.521134689450264, -13.694866560399532, 21.00021205842495]
+USD REPLAY scene=4 sim_s=10.01 ball_local_mm=[-16.99194870889187, -18.17571185529232, 20.999737083911896]
+USD REPLAY scene=4 sim_s=11.02 ball_local_mm=[-30.783474445343018, -25.693265721201897, 21.000143140554428]
+USD REPLAY scene=4 sim_s=12.01 ball_local_mm=[-37.65955939888954, -28.61354686319828, 21.000150591135025]
+USD REPLAY scene=4 sim_s=13.02 ball_local_mm=[-38.936566561460495, -29.10061366856098, 21.000180393457413]
+USD REPLAY scene=4 sim_s=14.00 ball_local_mm=[-35.90196371078491, -27.916256338357925, 20.99982276558876]
+USD REPLAY scene=4 sim_s=15.01 ball_local_mm=[-28.721245005726814, -24.709761142730713, 20.999625325202942]
+USD REPLAY scene=4 sim_s=16.03 ball_local_mm=[-18.37482675909996, -19.07370425760746, 20.999617874622345]
+USD REPLAY scene=4 sim_s=17.01 ball_local_mm=[-10.208197869360447, -10.343087837100029, 20.99950611591339]
+USD REPLAY scene=4 sim_s=18.02 ball_local_mm=[-7.505691610276699, -5.1711322739720345, 20.999591797590256]
+USD REPLAY scene=4 sim_s=19.00 ball_local_mm=[-7.184880319982767, -4.3154750019311905, 20.999576896429062]
+USD REPLAY scene=4 sim_s=20.01 ball_local_mm=[-6.551084108650684, -1.4957329258322716, 20.999468863010406]
+USD REPLAY scene=4 sim_s=21.02 ball_local_mm=[-6.489653140306473, -0.8390221046283841, 20.999489352107048]
+USD REPLAY scene=4 sim_s=22.00 ball_local_mm=[-6.674346514046192, -2.32788547873497, 20.999539643526077]
+USD REPLAY scene=4 sim_s=23.01 ball_local_mm=[-6.511580664664507, -1.1173120001330972, 20.999494940042496]
+USD REPLAY scene=4 sim_s=24.02 ball_local_mm=[-6.490232422947884, 1.0909815318882465, 20.999504253268242]
+USD REPLAY scene=4 sim_s=25.00 ball_local_mm=[-6.496465764939785, -0.937535020057112, 20.999476313591003]
+USD REPLAY scene=4 sim_s=26.01 ball_local_mm=[-6.664334796369076, -2.274515572935343, 20.999541506171227]
+USD REPLAY scene=4 sim_s=27.02 ball_local_mm=[-7.136074360460043, -4.16748970746994, 20.999614149332047]
+USD REPLAY scene=4 sim_s=28.00 ball_local_mm=[-6.5578133799135685, -1.553943264298141, 20.999522879719734]
+USD REPLAY scene=4 sim_s=29.01 ball_local_mm=[-6.46814052015543, -0.45767324627377093, 20.99948190152645]
+USD REPLAY scene=5 sim_s=0.02 ball_local_mm=[29.962338507175446, -30.005954205989838, 20.999545231461525]
+USD REPLAY scene=5 sim_s=1.01 ball_local_mm=[13.739138841629028, -19.80181597173214, 20.999470725655556]
+USD REPLAY scene=5 sim_s=2.01 ball_local_mm=[-2.679356373846531, 28.34324911236763, 20.99991776049137]
+USD REPLAY scene=5 sim_s=3.00 ball_local_mm=[-35.17698124051094, 27.773234993219376, 20.999636501073837]
+USD REPLAY scene=5 sim_s=4.01 ball_local_mm=[-18.619954586029053, 19.303027540445328, 20.999612286686897]
+USD REPLAY scene=5 sim_s=5.02 ball_local_mm=[-6.6814119927585125, -2.3654501419514418, 20.999614149332047]
+USD REPLAY scene=5 sim_s=6.00 ball_local_mm=[-9.006127715110779, 8.844979107379913, 21.000035107135773]
+USD REPLAY scene=5 sim_s=7.02 ball_local_mm=[-9.448218159377575, 9.7167594358325, 21.000109612941742]
+USD REPLAY scene=5 sim_s=8.03 ball_local_mm=[-9.280188009142876, 9.3907555565238, 21.000053733587265]
+USD REPLAY scene=5 sim_s=9.01 ball_local_mm=[-8.833923377096653, 8.492868393659592, 20.999828353524208]
+USD REPLAY scene=5 sim_s=10.02 ball_local_mm=[-10.170369409024715, 11.053492315113544, 21.000180393457413]
+USD REPLAY scene=5 sim_s=11.02 ball_local_mm=[-11.069276370108128, 12.586720287799835, 20.999973639845848]
+USD REPLAY scene=5 sim_s=12.00 ball_local_mm=[-13.13465554267168, 15.159393660724163, 21.000225096940994]
+USD REPLAY scene=5 sim_s=13.01 ball_local_mm=[-19.774887710809708, 19.984006881713867, 20.999984815716743]
+USD REPLAY scene=5 sim_s=14.02 ball_local_mm=[-28.33150140941143, 24.568986147642136, 21.000131964683533]
+USD REPLAY scene=5 sim_s=15.00 ball_local_mm=[-24.762209504842758, 22.71995134651661, 20.999640226364136]
+USD REPLAY scene=5 sim_s=16.01 ball_local_mm=[-15.348405577242374, 17.071150243282318, 20.999496802687645]
+USD REPLAY scene=5 sim_s=17.02 ball_local_mm=[-6.952495314180851, 3.7941790651530027, 20.999498665332794]
+USD REPLAY scene=5 sim_s=18.01 ball_local_mm=[-6.632667500525713, 2.3222381714731455, 20.999519154429436]
+USD REPLAY scene=5 sim_s=19.02 ball_local_mm=[-6.465151906013489, 0.6085630739107728, 20.99950984120369]
+USD REPLAY scene=5 sim_s=20.03 ball_local_mm=[-6.456795148551464, 0.16484021034557372, 20.99953405559063]
+USD REPLAY scene=5 sim_s=21.01 ball_local_mm=[-6.457584444433451, 0.2968376502394676, 20.99950797855854]
+USD REPLAY scene=5 sim_s=22.02 ball_local_mm=[-6.461346056312323, 0.48458395758643746, 20.999543368816376]
+USD REPLAY scene=5 sim_s=23.00 ball_local_mm=[-6.481969263404608, -0.7219795952551067, 20.999547094106674]
+USD REPLAY scene=5 sim_s=24.01 ball_local_mm=[-6.473703775554895, -0.5750357522629201, 20.999517291784286]
+USD REPLAY scene=5 sim_s=25.02 ball_local_mm=[-6.471488159149885, 0.763404241297394, 20.999519154429436]
+USD REPLAY scene=5 sim_s=26.00 ball_local_mm=[-6.544952746480703, -1.44398829434067, 20.999539643526077]
+USD REPLAY scene=5 sim_s=27.01 ball_local_mm=[-6.466913502663374, -0.42816883069463074, 20.99948562681675]
+USD REPLAY scene=5 sim_s=28.02 ball_local_mm=[-6.481067277491093, 0.9430982172489166, 20.9994837641716]
+USD REPLAY scene=5 sim_s=29.00 ball_local_mm=[-6.45602447912097, 0.1583214325364679, 20.999493077397346]
+USD REPLAY scene=6 sim_s=0.01 ball_local_mm=[54.95893210172653, -0.00636712093182723, 20.999494940042496]
+USD REPLAY scene=6 sim_s=1.02 ball_local_mm=[37.95628994703293, 1.0564251570031047, 20.99951170384884]
+USD REPLAY scene=6 sim_s=2.01 ball_local_mm=[-6.442486774176359, 11.153746396303177, 20.99970355629921]
+USD REPLAY scene=6 sim_s=3.02 ball_local_mm=[-6.501225754618645, -0.9844540618360043, 21.00015990436077]
+USD REPLAY scene=6 sim_s=4.02 ball_local_mm=[-6.463737692683935, -0.3028045466635376, 21.000182256102562]
+USD REPLAY scene=6 sim_s=5.00 ball_local_mm=[-6.783828604966402, 3.1080881599336863, 21.000202745199203]
+USD REPLAY scene=6 sim_s=6.01 ball_local_mm=[-8.488220162689686, 7.758470252156258, 21.000226959586143]
+USD REPLAY scene=6 sim_s=7.02 ball_local_mm=[-10.405129753053188, 11.468135751783848, 21.00023813545704]
+USD REPLAY scene=6 sim_s=8.00 ball_local_mm=[-11.062001809477806, 12.575550936162472, 21.000169217586517]
+USD REPLAY scene=6 sim_s=9.01 ball_local_mm=[-10.257717221975327, 11.209017597138882, 20.999878644943237]
+USD REPLAY scene=6 sim_s=10.00 ball_local_mm=[-10.144398547708988, 11.007149703800678, 20.999839529395103]
+USD REPLAY scene=6 sim_s=11.01 ball_local_mm=[-11.923936195671558, 13.779062777757645, 21.00020833313465]
+USD REPLAY scene=6 sim_s=12.02 ball_local_mm=[-19.578928127884865, 19.869286566972733, 20.99982276558876]
+USD REPLAY scene=6 sim_s=13.01 ball_local_mm=[-28.702478855848312, 24.75891262292862, 21.00011706352234]
+USD REPLAY scene=6 sim_s=14.02 ball_local_mm=[-24.116165935993195, 22.38495461642742, 20.999664440751076]
+USD REPLAY scene=6 sim_s=15.00 ball_local_mm=[-12.89816852658987, 14.91563580930233, 20.99960669875145]
+USD REPLAY scene=6 sim_s=16.01 ball_local_mm=[-6.935374345630407, 3.7313690409064293, 20.999476313591003]
+USD REPLAY scene=6 sim_s=17.02 ball_local_mm=[-6.644677836447954, 2.3948082234710455, 20.999431610107422]
+USD REPLAY scene=6 sim_s=18.00 ball_local_mm=[-6.459900178015232, 0.4227143945172429, 20.999563857913017]
+USD REPLAY scene=6 sim_s=19.02 ball_local_mm=[-6.564097013324499, 1.840974553488195, 20.999571308493614]
+USD REPLAY scene=6 sim_s=20.00 ball_local_mm=[-6.463413592427969, 0.5566441104747355, 20.999513566493988]
+USD REPLAY scene=6 sim_s=21.01 ball_local_mm=[-6.4666843973100185, 0.6552304257638752, 20.99948190152645]
+USD REPLAY scene=6 sim_s=22.02 ball_local_mm=[-6.4612640999257565, 0.4878601466771215, 20.99946327507496]
+USD REPLAY scene=6 sim_s=23.00 ball_local_mm=[-6.479882635176182, -0.6887942436151206, 20.99950611591339]
+USD REPLAY scene=6 sim_s=24.01 ball_local_mm=[-6.485702469944954, 1.0170522145926952, 20.99946141242981]
+USD REPLAY scene=6 sim_s=25.02 ball_local_mm=[-6.481229793280363, 0.9451464284211397, 20.999524742364883]
+USD REPLAY scene=6 sim_s=26.03 ball_local_mm=[-6.534966640174389, 1.5904390020295978, 20.99951170384884]
+USD REPLAY scene=6 sim_s=27.01 ball_local_mm=[-6.456716451793909, 0.17539346299599856, 20.99951170384884]
+USD REPLAY scene=6 sim_s=28.02 ball_local_mm=[-6.501899566501379, 1.2397869722917676, 20.999517291784286]
+USD REPLAY scene=6 sim_s=29.02 ball_local_mm=[-6.512383930385113, 1.3594671618193388, 20.999472588300705]
+USD REPLAY scene=7 sim_s=0.01 ball_local_mm=[54.95883151888847, 39.992962032556534, 20.999377593398094]
+USD REPLAY scene=7 sim_s=1.02 ball_local_mm=[38.258399814367294, 26.623351499438286, 20.999658852815628]
+USD REPLAY scene=7 sim_s=2.02 ball_local_mm=[-62.16449290513992, -59.766918420791626, 20.999399945139885]
+USD REPLAY scene=7 sim_s=3.01 ball_local_mm=[-32.67151862382889, -26.549842208623886, 20.99970541894436]
+USD REPLAY scene=7 sim_s=4.02 ball_local_mm=[1.8935657572001219, 8.876490406692028, 20.999692380428314]
+USD REPLAY scene=7 sim_s=5.00 ball_local_mm=[-9.203256107866764, 9.239151142537594, 21.000107750296593]
+USD REPLAY scene=7 sim_s=6.01 ball_local_mm=[-9.831646457314491, 10.43870858848095, 21.000122651457787]
+USD REPLAY scene=7 sim_s=7.02 ball_local_mm=[-11.477013118565083, 13.185336254537106, 21.000178530812263]
+USD REPLAY scene=7 sim_s=8.00 ball_local_mm=[-16.089649870991707, 17.621343955397606, 20.99968120455742]
+USD REPLAY scene=7 sim_s=9.02 ball_local_mm=[-26.79639309644699, 23.77398870885372, 20.999975502490997]
+USD REPLAY scene=7 sim_s=10.02 ball_local_mm=[-27.11135894060135, 23.937223479151726, 20.999819040298462]
+USD REPLAY scene=7 sim_s=11.01 ball_local_mm=[-19.52487602829933, 19.837701693177223, 20.99960669875145]
+USD REPLAY scene=7 sim_s=12.02 ball_local_mm=[-11.352268978953362, 13.011470437049866, 20.999496802687645]
+USD REPLAY scene=7 sim_s=13.03 ball_local_mm=[-7.244879379868507, 4.725286737084389, 20.99946141242981]
+USD REPLAY scene=7 sim_s=14.01 ball_local_mm=[-7.020804565399885, 4.031057935208082, 20.99951170384884]
+USD REPLAY scene=7 sim_s=15.02 ball_local_mm=[-6.517852656543255, 1.4270632527768612, 20.999478176236153]
+USD REPLAY scene=7 sim_s=16.00 ball_local_mm=[-6.4607346430420876, 0.46127600944601, 20.999489352107048]
+USD REPLAY scene=7 sim_s=17.01 ball_local_mm=[-6.573987193405628, 1.919246045872569, 20.999519154429436]
+USD REPLAY scene=7 sim_s=18.02 ball_local_mm=[-6.457821931689978, 0.3153762372676283, 20.9994837641716]
+USD REPLAY scene=7 sim_s=19.03 ball_local_mm=[-6.587176118046045, -1.7814240418374538, 20.999537780880928]
+USD REPLAY scene=7 sim_s=20.01 ball_local_mm=[-6.650764029473066, -2.1929398644715548, 20.999573171138763]
+USD REPLAY scene=7 sim_s=21.02 ball_local_mm=[-6.4658792689442635, -0.40264151175506413, 20.9994874894619]
+USD REPLAY scene=7 sim_s=22.01 ball_local_mm=[-6.519859656691551, -1.2063004542142153, 20.999517291784286]
+USD REPLAY scene=7 sim_s=23.01 ball_local_mm=[-6.558102555572987, 1.7954041250050068, 20.999521017074585]
+USD REPLAY scene=7 sim_s=24.03 ball_local_mm=[-6.468187551945448, -0.46132024726830423, 20.999515429139137]
+USD REPLAY scene=7 sim_s=25.01 ball_local_mm=[-6.704556290060282, -2.492128172889352, 20.999571308493614]
+USD REPLAY scene=7 sim_s=26.01 ball_local_mm=[-6.9524128921329975, -3.5547378938645124, 20.999614149332047]
+USD REPLAY scene=7 sim_s=27.02 ball_local_mm=[-7.483558729290962, -5.115686450153589, 20.999783650040627]
+USD REPLAY scene=7 sim_s=28.00 ball_local_mm=[-6.968910340219736, -3.6145090125501156, 20.999599248170853]
+USD REPLAY scene=7 sim_s=29.01 ball_local_mm=[-6.499114912003279, -0.9724257979542017, 20.99950984120369]
+USD REPLAY scene=8 sim_s=0.01 ball_local_mm=[61.95804104208946, 61.992622911930084, 20.99909633398056]
+USD REPLAY scene=8 sim_s=1.02 ball_local_mm=[45.133452862501144, 48.60948398709297, 20.999310538172722]
+USD REPLAY scene=8 sim_s=2.01 ball_local_mm=[-5.814018659293652, -64.19997662305832, 20.999595522880554]
+USD REPLAY scene=8 sim_s=3.01 ball_local_mm=[-55.92536926269531, -34.67204421758652, 20.999524742364883]
+USD REPLAY scene=8 sim_s=4.02 ball_local_mm=[-48.23483154177666, -32.378923147916794, 20.99989727139473]
+USD REPLAY scene=8 sim_s=5.01 ball_local_mm=[3.76031082123518, 0.6676064222119749, 20.999640226364136]
+USD REPLAY scene=8 sim_s=6.01 ball_local_mm=[-9.522520005702972, -9.226975962519646, 20.999804139137268]
+USD REPLAY scene=8 sim_s=7.00 ball_local_mm=[-48.3127236366272, -32.403938472270966, 20.99958434700966]
+USD REPLAY scene=8 sim_s=8.01 ball_local_mm=[-41.098278015851974, -29.891738668084145, 20.99975198507309]
+USD REPLAY scene=8 sim_s=9.02 ball_local_mm=[-11.195860803127289, -11.824702844023705, 20.9997296333313]
+USD REPLAY scene=8 sim_s=10.02 ball_local_mm=[-8.50741658359766, -7.365220226347446, 20.999746397137642]
+USD REPLAY scene=8 sim_s=11.01 ball_local_mm=[-18.135344609618187, -18.931452184915543, 20.999997854232788]
+USD REPLAY scene=8 sim_s=12.02 ball_local_mm=[-33.06838497519493, -26.72249637544155, 20.99994756281376]
+USD REPLAY scene=8 sim_s=13.00 ball_local_mm=[-39.718084037303925, -29.3907318264246, 20.999828353524208]
+USD REPLAY scene=8 sim_s=14.01 ball_local_mm=[-41.52148962020874, -30.044754967093468, 21.000148728489876]
+USD REPLAY scene=8 sim_s=15.02 ball_local_mm=[-39.54910486936569, -29.3284859508276, 20.999742671847343]
+USD REPLAY scene=8 sim_s=16.00 ball_local_mm=[-33.00463780760765, -26.694858446717262, 20.99948562681675]
+USD REPLAY scene=8 sim_s=17.01 ball_local_mm=[-22.543547675013542, -21.414775401353836, 20.999761298298836]
+USD REPLAY scene=8 sim_s=18.02 ball_local_mm=[-12.055810540914536, -13.057113625109196, 20.999504253268242]
+USD REPLAY scene=8 sim_s=19.00 ball_local_mm=[-7.271754555404186, -4.565099719911814, 20.999426022171974]
+USD REPLAY scene=8 sim_s=20.01 ball_local_mm=[-6.660544313490391, -2.249451819807291, 20.999573171138763]
+USD REPLAY scene=8 sim_s=21.02 ball_local_mm=[-6.765270605683327, -2.7930070646107197, 20.999500527977943]
+USD REPLAY scene=8 sim_s=22.02 ball_local_mm=[-6.536275148391724, -1.3705824967473745, 20.999496802687645]
+USD REPLAY scene=8 sim_s=23.01 ball_local_mm=[-6.5151602029800415, -1.1571625946089625, 20.99948190152645]
+USD REPLAY scene=8 sim_s=24.02 ball_local_mm=[-6.486174650490284, 1.0248562321066856, 20.999489352107048]
+USD REPLAY scene=8 sim_s=25.02 ball_local_mm=[-6.515227258205414, 1.3922681100666523, 20.999502390623093]
+USD REPLAY scene=8 sim_s=26.00 ball_local_mm=[-6.463545374572277, -0.3241724625695497, 20.9994874894619]
+USD REPLAY scene=8 sim_s=27.01 ball_local_mm=[-6.557324435561895, -1.5520196175202727, 20.999524742364883]
+USD REPLAY scene=8 sim_s=28.02 ball_local_mm=[-6.4756800420582294, -0.6105295033194125, 20.99948562681675]
+USD REPLAY scene=8 sim_s=29.00 ball_local_mm=[-6.462429650127888, -0.2959108096547425, 20.99948190152645]
+USD REPLAY scene=9 sim_s=0.01 ball_local_mm=[61.95797026157379, -62.00549378991127, 20.99900133907795]
+USD REPLAY scene=9 sim_s=1.02 ball_local_mm=[45.13755068182945, -51.65402218699455, 20.999427884817123]
+USD REPLAY scene=9 sim_s=2.00 ball_local_mm=[21.16265520453453, 50.00833421945572, 20.999370142817497]
+USD REPLAY scene=9 sim_s=3.01 ball_local_mm=[6.990646477788687, 16.32561720907688, 20.999277010560036]
+USD REPLAY scene=9 sim_s=4.02 ball_local_mm=[-61.19151413440704, -52.08199843764305, 20.999673753976822]
+USD REPLAY scene=9 sim_s=5.01 ball_local_mm=[-4.985040053725243, -13.221717439591885, 20.9994874894619]
+USD REPLAY scene=9 sim_s=6.02 ball_local_mm=[50.081800669431686, -4.016093909740448, 20.999375730752945]
+USD REPLAY scene=9 sim_s=7.02 ball_local_mm=[-54.39068004488945, -34.44145247340202, 20.999398082494736]
+USD REPLAY scene=9 sim_s=8.00 ball_local_mm=[-64.67942893505096, -37.61617839336395, 20.999763160943985]
+USD REPLAY scene=9 sim_s=9.01 ball_local_mm=[-34.5495231449604, -27.35844999551773, 20.999465137720108]
+USD REPLAY scene=9 sim_s=10.02 ball_local_mm=[-7.6858242973685265, -5.604270845651627, 20.999643951654434]
+USD REPLAY scene=9 sim_s=11.01 ball_local_mm=[-9.132959879934788, -8.539474569261074, 21.000105887651443]
+USD REPLAY scene=9 sim_s=12.01 ball_local_mm=[-15.163165517151356, -16.666481271386147, 21.0002101957798]
+USD REPLAY scene=9 sim_s=13.00 ball_local_mm=[-27.804825454950333, -24.254441261291504, 20.999819040298462]
+USD REPLAY scene=9 sim_s=14.01 ball_local_mm=[-38.98795694112778, -29.119862243533134, 20.999561995267868]
+USD REPLAY scene=9 sim_s=15.02 ball_local_mm=[-43.1540347635746, -30.635453760623932, 21.000145003199577]
+USD REPLAY scene=9 sim_s=16.00 ball_local_mm=[-36.57812997698784, -28.188098222017288, 20.999498665332794]
+USD REPLAY scene=9 sim_s=17.02 ball_local_mm=[-21.65311388671398, -20.91665007174015, 20.999591797590256]
+USD REPLAY scene=9 sim_s=18.00 ball_local_mm=[-8.771407417953014, -7.875735871493816, 20.99950797855854]
+USD REPLAY scene=9 sim_s=19.01 ball_local_mm=[-7.962979376316071, -6.232555024325848, 20.999617874622345]
+USD REPLAY scene=9 sim_s=20.02 ball_local_mm=[-6.831986829638481, -3.0860877595841885, 20.999543368816376]
+USD REPLAY scene=9 sim_s=21.03 ball_local_mm=[-6.720065139234066, -2.5692509952932596, 20.999567583203316]
+USD REPLAY scene=9 sim_s=22.01 ball_local_mm=[-6.887689232826233, -3.3096065744757652, 20.99960669875145]
+USD REPLAY scene=9 sim_s=23.02 ball_local_mm=[-6.490663625299931, -0.857934879604727, 20.999496802687645]
+USD REPLAY scene=9 sim_s=24.00 ball_local_mm=[-6.520869210362434, -1.2133679119870067, 20.999528467655182]
+USD REPLAY scene=9 sim_s=25.01 ball_local_mm=[-6.564903538674116, -1.6124898102134466, 20.999521017074585]
+USD REPLAY scene=9 sim_s=26.02 ball_local_mm=[-6.564676761627197, -1.60850933752954, 20.99953033030033]
+USD REPLAY scene=9 sim_s=27.00 ball_local_mm=[-6.456152535974979, 0.11708328383974731, 20.99953219294548]
+USD REPLAY scene=9 sim_s=28.01 ball_local_mm=[-6.623140536248684, 2.2599094081670046, 20.999543368816376]
+USD REPLAY scene=9 sim_s=29.02 ball_local_mm=[-6.99392706155777, 3.9405026473104954, 20.9996085613966]
+USD REPLAY scene=10 sim_s=0.00 ball_local_mm=[61.958055943250656, -0.0063208708525053225, 20.999468863010406]
+USD REPLAY scene=10 sim_s=1.01 ball_local_mm=[45.11736333370209, 1.1280407197773457, 20.999541506171227]
+USD REPLAY scene=10 sim_s=2.02 ball_local_mm=[-4.92434948682785, 12.648985721170902, 20.999999716877937]
+USD REPLAY scene=10 sim_s=3.01 ball_local_mm=[-7.338271476328373, -4.744065925478935, 21.00011520087719]
+USD REPLAY scene=10 sim_s=4.02 ball_local_mm=[-9.980742819607258, -9.97903011739254, 21.00008726119995]
+USD REPLAY scene=10 sim_s=5.00 ball_local_mm=[-11.309076100587845, -11.986053548753262, 21.000264212489128]
+USD REPLAY scene=10 sim_s=6.01 ball_local_mm=[-12.316234409809113, -13.418731279671192, 21.000204607844353]
+USD REPLAY scene=10 sim_s=7.02 ball_local_mm=[-13.830498792231083, -15.283646993339062, 21.000174805521965]
+USD REPLAY scene=10 sim_s=8.01 ball_local_mm=[-17.543813213706017, -18.5562651604414, 20.999757573008537]
+USD REPLAY scene=10 sim_s=9.02 ball_local_mm=[-30.89728206396103, -25.746650993824005, 20.99979668855667]
+USD REPLAY scene=10 sim_s=10.00 ball_local_mm=[-39.42177817225456, -29.2812529951334, 21.00011706352234]
+USD REPLAY scene=10 sim_s=11.01 ball_local_mm=[-43.136924505233765, -30.629251152276993, 21.000167354941368]
+USD REPLAY scene=10 sim_s=12.02 ball_local_mm=[-35.557836294174194, -27.776211500167847, 20.999494940042496]
+USD REPLAY scene=10 sim_s=13.01 ball_local_mm=[-18.356559798121452, -19.063791260123253, 20.999819040298462]
+USD REPLAY scene=10 sim_s=14.02 ball_local_mm=[-7.450584787875414, -5.033909343183041, 20.999446511268616]
+USD REPLAY scene=10 sim_s=15.02 ball_local_mm=[-8.166973479092121, -6.670725531876087, 20.999725908041]
+USD REPLAY scene=10 sim_s=16.00 ball_local_mm=[-7.382208481431007, -4.860961344093084, 20.99955454468727]
+USD REPLAY scene=10 sim_s=17.02 ball_local_mm=[-7.1237962692976, -4.12818742915988, 20.999513566493988]
+USD REPLAY scene=10 sim_s=18.02 ball_local_mm=[-7.316664792597294, -4.686120897531509, 20.99956013262272]
+USD REPLAY scene=10 sim_s=19.00 ball_local_mm=[-8.263889700174332, -6.872822530567646, 20.999746397137642]
+USD REPLAY scene=10 sim_s=20.01 ball_local_mm=[-8.069857023656368, -6.464099045842886, 20.999712869524956]
+USD REPLAY scene=10 sim_s=21.02 ball_local_mm=[-7.026122882962227, -3.811967559158802, 20.99950797855854]
+USD REPLAY scene=10 sim_s=22.02 ball_local_mm=[-6.527184974402189, -1.2828848557546735, 20.999498665332794]
+USD REPLAY scene=10 sim_s=23.00 ball_local_mm=[-6.458235438913107, -0.10580806701909751, 20.99950611591339]
+USD REPLAY scene=10 sim_s=24.01 ball_local_mm=[-6.5976642072200775, 2.0905695855617523, 20.999550819396973]
+USD REPLAY scene=10 sim_s=25.02 ball_local_mm=[-6.533879786729813, 1.5783667331561446, 20.999539643526077]
+USD REPLAY scene=10 sim_s=26.03 ball_local_mm=[-6.495347246527672, -0.916088989470154, 20.99950984120369]
+USD REPLAY scene=10 sim_s=27.01 ball_local_mm=[-6.8823788315057755, -3.289105836302042, 20.999593660235405]
+USD REPLAY scene=10 sim_s=28.01 ball_local_mm=[-7.923821918666363, -6.145398132503033, 20.999819040298462]
+USD REPLAY scene=10 sim_s=29.02 ball_local_mm=[-7.462814450263977, -5.063878837972879, 20.999697968363762]
+USD REPLAY scene=0 sim_s=0.00 ball_local_mm=[-0.03350444239913486, -0.00621878461970482, 20.99970355629921]
+USD REPLAY scene=0 sim_s=1.01 ball_local_mm=[-5.9097809717059135, -1.6621589893475175, 20.99989540874958]
+USD REPLAY scene=0 sim_s=2.02 ball_local_mm=[-6.572282407432795, -1.668537617661059, 20.999684929847717]
+USD REPLAY scene=0 sim_s=3.01 ball_local_mm=[-6.565584801137447, -1.6149190487340093, 20.999683067202568]
+USD REPLAY scene=0 sim_s=4.01 ball_local_mm=[-6.937161553651094, -3.499467158690095, 20.999766886234283]
+USD REPLAY scene=0 sim_s=5.02 ball_local_mm=[-6.725702900439501, -2.5981636717915535, 20.999716594815254]
+USD REPLAY scene=0 sim_s=6.00 ball_local_mm=[-6.456769537180662, 0.00955101950239623, 20.999658852815628]
+USD REPLAY scene=0 sim_s=7.01 ball_local_mm=[-6.544288247823715, -1.4397342456504703, 20.999686792492867]
+USD REPLAY scene=0 sim_s=8.02 ball_local_mm=[-6.456723436713219, 0.11356218601576984, 20.99965699017048]
+USD REPLAY scene=0 sim_s=9.00 ball_local_mm=[-6.499714683741331, 1.2099314481019974, 20.999666303396225]
+USD REPLAY scene=0 sim_s=10.01 ball_local_mm=[-6.548616569489241, 1.7113620415329933, 20.999686792492867]
+USD REPLAY scene=0 sim_s=11.02 ball_local_mm=[-6.882285233587027, 3.5253483802080154, 20.999731495976448]
+USD REPLAY scene=0 sim_s=12.02 ball_local_mm=[-6.870131939649582, 3.4786087926477194, 20.999716594815254]
+USD REPLAY scene=0 sim_s=13.00 ball_local_mm=[-6.5640113316476345, 1.8400384578853846, 20.99968120455742]
+USD REPLAY scene=0 sim_s=14.01 ball_local_mm=[-6.493900902569294, 1.1403693351894617, 20.999660715460777]
+USD REPLAY scene=0 sim_s=15.02 ball_local_mm=[-6.539408583194017, 1.6312564257532358, 20.99968120455742]
+USD REPLAY scene=0 sim_s=16.03 ball_local_mm=[-6.460082717239857, -0.18483381427358836, 20.999645814299583]
+USD REPLAY scene=0 sim_s=17.01 ball_local_mm=[-6.465167738497257, 0.6142627098597586, 20.999666303396225]
+USD REPLAY scene=0 sim_s=18.02 ball_local_mm=[-6.45669549703598, 0.06249971193028614, 20.999645814299583]
+USD REPLAY scene=0 sim_s=19.03 ball_local_mm=[-6.653871387243271, -2.212001709267497, 20.99972777068615]
+USD REPLAY scene=0 sim_s=20.01 ball_local_mm=[-7.162938360124826, -4.248384386301041, 20.999785512685776]
+USD REPLAY scene=0 sim_s=21.02 ball_local_mm=[-7.7637555077672005, -5.784217268228531, 20.999915897846222]
+USD REPLAY scene=0 sim_s=22.00 ball_local_mm=[-7.874701172113419, -6.036296486854553, 20.999914035201073]
+USD REPLAY scene=0 sim_s=23.01 ball_local_mm=[-7.606925908476114, -5.416009109467268, 20.999860018491745]
+USD REPLAY scene=0 sim_s=24.02 ball_local_mm=[-6.76162401214242, -2.7724034152925014, 20.999660715460777]
+USD REPLAY scene=0 sim_s=25.00 ball_local_mm=[-6.458118557929993, -0.08098935359157622, 20.99962718784809]
+USD REPLAY scene=0 sim_s=26.01 ball_local_mm=[-6.5537746995687485, 1.7571357311680913, 20.99965699017048]
+USD REPLAY scene=0 sim_s=27.02 ball_local_mm=[-6.459865253418684, 0.4192342166788876, 20.99957875907421]
+USD REPLAY scene=0 sim_s=28.00 ball_local_mm=[-6.576030515134335, -1.6967650735750794, 20.999643951654434]
+USD REPLAY scene=0 sim_s=29.01 ball_local_mm=[-7.1222116239368916, -4.12263348698616, 20.999817177653313]
+USD REPLAY scene=1 sim_s=0.02 ball_local_mm=[34.96171161532402, -0.006312597633950645, 20.999690517783165]
+USD REPLAY scene=1 sim_s=1.01 ball_local_mm=[18.847811967134476, 0.6267936551012099, 20.999444648623466]
+USD REPLAY scene=1 sim_s=2.02 ball_local_mm=[-4.63463319465518, 1.5077616553753614, 20.999792963266373]
+USD REPLAY scene=1 sim_s=3.00 ball_local_mm=[-6.5011573024094105, 1.2215387541800737, 20.99982276558876]
+USD REPLAY scene=1 sim_s=4.01 ball_local_mm=[-6.862062960863113, 3.4421351738274097, 20.999902859330177]
+USD REPLAY scene=1 sim_s=5.02 ball_local_mm=[-9.10245068371296, 9.038633666932583, 21.000128239393234]
+USD REPLAY scene=1 sim_s=6.00 ball_local_mm=[-10.390585288405418, 11.442506685853004, 21.000204607844353]
+USD REPLAY scene=1 sim_s=7.01 ball_local_mm=[-9.681662544608116, 10.159792378544807, 21.000027656555176]
+USD REPLAY scene=1 sim_s=8.02 ball_local_mm=[-10.177153162658215, 11.065519414842129, 21.000145003199577]
+USD REPLAY scene=1 sim_s=9.01 ball_local_mm=[-12.46115192770958, 14.43129125982523, 21.00018970668316]
+USD REPLAY scene=1 sim_s=10.02 ball_local_mm=[-20.52730694413185, 20.424222573637962, 20.999792963266373]
+USD REPLAY scene=1 sim_s=11.00 ball_local_mm=[-28.334250673651695, 24.57033284008503, 21.000150591135025]
+USD REPLAY scene=1 sim_s=12.01 ball_local_mm=[-26.757752522826195, 23.754015564918518, 20.999668166041374]
+USD REPLAY scene=1 sim_s=13.02 ball_local_mm=[-19.33671161532402, 19.72743682563305, 20.999833941459656]
+USD REPLAY scene=1 sim_s=14.01 ball_local_mm=[-11.18372194468975, 12.762305326759815, 20.999453961849213]
+USD REPLAY scene=1 sim_s=15.02 ball_local_mm=[-7.3304325342178345, 4.961764439940453, 20.999561995267868]
+USD REPLAY scene=1 sim_s=16.00 ball_local_mm=[-6.850787438452244, 3.4000955056399107, 20.999472588300705]
+USD REPLAY scene=1 sim_s=17.02 ball_local_mm=[-6.582566071301699, 1.984013244509697, 20.999513566493988]
+USD REPLAY scene=1 sim_s=18.03 ball_local_mm=[-6.467803381383419, -0.4405829531606287, 20.999519154429436]
+USD REPLAY scene=1 sim_s=19.01 ball_local_mm=[-6.459225434809923, 0.3995089209638536, 20.999537780880928]
+USD REPLAY scene=1 sim_s=20.02 ball_local_mm=[-6.5437788143754005, -1.4322494389489293, 20.99956013262272]
+USD REPLAY scene=1 sim_s=21.00 ball_local_mm=[-6.498010829091072, -0.9547297959215939, 20.999537780880928]
+USD REPLAY scene=1 sim_s=22.01 ball_local_mm=[-6.462617311626673, -0.2867437433451414, 20.999522879719734]
+USD REPLAY scene=1 sim_s=23.02 ball_local_mm=[-6.552203558385372, -1.510682632215321, 20.99953405559063]
+USD REPLAY scene=1 sim_s=24.00 ball_local_mm=[-6.478663068264723, -0.6621427019126713, 20.99953591823578]
+USD REPLAY scene=1 sim_s=25.02 ball_local_mm=[-6.5022730268538, -1.0048877447843552, 20.999537780880928]
+USD REPLAY scene=1 sim_s=26.03 ball_local_mm=[-6.585783325135708, -1.7682614270597696, 20.999614149332047]
+USD REPLAY scene=1 sim_s=27.01 ball_local_mm=[-6.546324584633112, -1.4554830268025398, 20.99955640733242]
+USD REPLAY scene=1 sim_s=28.02 ball_local_mm=[-6.763868499547243, -2.7826414443552494, 20.99962718784809]
+USD REPLAY scene=1 sim_s=29.01 ball_local_mm=[-6.682375445961952, -2.3736993316560984, 20.999563857913017]
+USD REPLAY scene=2 sim_s=0.02 ball_local_mm=[4.965662490576506, 39.992883801460266, 20.999561995267868]
+USD REPLAY scene=2 sim_s=1.03 ball_local_mm=[-5.069733131676912, 26.609815657138824, 20.999858155846596]
+USD REPLAY scene=2 sim_s=2.01 ball_local_mm=[0.45748677803203464, -9.889757260680199, 20.999427884817123]
+USD REPLAY scene=2 sim_s=3.01 ball_local_mm=[-7.937532849609852, 11.289396323263645, 20.999640226364136]
+USD REPLAY scene=2 sim_s=4.02 ball_local_mm=[-36.40158101916313, 28.285203501582146, 20.999690517783165]
+USD REPLAY scene=2 sim_s=5.00 ball_local_mm=[-23.778386414051056, 22.20994606614113, 20.999621599912643]
+USD REPLAY scene=2 sim_s=6.01 ball_local_mm=[-7.474819663912058, -5.1521919667720795, 20.999686792492867]
+USD REPLAY scene=2 sim_s=7.02 ball_local_mm=[-8.66286363452673, -7.667210418730974, 20.999804139137268]
+USD REPLAY scene=2 sim_s=8.00 ball_local_mm=[-10.034019127488136, -10.064929723739624, 21.000169217586517]
+USD REPLAY scene=2 sim_s=9.02 ball_local_mm=[-12.430394068360329, -13.573480769991875, 21.00023441016674]
+USD REPLAY scene=2 sim_s=10.00 ball_local_mm=[-15.71129634976387, -17.161142081022263, 21.000061184167862]
+USD REPLAY scene=2 sim_s=11.01 ball_local_mm=[-27.77719870209694, -24.240627884864807, 20.99987491965294]
+USD REPLAY scene=2 sim_s=12.02 ball_local_mm=[-39.07448425889015, -29.151953756809235, 20.9998469799757]
+USD REPLAY scene=2 sim_s=13.00 ball_local_mm=[-42.32732206583023, -30.33623844385147, 21.000171080231667]
+USD REPLAY scene=2 sim_s=14.01 ball_local_mm=[-37.77356818318367, -28.658002614974976, 20.999543368816376]
+USD REPLAY scene=2 sim_s=15.03 ball_local_mm=[-26.051107794046402, -23.3498252928257, 20.999498665332794]
+USD REPLAY scene=2 sim_s=16.01 ball_local_mm=[-11.795415543019772, -12.683038599789143, 20.999427884817123]
+USD REPLAY scene=2 sim_s=17.02 ball_local_mm=[-6.913347169756889, -3.4114504233002663, 20.999494940042496]
+USD REPLAY scene=2 sim_s=18.00 ball_local_mm=[-6.643203552812338, -2.147166058421135, 20.999524742364883]
+USD REPLAY scene=2 sim_s=19.01 ball_local_mm=[-6.481254007667303, -0.7081933435983956, 20.999521017074585]
+USD REPLAY scene=2 sim_s=20.03 ball_local_mm=[-6.486672442406416, -0.7946466794237494, 20.99953219294548]
+USD REPLAY scene=2 sim_s=21.01 ball_local_mm=[-6.518431473523378, 1.4253794215619564, 20.999502390623093]
+USD REPLAY scene=2 sim_s=22.02 ball_local_mm=[-6.465206854045391, 0.6164491642266512, 20.99955826997757]
+USD REPLAY scene=2 sim_s=23.00 ball_local_mm=[-6.4581152983009815, -0.08112146315397695, 20.999517291784286]
+USD REPLAY scene=2 sim_s=24.01 ball_local_mm=[-6.457474082708359, 0.2955823438242078, 20.99950611591339]
+USD REPLAY scene=2 sim_s=25.02 ball_local_mm=[-6.630312651395798, 2.3053414188325405, 20.999548956751823]
+USD REPLAY scene=2 sim_s=26.00 ball_local_mm=[-6.769808940589428, 3.0463356524705887, 20.999588072299957]
+USD REPLAY scene=2 sim_s=27.01 ball_local_mm=[-6.598109845072031, 2.0952250342816114, 20.99953591823578]
+USD REPLAY scene=2 sim_s=28.02 ball_local_mm=[-6.48729270324111, -0.8039265521802008, 20.999537780880928]
+USD REPLAY scene=2 sim_s=29.01 ball_local_mm=[-6.470724940299988, 0.7514478638768196, 20.999491214752197]
+USD REPLAY scene=3 sim_s=0.02 ball_local_mm=[4.965704865753651, -40.005553513765335, 20.999625325202942]
+USD REPLAY scene=3 sim_s=1.01 ball_local_mm=[-7.014894392341375, -29.527543112635612, 20.999902859330177]
+USD REPLAY scene=3 sim_s=2.01 ball_local_mm=[-7.09604611620307, -4.050100222229958, 20.999526605010033]
+USD REPLAY scene=3 sim_s=3.02 ball_local_mm=[-7.199471350759268, -4.358050879091024, 20.999735221266747]
+USD REPLAY scene=3 sim_s=4.01 ball_local_mm=[-7.924044504761696, -6.146582774817944, 20.999832078814507]
+USD REPLAY scene=3 sim_s=5.02 ball_local_mm=[-6.994560360908508, -3.7039665039628744, 20.99967747926712]
+USD REPLAY scene=3 sim_s=6.01 ball_local_mm=[-7.025010418146849, -3.8082869723439217, 20.9997296333313]
+USD REPLAY scene=3 sim_s=7.02 ball_local_mm=[-6.476657930761576, -0.6248088320717216, 20.999671891331673]
+USD REPLAY scene=3 sim_s=8.02 ball_local_mm=[-6.516205612570047, -1.1695465072989464, 20.99965699017048]
+USD REPLAY scene=3 sim_s=9.01 ball_local_mm=[-6.47742860019207, -0.6509518134407699, 20.999684929847717]
+USD REPLAY scene=3 sim_s=10.01 ball_local_mm=[-6.538827903568745, -1.3912053545936942, 20.999640226364136]
+USD REPLAY scene=3 sim_s=11.03 ball_local_mm=[-6.476140581071377, -0.6217349437065423, 20.999616011977196]
+USD REPLAY scene=3 sim_s=12.01 ball_local_mm=[-6.507722660899162, -1.0722239967435598, 20.999638363718987]
+USD REPLAY scene=3 sim_s=13.01 ball_local_mm=[-6.480572745203972, 0.9370932239107788, 20.999645814299583]
+USD REPLAY scene=3 sim_s=14.03 ball_local_mm=[-6.459886208176613, -0.20793091971427202, 20.99960669875145]
+USD REPLAY scene=3 sim_s=15.00 ball_local_mm=[-6.6603715531528, -2.24979012273252, 20.99965512752533]
+USD REPLAY scene=3 sim_s=16.01 ball_local_mm=[-6.701555103063583, -2.474043983966112, 20.9997296333313]
+USD REPLAY scene=3 sim_s=17.02 ball_local_mm=[-6.5197390504181385, -1.2053385144099593, 20.99960669875145]
+USD REPLAY scene=3 sim_s=18.00 ball_local_mm=[-6.464827340096235, -0.3549656830728054, 20.999670028686523]
+USD REPLAY scene=3 sim_s=19.01 ball_local_mm=[-6.505781784653664, -1.0476040188223124, 20.999638363718987]
+USD REPLAY scene=3 sim_s=20.02 ball_local_mm=[-6.460048258304596, -0.2191477979067713, 20.999591797590256]
+USD REPLAY scene=3 sim_s=21.00 ball_local_mm=[-6.561894901096821, -1.585902296938002, 20.999638363718987]
+USD REPLAY scene=3 sim_s=22.02 ball_local_mm=[-6.517164409160614, 1.415003091096878, 20.99962905049324]
+USD REPLAY scene=3 sim_s=23.00 ball_local_mm=[-6.456239614635706, 0.01214878102473449, 20.999575033783913]
+USD REPLAY scene=3 sim_s=24.01 ball_local_mm=[-6.471164058893919, -0.5275843432173133, 20.999569445848465]
+USD REPLAY scene=3 sim_s=25.02 ball_local_mm=[-6.460307165980339, -0.22101060312706977, 20.999571308493614]
+USD REPLAY scene=3 sim_s=26.00 ball_local_mm=[-6.491983775049448, 1.1092056520283222, 20.999593660235405]
+USD REPLAY scene=3 sim_s=27.01 ball_local_mm=[-6.475689355283976, -0.6085605127736926, 20.999589934945107]
+USD REPLAY scene=3 sim_s=28.02 ball_local_mm=[-6.484083831310272, -0.752401479985565, 20.99965512752533]
+USD REPLAY scene=3 sim_s=29.00 ball_local_mm=[-6.509627681225538, 1.3287897454574704, 20.999623462557793]
+USD REPLAY scene=4 sim_s=0.01 ball_local_mm=[29.962288215756416, 29.99308705329895, 20.999617874622345]
+USD REPLAY scene=4 sim_s=1.02 ball_local_mm=[14.556345529854298, 17.116812989115715, 20.999807864427567]
+USD REPLAY scene=4 sim_s=2.00 ball_local_mm=[-14.629486948251724, -49.304161220788956, 20.999323576688766]
+USD REPLAY scene=4 sim_s=3.01 ball_local_mm=[-58.64349007606506, -35.42858734726906, 20.999576896429062]
+USD REPLAY scene=4 sim_s=4.02 ball_local_mm=[-28.608018532395363, -24.658160284161568, 20.99960669875145]
+USD REPLAY scene=4 sim_s=5.00 ball_local_mm=[-3.5088059958070517, 0.3778724349103868, 20.999815315008163]
+USD REPLAY scene=4 sim_s=6.02 ball_local_mm=[-6.526388227939606, -1.2611050624400377, 21.00018411874771]
+USD REPLAY scene=4 sim_s=7.02 ball_local_mm=[-7.162228692322969, -4.24422649666667, 21.000228822231293]
+USD REPLAY scene=4 sim_s=8.01 ball_local_mm=[-9.202278219163418, -8.66259727627039, 21.000277251005173]
+USD REPLAY scene=4 sim_s=9.02 ball_local_mm=[-12.521134689450264, -13.694866560399532, 21.00021205842495]
+USD REPLAY scene=4 sim_s=10.00 ball_local_mm=[-16.99194870889187, -18.17571185529232, 20.999737083911896]
+USD REPLAY scene=4 sim_s=11.01 ball_local_mm=[-30.783474445343018, -25.693265721201897, 21.000143140554428]
+USD REPLAY scene=4 sim_s=12.02 ball_local_mm=[-37.65955939888954, -28.61354686319828, 21.000150591135025]
+USD REPLAY scene=4 sim_s=13.02 ball_local_mm=[-38.936566561460495, -29.10061366856098, 21.000180393457413]
+USD REPLAY scene=4 sim_s=14.01 ball_local_mm=[-35.90196371078491, -27.916256338357925, 20.99982276558876]
+USD REPLAY scene=4 sim_s=15.01 ball_local_mm=[-28.721245005726814, -24.709761142730713, 20.999625325202942]
+USD REPLAY scene=4 sim_s=16.00 ball_local_mm=[-18.37482675909996, -19.07370425760746, 20.999617874622345]
+USD REPLAY scene=4 sim_s=17.01 ball_local_mm=[-10.208197869360447, -10.343087837100029, 20.99950611591339]
+USD REPLAY scene=4 sim_s=18.02 ball_local_mm=[-7.505691610276699, -5.1711322739720345, 20.999591797590256]
+USD REPLAY scene=4 sim_s=19.01 ball_local_mm=[-7.184880319982767, -4.3154750019311905, 20.999576896429062]
+USD REPLAY scene=4 sim_s=20.02 ball_local_mm=[-6.551084108650684, -1.4957329258322716, 20.999468863010406]
+USD REPLAY scene=4 sim_s=21.01 ball_local_mm=[-6.489653140306473, -0.8390221046283841, 20.999489352107048]
+USD REPLAY scene=4 sim_s=22.01 ball_local_mm=[-6.674346514046192, -2.32788547873497, 20.999539643526077]
+USD REPLAY scene=4 sim_s=23.02 ball_local_mm=[-6.511580664664507, -1.1173120001330972, 20.999494940042496]
+USD REPLAY scene=4 sim_s=24.00 ball_local_mm=[-6.490232422947884, 1.0909815318882465, 20.999504253268242]
+USD REPLAY scene=4 sim_s=25.06 ball_local_mm=[-6.5031289122998714, -1.017593196593225, 20.999504253268242]
+USD REPLAY scene=4 sim_s=26.00 ball_local_mm=[-6.664334796369076, -2.274515572935343, 20.999541506171227]
+USD REPLAY scene=4 sim_s=27.01 ball_local_mm=[-7.136074360460043, -4.16748970746994, 20.999614149332047]
+USD REPLAY scene=4 sim_s=28.02 ball_local_mm=[-6.5578133799135685, -1.553943264298141, 20.999522879719734]
+USD REPLAY scene=4 sim_s=29.01 ball_local_mm=[-6.46814052015543, -0.45767324627377093, 20.99948190152645]
+USD REPLAY scene=5 sim_s=0.02 ball_local_mm=[29.962338507175446, -30.005954205989838, 20.999545231461525]
+USD REPLAY scene=5 sim_s=1.02 ball_local_mm=[13.739138841629028, -19.80181597173214, 20.999470725655556]
+USD REPLAY scene=5 sim_s=2.01 ball_local_mm=[-2.679356373846531, 28.34324911236763, 20.99991776049137]
+USD REPLAY scene=5 sim_s=3.02 ball_local_mm=[-35.17698124051094, 27.773234993219376, 20.999636501073837]
+USD REPLAY scene=5 sim_s=4.00 ball_local_mm=[-18.619954586029053, 19.303027540445328, 20.999612286686897]
+USD REPLAY scene=5 sim_s=5.01 ball_local_mm=[-6.6814119927585125, -2.3654501419514418, 20.999614149332047]
+USD REPLAY scene=5 sim_s=6.02 ball_local_mm=[-9.006127715110779, 8.844979107379913, 21.000035107135773]
+USD REPLAY scene=5 sim_s=7.00 ball_local_mm=[-9.448218159377575, 9.7167594358325, 21.000109612941742]
+USD REPLAY scene=5 sim_s=8.01 ball_local_mm=[-9.280188009142876, 9.3907555565238, 21.000053733587265]
+USD REPLAY scene=5 sim_s=9.02 ball_local_mm=[-8.833923377096653, 8.492868393659592, 20.999828353524208]
+USD REPLAY scene=5 sim_s=10.03 ball_local_mm=[-10.170369409024715, 11.053492315113544, 21.000180393457413]
+USD REPLAY scene=5 sim_s=11.00 ball_local_mm=[-11.069276370108128, 12.586720287799835, 20.999973639845848]
+USD REPLAY scene=5 sim_s=12.02 ball_local_mm=[-13.13465554267168, 15.159393660724163, 21.000225096940994]
+USD REPLAY scene=5 sim_s=13.00 ball_local_mm=[-19.774887710809708, 19.984006881713867, 20.999984815716743]
+USD REPLAY scene=5 sim_s=14.01 ball_local_mm=[-28.33150140941143, 24.568986147642136, 21.000131964683533]
+USD REPLAY scene=5 sim_s=15.02 ball_local_mm=[-24.762209504842758, 22.71995134651661, 20.999640226364136]
+USD REPLAY scene=5 sim_s=16.01 ball_local_mm=[-15.348405577242374, 17.071150243282318, 20.999496802687645]
+USD REPLAY scene=5 sim_s=17.02 ball_local_mm=[-6.952495314180851, 3.7941790651530027, 20.999498665332794]
+USD REPLAY scene=5 sim_s=18.00 ball_local_mm=[-6.632667500525713, 2.3222381714731455, 20.999519154429436]
+USD REPLAY scene=5 sim_s=19.01 ball_local_mm=[-6.465151906013489, 0.6085630739107728, 20.99950984120369]
+USD REPLAY scene=5 sim_s=20.02 ball_local_mm=[-6.456795148551464, 0.16484021034557372, 20.99953405559063]
+USD REPLAY scene=5 sim_s=21.01 ball_local_mm=[-6.457584444433451, 0.2968376502394676, 20.99950797855854]
+USD REPLAY scene=5 sim_s=22.01 ball_local_mm=[-6.461346056312323, 0.48458395758643746, 20.999543368816376]
+USD REPLAY scene=5 sim_s=23.00 ball_local_mm=[-6.481969263404608, -0.7219795952551067, 20.999547094106674]
+USD REPLAY scene=5 sim_s=24.01 ball_local_mm=[-6.473703775554895, -0.5750357522629201, 20.999517291784286]
+USD REPLAY scene=5 sim_s=25.02 ball_local_mm=[-6.471488159149885, 0.763404241297394, 20.999519154429436]
+USD REPLAY scene=5 sim_s=26.01 ball_local_mm=[-6.544952746480703, -1.44398829434067, 20.999539643526077]
+USD REPLAY scene=5 sim_s=27.02 ball_local_mm=[-6.466913502663374, -0.42816883069463074, 20.99948562681675]
+USD REPLAY scene=5 sim_s=28.03 ball_local_mm=[-6.481067277491093, 0.9430982172489166, 20.9994837641716]
+USD REPLAY scene=5 sim_s=29.01 ball_local_mm=[-6.45602447912097, 0.1583214325364679, 20.999493077397346]
+USD REPLAY scene=6 sim_s=0.02 ball_local_mm=[54.95893210172653, -0.00636712093182723, 20.999494940042496]
+USD REPLAY scene=6 sim_s=1.02 ball_local_mm=[37.95628994703293, 1.0564251570031047, 20.99951170384884]
+USD REPLAY scene=6 sim_s=2.00 ball_local_mm=[-6.442486774176359, 11.153746396303177, 20.99970355629921]
+USD REPLAY scene=6 sim_s=3.01 ball_local_mm=[-6.501225754618645, -0.9844540618360043, 21.00015990436077]
+USD REPLAY scene=6 sim_s=4.02 ball_local_mm=[-6.463737692683935, -0.3028045466635376, 21.000182256102562]
+USD REPLAY scene=6 sim_s=5.01 ball_local_mm=[-6.783828604966402, 3.1080881599336863, 21.000202745199203]
+USD REPLAY scene=6 sim_s=6.02 ball_local_mm=[-8.488220162689686, 7.758470252156258, 21.000226959586143]
+USD REPLAY scene=6 sim_s=7.00 ball_local_mm=[-10.405129753053188, 11.468135751783848, 21.00023813545704]
+USD REPLAY scene=6 sim_s=8.01 ball_local_mm=[-11.062001809477806, 12.575550936162472, 21.000169217586517]
+USD REPLAY scene=6 sim_s=9.02 ball_local_mm=[-10.257717221975327, 11.209017597138882, 20.999878644943237]
+USD REPLAY scene=6 sim_s=10.03 ball_local_mm=[-10.144398547708988, 11.007149703800678, 20.999839529395103]
+USD REPLAY scene=6 sim_s=11.01 ball_local_mm=[-11.923936195671558, 13.779062777757645, 21.00020833313465]
+USD REPLAY scene=6 sim_s=12.02 ball_local_mm=[-19.578928127884865, 19.869286566972733, 20.99982276558876]
+USD REPLAY scene=6 sim_s=13.00 ball_local_mm=[-28.702478855848312, 24.75891262292862, 21.00011706352234]
+USD REPLAY scene=6 sim_s=14.02 ball_local_mm=[-24.116165935993195, 22.38495461642742, 20.999664440751076]
+USD REPLAY scene=6 sim_s=15.01 ball_local_mm=[-12.89816852658987, 14.91563580930233, 20.99960669875145]
+USD REPLAY scene=6 sim_s=16.02 ball_local_mm=[-6.935374345630407, 3.7313690409064293, 20.999476313591003]
+USD REPLAY scene=6 sim_s=17.00 ball_local_mm=[-6.644677836447954, 2.3948082234710455, 20.999431610107422]
+USD REPLAY scene=6 sim_s=18.01 ball_local_mm=[-6.459900178015232, 0.4227143945172429, 20.999563857913017]
+USD REPLAY scene=6 sim_s=19.02 ball_local_mm=[-6.564097013324499, 1.840974553488195, 20.999571308493614]
+USD REPLAY scene=6 sim_s=20.02 ball_local_mm=[-6.463413592427969, 0.5566441104747355, 20.999513566493988]
+USD REPLAY scene=6 sim_s=21.01 ball_local_mm=[-6.4666843973100185, 0.6552304257638752, 20.99948190152645]
+USD REPLAY scene=6 sim_s=22.02 ball_local_mm=[-6.4612640999257565, 0.4878601466771215, 20.99946327507496]
+USD REPLAY scene=6 sim_s=23.02 ball_local_mm=[-6.479882635176182, -0.6887942436151206, 20.99950611591339]
+USD REPLAY scene=6 sim_s=24.04 ball_local_mm=[-6.485702469944954, 1.0170522145926952, 20.99946141242981]
+USD REPLAY scene=6 sim_s=25.02 ball_local_mm=[-6.481229793280363, 0.9451464284211397, 20.999524742364883]
+USD REPLAY scene=6 sim_s=26.01 ball_local_mm=[-6.534966640174389, 1.5904390020295978, 20.99951170384884]
+USD REPLAY scene=6 sim_s=27.02 ball_local_mm=[-6.456716451793909, 0.17539346299599856, 20.99951170384884]
+USD REPLAY scene=6 sim_s=28.02 ball_local_mm=[-6.501899566501379, 1.2397869722917676, 20.999517291784286]
+USD REPLAY scene=6 sim_s=29.00 ball_local_mm=[-6.512383930385113, 1.3594671618193388, 20.999472588300705]
+USD REPLAY scene=7 sim_s=0.01 ball_local_mm=[54.95883151888847, 39.992962032556534, 20.999377593398094]
+USD REPLAY scene=7 sim_s=1.02 ball_local_mm=[38.258399814367294, 26.623351499438286, 20.999658852815628]
+USD REPLAY scene=7 sim_s=2.03 ball_local_mm=[-62.16449290513992, -59.766918420791626, 20.999399945139885]
+USD REPLAY scene=7 sim_s=3.01 ball_local_mm=[-32.67151862382889, -26.549842208623886, 20.99970541894436]
+USD REPLAY scene=7 sim_s=4.01 ball_local_mm=[1.8935657572001219, 8.876490406692028, 20.999692380428314]
+USD REPLAY scene=7 sim_s=5.02 ball_local_mm=[-9.203256107866764, 9.239151142537594, 21.000107750296593]
+USD REPLAY scene=7 sim_s=6.02 ball_local_mm=[-9.831646457314491, 10.43870858848095, 21.000122651457787]
+USD REPLAY scene=7 sim_s=7.01 ball_local_mm=[-11.477013118565083, 13.185336254537106, 21.000178530812263]
+USD REPLAY scene=7 sim_s=8.01 ball_local_mm=[-16.089649870991707, 17.621343955397606, 20.99968120455742]
+USD REPLAY scene=7 sim_s=9.02 ball_local_mm=[-26.79639309644699, 23.77398870885372, 20.999975502490997]
+USD REPLAY scene=7 sim_s=10.01 ball_local_mm=[-27.11135894060135, 23.937223479151726, 20.999819040298462]
+USD REPLAY scene=7 sim_s=11.02 ball_local_mm=[-19.52487602829933, 19.837701693177223, 20.99960669875145]
+USD REPLAY scene=7 sim_s=12.00 ball_local_mm=[-11.352268978953362, 13.011470437049866, 20.999496802687645]
+USD REPLAY scene=7 sim_s=13.01 ball_local_mm=[-7.244879379868507, 4.725286737084389, 20.99946141242981]
+USD REPLAY scene=7 sim_s=14.02 ball_local_mm=[-7.020804565399885, 4.031057935208082, 20.99951170384884]
+USD REPLAY scene=7 sim_s=15.02 ball_local_mm=[-6.517852656543255, 1.4270632527768612, 20.999478176236153]
+USD REPLAY scene=7 sim_s=16.01 ball_local_mm=[-6.4607346430420876, 0.46127600944601, 20.999489352107048]
+USD REPLAY scene=7 sim_s=17.02 ball_local_mm=[-6.573987193405628, 1.919246045872569, 20.999519154429436]
+USD REPLAY scene=7 sim_s=18.00 ball_local_mm=[-6.457821931689978, 0.3153762372676283, 20.9994837641716]
+USD REPLAY scene=7 sim_s=19.01 ball_local_mm=[-6.587176118046045, -1.7814240418374538, 20.999537780880928]
+USD REPLAY scene=7 sim_s=20.02 ball_local_mm=[-6.650764029473066, -2.1929398644715548, 20.999573171138763]
+USD REPLAY scene=7 sim_s=21.00 ball_local_mm=[-6.4658792689442635, -0.40264151175506413, 20.9994874894619]
+USD REPLAY scene=7 sim_s=22.02 ball_local_mm=[-6.519859656691551, -1.2063004542142153, 20.999517291784286]
+USD REPLAY scene=7 sim_s=23.00 ball_local_mm=[-6.558102555572987, 1.7954041250050068, 20.999521017074585]
+USD REPLAY scene=7 sim_s=24.01 ball_local_mm=[-6.468187551945448, -0.46132024726830423, 20.999515429139137]
+USD REPLAY scene=7 sim_s=25.02 ball_local_mm=[-6.704556290060282, -2.492128172889352, 20.999571308493614]
+USD REPLAY scene=7 sim_s=26.01 ball_local_mm=[-6.9524128921329975, -3.5547378938645124, 20.999614149332047]
+USD REPLAY scene=7 sim_s=27.02 ball_local_mm=[-7.483558729290962, -5.115686450153589, 20.999783650040627]
+USD REPLAY scene=7 sim_s=28.03 ball_local_mm=[-6.968910340219736, -3.6145090125501156, 20.999599248170853]
+USD REPLAY scene=7 sim_s=29.00 ball_local_mm=[-6.499114912003279, -0.9724257979542017, 20.99950984120369]
+USD REPLAY scene=8 sim_s=0.01 ball_local_mm=[61.95804104208946, 61.992622911930084, 20.99909633398056]
+USD REPLAY scene=8 sim_s=1.02 ball_local_mm=[45.133452862501144, 48.60948398709297, 20.999310538172722]
+USD REPLAY scene=8 sim_s=2.00 ball_local_mm=[-5.814018659293652, -64.19997662305832, 20.999595522880554]
+USD REPLAY scene=8 sim_s=3.01 ball_local_mm=[-55.92536926269531, -34.67204421758652, 20.999524742364883]
+USD REPLAY scene=8 sim_s=4.00 ball_local_mm=[-48.23483154177666, -32.378923147916794, 20.99989727139473]
+USD REPLAY scene=8 sim_s=5.01 ball_local_mm=[3.76031082123518, 0.6676064222119749, 20.999640226364136]
+USD REPLAY scene=8 sim_s=6.02 ball_local_mm=[-9.522520005702972, -9.226975962519646, 20.999804139137268]
+USD REPLAY scene=8 sim_s=7.00 ball_local_mm=[-48.3127236366272, -32.403938472270966, 20.99958434700966]
+USD REPLAY scene=8 sim_s=8.01 ball_local_mm=[-41.098278015851974, -29.891738668084145, 20.99975198507309]
+USD REPLAY scene=8 sim_s=9.02 ball_local_mm=[-11.195860803127289, -11.824702844023705, 20.9997296333313]
+USD REPLAY scene=8 sim_s=10.01 ball_local_mm=[-8.50741658359766, -7.365220226347446, 20.999746397137642]
+USD REPLAY scene=8 sim_s=11.02 ball_local_mm=[-18.135344609618187, -18.931452184915543, 20.999997854232788]
+USD REPLAY scene=8 sim_s=12.01 ball_local_mm=[-33.06838497519493, -26.72249637544155, 20.99994756281376]
+USD REPLAY scene=8 sim_s=13.02 ball_local_mm=[-39.718084037303925, -29.3907318264246, 20.999828353524208]
+USD REPLAY scene=8 sim_s=14.01 ball_local_mm=[-41.52148962020874, -30.044754967093468, 21.000148728489876]
+USD REPLAY scene=8 sim_s=15.02 ball_local_mm=[-39.54910486936569, -29.3284859508276, 20.999742671847343]

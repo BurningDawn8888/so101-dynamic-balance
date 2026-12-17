@@ -1,0 +1,388 @@
+AppLauncher is deprecated; use isaaclab.app.launch_simulation.
+Loading user config located at: 'c:/playball/isaaclab3/env_isaaclab/lib/site-packages/isaacsim/kit/data/Kit/IsaacLab/3.0/user.config.json'
+[0.144s] [ext: omni.assets.plugins-0.0.0] startup
+[0.147s] [ext: omni.blobkey-1.1.2] startup
+[0.148s] [ext: omni.kit.async_engine-0.0.5] startup
+[0.213s] [ext: omni.client.lib-1.1.1] startup
+[0.226s] [ext: omni.client-1.3.0] startup
+[0.233s] [ext: omni.protobuf.lib-1.0.1] startup
+[0.234s] [ext: omni.grpc.lib-1.0.1] startup
+[0.234s] [ext: omni.metrics.core-0.0.3] startup
+[0.235s] [ext: omni.datastore-0.0.0] startup
+[0.236s] [ext: omni.gpu_foundation.shadercache.vulkan-1.0.0] startup
+[0.242s] [ext: omni.hsscclient-1.1.4] startup
+[0.243s] [ext: omni.stats-1.0.1] startup
+[0.245s] [ext: omni.ujitso.default-1.0.0] startup
+[0.254s] [ext: omni.gpu_foundation-0.0.0] startup
+[0.271s] [ext: carb.windowing.plugins-1.0.1] startup
+[0.369s] [ext: omni.kit.renderer.init-1.0.1] startup
+[0.370s] [ext: omni.kit.pipapi-0.0.0] startup
+[0.373s] [ext: omni.kit.telemetry-0.5.2] startup
+[0.392s] [ext: omni.kit.loop-isaac-1.6.2] startup
+[0.396s] [ext: omni.kit.test-2.2.3] startup
+[0.491s] [ext: omni.materialx.libs-1.0.9] startup
+[0.503s] [ext: omni.gpucompute.plugins-0.0.0] startup
+[0.504s] [ext: omni.usd.config-1.0.8] startup
+[0.510s] [ext: omni.usd.libs-1.0.3] startup
+[0.609s] [ext: omni.iray.libs-0.0.1] startup
+[0.629s] [ext: omni.mdl-57.0.6] startup
+[0.675s] [ext: omni.mdl.neuraylib-0.2.23] startup
+[0.681s] [ext: omni.kit.usd.mdl-1.1.12] startup
+[0.764s] [ext: omni.appwindow-1.2.2] startup
+[0.785s] [ext: omni.kit.renderer.core-1.3.2] startup
+[0.790s] [ext: omni.kit.renderer.capture-2.0.2] startup
+[0.795s] [ext: omni.kit.renderer.imgui-2.2.1] startup
+[0.805s] [ext: omni.ui-3.3.10] startup
+[0.819s] [ext: omni.kit.mainwindow-1.0.4] startup
+[0.821s] [ext: carb.audio-0.1.0] startup
+[0.823s] [ext: omni.uiaudio-1.0.0] startup
+[0.825s] [ext: omni.kit.uiapp-0.0.0] startup
+[0.825s] [ext: omni.usd.schema.metrics.assembler-110.1.1] startup
+[0.831s] [ext: omni.usd.schema.anim-0.0.1] startup
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 610.88        | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 5090          | Yes: 0 |     | 32187   MB | 10de      | e1f80000.. |
+|     |                                  |        |     |            | 2b85      | 38fe619e.. |
+|     |                                  |        |     |            | 1         |            |
+|=============================================================================================|
+| OS: Windows 11 Pro, Version: 10.0 (26H2), Build: 26300, Kernel: 10.0.26100.10248
+| Processor: AMD Ryzen 9 9950X3D 16-Core Processor          
+| Cores: 16 | Logical Cores: 32
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 64900 | Free Memory: 47244
+| Total Page/Swap (MB): 76164 | Free Page/Swap: 48477
+|---------------------------------------------------------------------------------------------|
+[0.859s] [ext: omni.usd.schema.audio-0.0.1] startup
+[0.864s] [ext: omni.usd.schema.geospatial-0.0.1] startup
+[0.868s] [ext: omni.activity.core-1.0.4] startup
+[0.871s] [ext: omni.cubric-0.1.0] startup
+[0.872s] [ext: omni.graph.exec-0.9.6] startup
+[0.873s] [ext: omni.usd_resolver-1.0.0] startup
+[0.879s] [ext: omni.usd.core-1.10.42] startup
+[0.882s] [ext: omni.hydra.scene_delegate-0.3.5] startup
+[0.884s] [ext: usdrt.scenegraph-7.6.3] startup
+[0.922s] [ext: omni.hydra.usdrt_delegate-7.5.2] startup
+[0.929s] [ext: omni.kit.actions.core-1.2.1] startup
+[0.934s] [ext: omni.kit.audiodeviceenum-1.0.2] startup
+[0.938s] [ext: omni.kit.commands-1.6.2] startup
+[0.945s] [ext: omni.kit.exec.core-0.13.6] startup
+[0.949s] [ext: omni.kit.usd_undo-0.1.8] startup
+[0.950s] [ext: omni.kit.window.popup_dialog-2.0.26] startup
+[0.956s] [ext: omni.kit.widget.connection_manager-1.0.4] startup
+[0.968s] [ext: omni.timeline-1.1.2] startup
+[0.971s] [ext: omni.usd-1.19.11] startup
+[1.012s] [ext: omni.kit.asset_converter-6.1.0] startup
+[1.022s] [ext: omni.usd.schema.newton-1.5.0] startup
+[1.024s] [ext: omni.usd.schema.omni_dome_light-1.0.0] startup
+[1.025s] [ext: omni.usd.schema.omni_projectors-1.0.0] startup
+[1.026s] [ext: omni.usd.schema.omnigraph-1.0.1] startup
+[1.033s] [ext: omni.usd.schema.physical_lighting-0.1.0] startup
+[1.037s] [ext: omni.usd.schema.physx-110.4.4] startup
+[1.059s] [ext: omni.usd.schema.render_settings.rtx-1.0.3] startup
+[1.064s] [ext: omni.usd.schema.usd_particle_field-1.0.0] startup
+[1.066s] [ext: omni.kit.clipboard-1.1.1] startup
+[1.068s] [ext: omni.kit.menu.core-1.3.0] startup
+[1.069s] [ext: omni.kit.usd.layers-2.7.9] startup
+[1.080s] [ext: omni.kit.widget.context_menu-1.5.0] startup
+[1.083s] [ext: omni.kit.context_menu-1.10.0] startup
+[1.086s] [ext: omni.kit.helper.file_utils-0.1.10] startup
+[1.088s] [ext: omni.kit.hotkeys.core-1.6.1] startup
+[1.095s] [ext: omni.kit.menu.utils-2.2.8] startup
+[1.101s] [ext: omni.kit.notification_manager-1.0.17] startup
+[1.105s] [ext: omni.kit.stage_template.core-1.1.23] startup
+[1.106s] [ext: omni.kit.widget.path_field-2.0.14] startup
+[1.108s] [ext: omni.kit.widget.browser_bar-2.0.11] startup
+[1.110s] [ext: omni.kit.widget.filebrowser-2.14.5] startup
+[1.119s] [ext: omni.kit.widget.options_menu-1.1.7] startup
+[1.125s] [ext: omni.kit.widget.filter-1.1.9] startup
+[1.127s] [ext: omni.kit.widget.nucleus_connector-2.4.0] startup
+[1.127s] [ext: omni.kit.widget.options_button-1.0.3] startup
+[1.129s] [ext: omni.kit.widget.prompt-1.0.7] startup
+[1.130s] [ext: omni.kit.widget.searchfield-1.1.8] startup
+[1.133s] [ext: omni.ui.scene-2.1.1] startup
+[1.139s] [ext: omni.kit.window.filepicker-3.0.18] startup
+[1.170s] [ext: omni.kit.window.file_exporter-1.0.38] startup
+[1.173s] [ext: omni.kit.widget.stage-4.7.2] startup
+[1.193s] [ext: omni.kit.window.content_browser_registry-0.0.6] startup
+[1.194s] [ext: omni.kit.window.drop_support-1.0.8] startup
+[1.195s] [ext: omni.kit.window.file_importer-1.1.22] startup
+[1.197s] [ext: omni.kit.window.file-2.0.17] startup
+[1.202s] [ext: omni.kit.window.content_browser-3.1.14] startup
+[1.458s] [ext: omni.kit.widget.layers-1.9.3] startup
+[1.479s] [ext: omni.inspect-1.0.2] startup
+[1.482s] [ext: omni.graph.core-3.1.8] startup
+[1.485s] [ext: isaacsim.core.deprecation_manager-0.4.5] startup
+[1.487s] [ext: isaacsim.core.version-2.2.1] startup
+[1.492s] [ext: omni.graph.tools-1.81.0] startup
+[1.538s] [ext: omni.graph-1.142.6] startup
+[1.586s] [ext: omni.graph.action_core-1.1.9] startup
+[1.591s] [ext: omni.graph.action_nodes_core-2.11.0] startup
+[1.600s] [ext: omni.graph.action_nodes-2.11.0] startup
+[1.630s] [ext: omni.graph.action-2.10.2] startup
+[1.632s] [ext: omni.hydra.engine.stats-1.0.5] startup
+[1.635s] [ext: omni.hydra.rtx.shadercache.vulkan-1.0.0] startup
+[1.637s] [ext: omni.index.libs-392300.2120.0] startup
+[1.637s] [ext: omni.index-1.0.1] startup
+[1.638s] [ext: omni.ujitso.client-0.0.0] startup
+[1.639s] [ext: omni.usd.schema.playback-1.1.0] startup
+[1.640s] [ext: omni.volume-0.5.2] startup
+[1.645s] [ext: omni.hydra.rtx-1.0.5] startup
+[1.676s] [ext: omni.kit.hydra_texture-1.6.2] startup
+[1.680s] [ext: omni.kit.manipulator.viewport-107.0.1] startup
+[1.683s] [ext: omni.kit.material.library-3.1.8] startup
+[1.693s] [ext: omni.kit.raycast.query-1.2.0] startup
+[1.697s] [ext: omni.kit.viewport.legacy_gizmos-1.0.24] startup
+[1.699s] [ext: omni.kit.viewport.registry-104.0.6] startup
+[1.700s] [ext: omni.kit.viewport.scene_camera_model-1.0.7] startup
+[1.702s] [ext: omni.kit.widget.viewport-110.0.1] startup
+[1.711s] [ext: omni.kit.viewport.window-110.0.5] startup
+[1.732s] [ext: omni.kit.viewport.utility-2.1.2] startup
+Warning: Possible version incompatibility. Attempting to load carb::ujitso::IFactory with version v0.3 against v0.2.
+[1.733s] [ext: omni.graph.visualization.nodes-2.1.4] startup
+[1.760s] [ext: omni.kit.property.adapter.core-1.1.1] startup
+[1.764s] [ext: omni.kit.property.adapter.usd-1.0.6] startup
+[1.767s] [ext: omni.kit.widget.highlight_label-1.0.3] startup
+[1.769s] [ext: omni.kit.window.property-1.15.2] startup
+[1.814s] [ext: omni.kit.property.usd-4.9.18] startup
+[1.834s] [ext: omni.kit.widget.text_editor-1.1.1] startup
+[1.836s] [ext: omni.kit.window.extensions-1.7.0] startup
+[1.848s] [ext: omni.physics-110.4.4] startup
+[1.854s] [ext: isaacsim.gui.components-1.8.9] startup
+[1.862s] [ext: isaacsim.simulation_app-2.19.0] startup
+[1.862s] [ext: isaacsim.storage.native-1.12.2] startup
+[1.866s] [ext: omni.kit.primitive.mesh-1.1.1] startup
+[1.874s] [ext: omni.kit.stage_templates-2.0.3] startup
+[1.878s] [ext: omni.anim.curve.core-1.6.1] startup
+[1.894s] [ext: omni.convexdecomposition-110.4.4] startup
+[1.898s] [ext: omni.graph.image.core-0.6.1] startup
+[1.899s] [ext: omni.graph.image.nodes-1.3.2] startup
+[1.900s] [ext: omni.graph.nodes_core-2.11.0] startup
+[1.908s] [ext: omni.graph.nodes-2.12.1] startup
+[1.915s] [ext: omni.graph.scriptnode-2.10.2] startup
+[1.931s] [ext: omni.graph.ui_nodes-2.11.2] startup
+[1.974s] [ext: omni.kit.manipulator.camera-110.1.1] startup
+[1.981s] [ext: omni.kit.manipulator.selector-1.1.4] startup
+[1.984s] [ext: omni.kit.widget.searchable_combobox-1.0.7] startup
+[1.987s] [ext: omni.kit.widget.settings-2.0.1] startup
+[1.990s] [ext: omni.kit.window.preferences-1.8.5] startup
+[2.002s] [ext: omni.kit.manipulator.transform-107.0.1] startup
+[2.010s] [ext: omni.kit.widget.toolbar-2.1.0] startup
+[2.022s] [ext: omni.kit.manipulator.tool.snap-1.5.15] startup
+[2.030s] [ext: omni.kit.viewport.manipulator.transform-107.0.4] startup
+[2.034s] [ext: omni.kit.manipulator.prim.core-108.0.2] startup
+[2.044s] [ext: omni.kit.manipulator.prim.usd-107.0.3] startup
+[2.047s] [ext: omni.kit.manipulator.prim-108.0.0] startup
+[2.047s] [ext: omni.kit.manipulator.selection-110.1.0] startup
+[2.049s] [ext: omni.kit.menu.create-2.0.2] startup
+[2.052s] [ext: omni.kit.widget.stage_icons-1.0.8] startup
+[2.053s] [ext: omni.kit.window.stage-2.6.4] startup
+[2.059s] [ext: omni.kit.menu.stage-1.2.7] startup
+[2.061s] [ext: omni.kit.property.audio-1.0.18] startup
+[2.067s] [ext: omni.kit.property.camera-1.0.14] startup
+[2.069s] [ext: omni.kit.property.geometry-2.1.2] startup
+[2.074s] [ext: omni.kit.property.light-1.0.16] startup
+[2.124s] [ext: omni.kit.property.material-1.15.1] startup
+[2.139s] [ext: omni.kit.property.render-1.2.2] startup
+[2.142s] [ext: omni.kit.property.transform-1.6.13] startup
+[2.147s] [ext: omni.kit.property.bundle-1.5.3] startup
+[2.150s] [ext: omni.kit.stagerecorder.core-110.0.14] startup
+[2.155s] [ext: omni.kit.stagerecorder.ui-110.0.2] startup
+[2.159s] [ext: omni.kit.stagerecorder.bundle-110.0.2] startup
+[2.159s] [ext: omni.kit.usd.collect-3.0.7] startup
+[2.163s] [ext: omni.kit.usdz_export-1.1.1] startup
+[2.167s] [ext: omni.kit.tool.asset_importer-6.0.4] startup
+[2.179s] [ext: omni.kit.tool.collect-2.3.0] startup
+[2.184s] [ext: omni.kit.ui.actions-1.0.5] startup
+[2.191s] [ext: omni.kit.viewport.actions-110.1.1] startup
+[2.195s] [ext: omni.kit.viewport.menubar.core-110.0.4] startup
+[2.219s] [ext: omni.kit.viewport.menubar.camera-107.0.16] startup
+[2.229s] [ext: omni.kit.viewport.menubar.display-110.0.0] startup
+[2.232s] [ext: omni.kit.viewport.menubar.lighting-107.3.4] startup
+[2.236s] [ext: omni.kit.viewport.menubar.render-110.1.1] startup
+[2.241s] [ext: omni.kit.viewport.menubar.settings-110.0.2] startup
+[2.247s] [ext: omni.kit.window.console-1.1.12] startup
+[2.255s] [ext: omni.kit.window.script_editor-2.0.17] startup
+[2.261s] [ext: omni.kit.window.status_bar-0.1.11] startup
+[2.264s] [ext: omni.kit.window.toolbar-3.0.3] startup
+[2.266s] [ext: omni.ocio-0.1.1] startup
+[2.268s] [ext: omni.physx.gpu-110.4.4] startup
+[2.269s] [ext: omni.physx.foundation-110.4.4] startup
+[2.274s] [ext: omni.usdphysics-110.4.4] startup
+[2.277s] [ext: omni.physx.cooking-110.4.4] startup
+[2.280s] [ext: omni.physx-110.4.4] startup
+[2.293s] [ext: omni.physics.physx-110.4.4] startup
+Warning: Possible version incompatibility. Attempting to load omni::fabric::IStageReaderWriter with version v0.16 against v0.14.
+[2.295s] [ext: omni.physics.stageupdate-110.4.4] startup
+[2.300s] [ext: omni.physics.tensors-110.4.4] startup
+[2.308s] [ext: omni.physx.fabric-110.4.4] startup
+[2.313s] [ext: omni.physx.tensors-110.4.4] startup
+[2.316s] [ext: omni.rtx.window.settings-0.8.5] startup
+[2.324s] [ext: omni.rtx.settings.core-0.7.2] startup
+[2.330s] [ext: omni.usd.metrics.assembler-110.1.2] startup
+[2.334s] [ext: omni.usd.metrics.assembler.ui-110.1.3] startup
+[2.343s] [ext: omni.kit.menu.common-2.0.2] startup
+[2.346s] [ext: isaaclab.python-3.0.0] startup
+[2.348s] Simulation App Starting
+2026-12-16T16:15:34Z [1,547ms] [Warning] [rtx.hydra] RenderDelegate : Warning /rtx/hydra/readTransformsFromFabricInRenderDelegate and geometry streaming are enabled together but this can cause issues with dynamic objects not streaming correctly due to problems in the transform update.
+[4.405s] Simulation App Startup Complete
+[4.415s] app ready
+[ISAACLAB] KitLauncher initialization complete
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.3
+   Devices:
+     "cpu"      : "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (32 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     \\?\C:\Users\ted88\AppData\Local\NVIDIA\warp\Cache\1.17.0
+[INFO]: Base environment:
+	Environment device    : cuda:0
+	Environment seed      : 20261216
+	Physics step-size     : 0.008333333333333333
+	Rendering step-size   : 0.05
+	Environment step-size : 0.05
+[INFO]: libcarb.so unavailable — Fabric notice suspension disabled (Linux x86_64 only)
+[INFO]: Registered backend 'physx' for factory Articulation.
+[INFO]: Registered backend 'physx' for factory RigidObject.
+[INFO]: Physics scene prim path: /physicsScene
+[INFO]: Time taken for scene creation Last: 5.737428 s, Mean: 5.737428 s, Std: 0.000000 s, N: 1
+[INFO]: Scene manager:  <class InteractiveScene>
+	Number of environments: 1
+	Environment spacing   : 1.0
+	Source prim name      : /World/envs/env_0
+	Global prim paths     : []
+	Replicate physics     : True
+[INFO]: Simulation parameters for joints in /World/envs/env_[^/]+/Robot:
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                               Simulation Joint Information (Prim path: /World/envs/env_[^/]+/Robot)                                                |
++-------+---------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+| Index | Name          | Stiffness | Damping | Armature | Static Friction | Dynamic Friction | Viscous Friction | Position Limits | Velocity Limits | Effort Limits |
++-------+---------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+|   0   | shoulder_pan  |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.920, 1.920] |      2.000      |     3.000     |
+|   1   | shoulder_lift |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.745, 1.745] |      2.000      |     3.000     |
+|   2   | elbow_flex    |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.690, 1.690] |      2.000      |     3.000     |
+|   3   | wrist_flex    |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.658, 1.658] |      2.000      |     3.000     |
+|   4   | wrist_roll    |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-2.744, 2.841] |      2.000      |     3.000     |
+|   5   | gripper       |   4.000   |  0.200  |  0.000   |      0.000      |      0.000       |      0.000       | [-0.175, 1.745] |      1.000      |     1.000     |
++-------+---------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+[INFO]: Time taken for simulation start Last: 0.613795 s, Mean: 0.613795 s, Std: 0.000000 s, N: 1
+[INFO] Command Manager:  <CommandManager> contains 0 active terms.
++----------------------+
+| Active Command Terms |
++-------+------+-------+
+| Index | Name |  Type |
++-------+------+-------+
++-------+------+-------+
+
+[INFO] Event Manager:  <EventManager> contains 1 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++------------+------------------------+
+|   Index    | Name                   |
++------------+------------------------+
+|     0      | reset_scene            |
++------------+------------------------+
+
+[INFO] Recorder Manager:  <RecorderManager> contains 0 active terms.
++-----------------------+
+| Active Recorder Terms |
++------------+----------+
+|   Index    | Name     |
++------------+----------+
++------------+----------+
+
+[INFO] Action Manager:  <ActionManager> contains 1 active terms.
++--------------------------------+
+| Active Action Terms (shape: 2) |
++--------+--------+--------------+
+| Index  | Name   |    Dimension |
++--------+--------+--------------+
+|   0    | wrist  |            2 |
++--------+--------+--------------+
+
+[INFO] Observation Manager: <ObservationManager> contains 1 groups.
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'policy' (shape: (48,)) |
++-------------------+-------------------+--------------------+
+|       Index       | Name              |       Shape        |
++-------------------+-------------------+--------------------+
+|         0         | state             |       (48,)        |
++-------------------+-------------------+--------------------+
+
+[INFO] Termination Manager:  <TerminationManager> contains 2 active terms.
++------------------------------+
+|   Active Termination Terms   |
++-------+-----------+----------+
+| Index | Name      | Time Out |
++-------+-----------+----------+
+|   0   | time_out  |   True   |
+|   1   | ball_lost |  False   |
++-------+-----------+----------+
+
+[INFO] Reward Manager:  <RewardManager> contains 5 active terms.
++------------------------------+
+|     Active Reward Terms      |
++-------+-------------+--------+
+| Index | Name        | Weight |
++-------+-------------+--------+
+|   0   | center      |    2.0 |
+|   1   | settle      |    3.0 |
+|   2   | speed       |   -0.5 |
+|   3   | action_rate | -0.005 |
+|   4   | lost        |  -10.0 |
++-------+-------------+--------+
+
+[INFO] Curriculum Manager:  <CurriculumManager> contains 0 active terms.
++-------------------------+
+| Active Curriculum Terms |
++-------------+-----------+
+|    Index    | Name      |
++-------------+-----------+
++-------------+-----------+
+
+Creating window for environment.
+[INFO]: Completed setting up the environment...
+REVIEW READY checkpoint=logs\rsl_rl\so101_dynamic_balance_v1\2026-12-16_10-59-39_accepted_pose_contact_v1\model_299.pt dt=0.05 random_reset=20s
+REVIEW sim_s=1.00 episode=1 episode_s=1.00 ball_mm=[9.599183082580566, -10.646891593933105, 20.999540328979492] planar_mm_s=[-35.84187698364258, 29.99791717529297] wrist_deg=[0.20000004768371582, -0.4000000059604645]
+REVIEW sim_s=2.00 episode=1 episode_s=2.00 ball_mm=[-1.8264076709747314, 0.17860010266304016, 20.999736785888672] planar_mm_s=[1.756900668144226, 0.34775465726852417] wrist_deg=[-0.1360323131084442, 0.07958919554948807]
+REVIEW sim_s=3.00 episode=1 episode_s=3.00 ball_mm=[-0.4169884920120239, -0.1546068638563156, 20.999664306640625] planar_mm_s=[1.4922709465026855, -0.9591308236122131] wrist_deg=[-0.13261950016021729, -0.019940391182899475]
+REVIEW sim_s=4.00 episode=1 episode_s=4.00 ball_mm=[-0.39421597123146057, -0.8352489471435547, 20.999717712402344] planar_mm_s=[-0.9965951442718506, 1.5700407028198242] wrist_deg=[-0.018691979348659515, -0.019940391182899475]
+REVIEW sim_s=5.00 episode=1 episode_s=5.00 ball_mm=[-0.48777639865875244, -0.7363382577896118, 20.999805450439453] planar_mm_s=[0.1754627376794815, 0.7631949782371521] wrist_deg=[-0.09275084733963013, 0.05691169947385788]
+REVIEW sim_s=6.00 episode=1 episode_s=6.00 ball_mm=[0.2586137354373932, 0.17222853004932404, 20.99964714050293] planar_mm_s=[0.6424144506454468, 0.9331675171852112] wrist_deg=[-0.1111273542046547, 0.03228243440389633]
+REVIEW sim_s=7.00 episode=1 episode_s=7.00 ball_mm=[0.4984228312969208, 0.38028377294540405, 20.999746322631836] planar_mm_s=[-0.31990301609039307, 0.05814049765467644] wrist_deg=[-0.1111273542046547, 0.03228243440389633]
+REVIEW sim_s=8.00 episode=1 episode_s=8.00 ball_mm=[-0.21360768377780914, -0.2762264013290405, 20.99979019165039] planar_mm_s=[-1.1992744207382202, -0.8014844059944153] wrist_deg=[-0.08302047103643417, 0.03228243440389633]
+REVIEW sim_s=9.00 episode=1 episode_s=9.00 ball_mm=[-0.059110432863235474, -1.0749568939208984, 20.999801635742188] planar_mm_s=[0.7117262482643127, 0.4367292821407318] wrist_deg=[-0.11627448350191116, 0.06430129706859589]
+REVIEW sim_s=10.00 episode=1 episode_s=10.00 ball_mm=[-0.054353609681129456, -0.40852582454681396, 20.999778747558594] planar_mm_s=[-0.8744773864746094, 0.170986607670784] wrist_deg=[-0.11627448350191116, 0.04047352820634842]
+REVIEW sim_s=11.00 episode=1 episode_s=11.00 ball_mm=[-0.10810407996177673, -0.4616869390010834, 20.99984359741211] planar_mm_s=[-0.08950825035572052, 0.2905609607696533] wrist_deg=[-0.1226394921541214, 0.04047352820634842]
+REVIEW sim_s=12.00 episode=1 episode_s=12.00 ball_mm=[-0.417971670627594, -0.38524359464645386, 20.999807357788086] planar_mm_s=[0.4920801818370819, -0.17037007212638855] wrist_deg=[-0.04438507929444313, 0.08788302540779114]
+REVIEW sim_s=13.00 episode=1 episode_s=13.00 ball_mm=[0.23132039606571198, 0.10000621527433395, 20.99980926513672] planar_mm_s=[-0.42443761229515076, 0.9086368083953857] wrist_deg=[-0.16878114640712738, 0.0909920483827591]
+REVIEW sim_s=14.00 episode=1 episode_s=14.00 ball_mm=[-0.18415802717208862, 0.4285240173339844, 20.99965476989746] planar_mm_s=[1.5120383501052856, 0.17451834678649902] wrist_deg=[-0.18426461517810822, -0.004567956086248159]
+REVIEW sim_s=15.00 episode=1 episode_s=15.00 ball_mm=[-0.5787559151649475, 0.09573644399642944, 20.9996280670166] planar_mm_s=[-0.09466944634914398, -0.5700244903564453] wrist_deg=[-0.131731778383255, -0.017654918134212494]
+REVIEW sim_s=16.00 episode=1 episode_s=16.00 ball_mm=[0.18923641741275787, -1.0418550968170166, 20.999797821044922] planar_mm_s=[1.169805884361267, -1.3773084878921509] wrist_deg=[-0.1622505635023117, 0.017433343455195427]
+REVIEW sim_s=17.00 episode=1 episode_s=17.00 ball_mm=[0.5920447707176208, -0.8610621690750122, 20.99958038330078] planar_mm_s=[0.04106203839182854, 2.0653131008148193] wrist_deg=[-0.1622505635023117, 0.01743333786725998]
+REVIEW sim_s=18.00 episode=1 episode_s=18.00 ball_mm=[-0.11934132874011993, 0.725095272064209, 20.999736785888672] planar_mm_s=[-1.0836787223815918, 0.6978829503059387] wrist_deg=[-0.158160999417305, -0.029102321714162827]
+REVIEW sim_s=19.00 episode=1 episode_s=19.00 ball_mm=[-0.5452978014945984, 0.15859158337116241, 20.999786376953125] planar_mm_s=[0.8877109289169312, -1.4946107864379883] wrist_deg=[-0.1341969072818756, -0.029102321714162827]
+REVIEW sim_s=20.00 episode=1 episode_s=20.00 ball_mm=[29.293628692626953, -30.087936401367188, 21.499879837036133] planar_mm_s=[0.0, 0.0] wrist_deg=[0.0, 0.0]
+REVIEW RESET episode=2 lost=False timeout=True
+REVIEW sim_s=21.00 episode=2 episode_s=1.00 ball_mm=[9.832507133483887, -10.651061058044434, 20.999483108520508] planar_mm_s=[-35.83274841308594, 30.0015926361084] wrist_deg=[0.20000004768371582, -0.4000000059604645]
+REVIEW sim_s=22.00 episode=2 episode_s=2.00 ball_mm=[-1.8611717224121094, -0.11458921432495117, 20.999834060668945] planar_mm_s=[3.004446029663086, 0.9596025943756104] wrist_deg=[-0.08181827515363693, 0.06719978898763657]
+REVIEW sim_s=23.00 episode=2 episode_s=3.00 ball_mm=[-0.3397983908653259, 0.3889317810535431, 20.999801635742188] planar_mm_s=[0.6060687303543091, 1.3722370862960815] wrist_deg=[-0.061033423990011215, 0.04807509109377861]
+REVIEW sim_s=24.00 episode=2 episode_s=4.00 ball_mm=[-0.05031699314713478, -0.25313642621040344, 20.999698638916016] planar_mm_s=[-0.4027433693408966, -1.0393033027648926] wrist_deg=[-0.061033423990011215, 0.1334429532289505]
+REVIEW sim_s=25.00 episode=2 episode_s=5.00 ball_mm=[-0.6755291223526001, 0.47201526165008545, 20.99979019165039] planar_mm_s=[-0.6821075081825256, 0.6225284337997437] wrist_deg=[-0.03727646544575691, 0.08183270692825317]
+REVIEW sim_s=26.00 episode=2 episode_s=6.00 ball_mm=[-0.23574423789978027, 0.8209287524223328, 20.999645233154297] planar_mm_s=[1.180012583732605, -0.24997253715991974] wrist_deg=[-0.03727646544575691, 0.08183270692825317]
+REVIEW sim_s=27.00 episode=2 episode_s=7.00 ball_mm=[-0.2632256746292114, 0.30530795454978943, 20.999895095825195] planar_mm_s=[-1.3498433828353882, -1.11190927028656] wrist_deg=[-0.12166199833154678, 0.08183270692825317]
+REVIEW sim_s=28.00 episode=2 episode_s=8.00 ball_mm=[-0.38956698775291443, -0.6059362292289734, 20.999771118164062] planar_mm_s=[0.22720341384410858, -0.5472550988197327] wrist_deg=[-0.029108399525284767, 0.0899917483329773]
+REVIEW sim_s=29.00 episode=2 episode_s=9.00 ball_mm=[0.43214747309684753, -0.9262460470199585, 20.99976921081543] planar_mm_s=[-0.04486611485481262, -0.43032675981521606] wrist_deg=[-0.07219987362623215, 0.0899917483329773]
+REVIEW sim_s=30.00 episode=2 episode_s=10.00 ball_mm=[-0.40820854902267456, -1.1349667310714722, 20.999710083007812] planar_mm_s=[-1.317204475402832, -0.3217158615589142] wrist_deg=[-0.04703619331121445, 0.0899917483329773]
+REVIEW sim_s=31.00 episode=2 episode_s=11.00 ball_mm=[-1.1812512874603271, -1.2377532720565796, 20.99962043762207] planar_mm_s=[-0.6274048686027527, -0.21750354766845703] wrist_deg=[-0.04703619331121445, 0.0899917483329773]
+REVIEW sim_s=32.00 episode=2 episode_s=12.00 ball_mm=[-1.2887946367263794, -1.2382526397705078, 20.999807357788086] planar_mm_s=[0.02397742308676243, -0.11609204113483429] wrist_deg=[-0.04703619331121445, 0.0899917483329773]
+REVIEW sim_s=33.00 episode=2 episode_s=13.00 ball_mm=[-0.7512705326080322, -1.1384246349334717, 20.999874114990234] planar_mm_s=[0.6721563339233398, -0.016084663569927216] wrist_deg=[-0.04703619331121445, 0.0899917483329773]
+REVIEW sim_s=34.00 episode=2 episode_s=14.00 ball_mm=[0.3404809534549713, -0.9386132955551147, 20.999731063842773] planar_mm_s=[0.13265271484851837, 0.08390660583972931] wrist_deg=[-0.0965772196650505, 0.0899917483329773]
+REVIEW sim_s=35.00 episode=2 episode_s=15.00 ball_mm=[-0.08756868541240692, -0.6393366456031799, 20.999757766723633] planar_mm_s=[-0.08654575794935226, 0.1855538934469223] wrist_deg=[-0.04083044454455376, 0.0899917483329773]
+[ERROR] Command failed with code 4294967295: "C:\PlayBall\IsaacLab3\env_isaaclab\Scripts\python.exe scripts/play_so101_dynamic_review.py --checkpoint logs/rsl_rl/so101_dynamic_balance_v1/2026-12-16_10-59-39_accepted_pose_contact_v1/model_299.pt --visualizer kit"
+[INFO] Using Python: "C:\PlayBall\IsaacLab3\env_isaaclab\Scripts\python.exe"

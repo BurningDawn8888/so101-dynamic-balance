@@ -1,0 +1,47 @@
+{
+  "source": "logs\\real\\so101_neural\\live_20261216_130650.jsonl",
+  "source_sha256": "ad6c7f884cb57b35ce73d4427cb7910b000ccfcd0fe195f7286e5956da4f473b",
+  "model": "asymmetric_play_then_first_order",
+  "units": "degrees and seconds",
+  "reset": "play_state=0; filtered_offset=0; delayed command history=0",
+  "equation": "play=clip(previous_play, delayed_goal-positive_width_deg, delayed_goal+negative_width_deg); filtered += (play-filtered)*(1-exp(-dt/tau_s))",
+  "limitations": "One 5s closed-loop trace, descriptive effective response; not unique mechanical deadband identification. Heldout is temporal, same trajectory.",
+  "joints": {
+    "wrist_flex": {
+      "positive_width_deg": 1.6684548897431075,
+      "negative_width_deg": 8.252920569162825e-11,
+      "delay_s": 0.04697289588285433,
+      "tau_s": 0.08725485412868211,
+      "full_rmse_deg": 0.10982186009520178,
+      "ideal_rmse_deg": 0.9275903801180985,
+      "old_threshold_04_rmse_deg": 0.8763555486861954,
+      "temporal_fit_parameters": [
+        1.6946699034713957,
+        7.789480171993546e-11,
+        0.08124796484469486,
+        0.02662734394210256
+      ],
+      "heldout_start_s": 3.0160000000032596,
+      "heldout_fit_rmse_deg": 0.13401180264377638,
+      "heldout_ideal_rmse_deg": 0.5476686238386892
+    },
+    "wrist_roll": {
+      "positive_width_deg": 0.4116128928324978,
+      "negative_width_deg": 0.4409284394296804,
+      "delay_s": 0.041522198984141945,
+      "tau_s": 0.0022947788107763045,
+      "full_rmse_deg": 0.13482058726299648,
+      "ideal_rmse_deg": 0.4118608435664967,
+      "old_threshold_04_rmse_deg": 0.3521973518473396,
+      "temporal_fit_parameters": [
+        0.48883833870527726,
+        0.4373870348061716,
+        0.0041388314982471475,
+        0.0018656792758632301
+      ],
+      "heldout_start_s": 3.0160000000032596,
+      "heldout_fit_rmse_deg": 0.18910266166244136,
+      "heldout_ideal_rmse_deg": 0.4226204328114293
+    }
+  }
+}

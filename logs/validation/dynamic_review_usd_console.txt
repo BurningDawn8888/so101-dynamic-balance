@@ -1,0 +1,495 @@
+AppLauncher is deprecated; use isaaclab.app.launch_simulation.
+Loading user config located at: 'c:/playball/isaaclab3/env_isaaclab/lib/site-packages/isaacsim/kit/data/Kit/IsaacLab/3.0/user.config.json'
+[0.142s] [ext: omni.assets.plugins-0.0.0] startup
+[0.145s] [ext: omni.blobkey-1.1.2] startup
+[0.146s] [ext: omni.kit.async_engine-0.0.5] startup
+[0.209s] [ext: omni.client.lib-1.1.1] startup
+[0.223s] [ext: omni.client-1.3.0] startup
+[0.229s] [ext: omni.protobuf.lib-1.0.1] startup
+[0.230s] [ext: omni.grpc.lib-1.0.1] startup
+[0.231s] [ext: omni.metrics.core-0.0.3] startup
+[0.232s] [ext: omni.datastore-0.0.0] startup
+[0.233s] [ext: omni.gpu_foundation.shadercache.vulkan-1.0.0] startup
+[0.238s] [ext: omni.hsscclient-1.1.4] startup
+[0.240s] [ext: omni.stats-1.0.1] startup
+[0.241s] [ext: omni.ujitso.default-1.0.0] startup
+[0.251s] [ext: omni.gpu_foundation-0.0.0] startup
+[0.267s] [ext: carb.windowing.plugins-1.0.1] startup
+[0.366s] [ext: omni.kit.renderer.init-1.0.1] startup
+[0.367s] [ext: omni.kit.pipapi-0.0.0] startup
+[0.369s] [ext: omni.kit.telemetry-0.5.2] startup
+[0.388s] [ext: omni.kit.loop-isaac-1.6.2] startup
+[0.391s] [ext: omni.kit.test-2.2.3] startup
+[0.484s] [ext: omni.materialx.libs-1.0.9] startup
+[0.496s] [ext: omni.gpucompute.plugins-0.0.0] startup
+[0.497s] [ext: omni.usd.config-1.0.8] startup
+[0.503s] [ext: omni.usd.libs-1.0.3] startup
+[0.580s] [ext: omni.iray.libs-0.0.1] startup
+[0.599s] [ext: omni.mdl-57.0.6] startup
+[0.617s] [ext: omni.mdl.neuraylib-0.2.23] startup
+[0.623s] [ext: omni.kit.usd.mdl-1.1.12] startup
+[0.738s] [ext: omni.appwindow-1.2.2] startup
+[0.758s] [ext: omni.kit.renderer.core-1.3.2] startup
+[0.763s] [ext: omni.kit.renderer.capture-2.0.2] startup
+[0.767s] [ext: omni.kit.renderer.imgui-2.2.1] startup
+[0.777s] [ext: omni.ui-3.3.10] startup
+[0.790s] [ext: omni.kit.mainwindow-1.0.4] startup
+[0.792s] [ext: carb.audio-0.1.0] startup
+[0.793s] [ext: omni.uiaudio-1.0.0] startup
+[0.795s] [ext: omni.kit.uiapp-0.0.0] startup
+[0.795s] [ext: omni.usd.schema.metrics.assembler-110.1.1] startup
+[0.801s] [ext: omni.usd.schema.anim-0.0.1] startup
+[0.827s] [ext: omni.usd.schema.audio-0.0.1] startup
+[0.833s] [ext: omni.usd.schema.geospatial-0.0.1] startup
+[0.837s] [ext: omni.activity.core-1.0.4] startup
+[0.840s] [ext: omni.cubric-0.1.0] startup
+[0.841s] [ext: omni.graph.exec-0.9.6] startup
+[0.842s] [ext: omni.usd_resolver-1.0.0] startup
+[0.848s] [ext: omni.usd.core-1.10.42] startup
+[0.851s] [ext: omni.hydra.scene_delegate-0.3.5] startup
+[0.853s] [ext: usdrt.scenegraph-7.6.3] startup
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 610.88        | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 5090          | Yes: 0 |     | 32187   MB | 10de      | e1f80000.. |
+|     |                                  |        |     |            | 2b85      | 38fe619e.. |
+|     |                                  |        |     |            | 1         |            |
+|=============================================================================================|
+| OS: Windows 11 Pro, Version: 10.0 (26H2), Build: 26300, Kernel: 10.0.26100.10248
+| Processor: AMD Ryzen 9 9950X3D 16-Core Processor          
+| Cores: 16 | Logical Cores: 32
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 64900 | Free Memory: 47240
+| Total Page/Swap (MB): 76164 | Free Page/Swap: 48475
+|---------------------------------------------------------------------------------------------|
+[0.894s] [ext: omni.hydra.usdrt_delegate-7.5.2] startup
+[0.901s] [ext: omni.kit.actions.core-1.2.1] startup
+[0.906s] [ext: omni.kit.audiodeviceenum-1.0.2] startup
+[0.909s] [ext: omni.kit.commands-1.6.2] startup
+[0.917s] [ext: omni.kit.exec.core-0.13.6] startup
+[0.920s] [ext: omni.kit.usd_undo-0.1.8] startup
+[0.921s] [ext: omni.kit.window.popup_dialog-2.0.26] startup
+[0.927s] [ext: omni.kit.widget.connection_manager-1.0.4] startup
+[0.938s] [ext: omni.timeline-1.1.2] startup
+[0.941s] [ext: omni.usd-1.19.11] startup
+[0.983s] [ext: omni.kit.asset_converter-6.1.0] startup
+[0.993s] [ext: omni.usd.schema.newton-1.5.0] startup
+[0.995s] [ext: omni.usd.schema.omni_dome_light-1.0.0] startup
+[0.996s] [ext: omni.usd.schema.omni_projectors-1.0.0] startup
+[0.997s] [ext: omni.usd.schema.omnigraph-1.0.1] startup
+[1.004s] [ext: omni.usd.schema.physical_lighting-0.1.0] startup
+[1.008s] [ext: omni.usd.schema.physx-110.4.4] startup
+[1.030s] [ext: omni.usd.schema.render_settings.rtx-1.0.3] startup
+[1.035s] [ext: omni.usd.schema.usd_particle_field-1.0.0] startup
+[1.036s] [ext: omni.kit.clipboard-1.1.1] startup
+[1.038s] [ext: omni.kit.menu.core-1.3.0] startup
+[1.039s] [ext: omni.kit.usd.layers-2.7.9] startup
+[1.051s] [ext: omni.kit.widget.context_menu-1.5.0] startup
+[1.055s] [ext: omni.kit.context_menu-1.10.0] startup
+[1.058s] [ext: omni.kit.helper.file_utils-0.1.10] startup
+[1.060s] [ext: omni.kit.hotkeys.core-1.6.1] startup
+[1.067s] [ext: omni.kit.menu.utils-2.2.8] startup
+[1.073s] [ext: omni.kit.notification_manager-1.0.17] startup
+[1.077s] [ext: omni.kit.stage_template.core-1.1.23] startup
+[1.078s] [ext: omni.kit.widget.path_field-2.0.14] startup
+[1.080s] [ext: omni.kit.widget.browser_bar-2.0.11] startup
+[1.082s] [ext: omni.kit.widget.filebrowser-2.14.5] startup
+[1.090s] [ext: omni.kit.widget.options_menu-1.1.7] startup
+[1.097s] [ext: omni.kit.widget.filter-1.1.9] startup
+[1.099s] [ext: omni.kit.widget.nucleus_connector-2.4.0] startup
+[1.099s] [ext: omni.kit.widget.options_button-1.0.3] startup
+[1.101s] [ext: omni.kit.widget.prompt-1.0.7] startup
+[1.102s] [ext: omni.kit.widget.searchfield-1.1.8] startup
+[1.104s] [ext: omni.ui.scene-2.1.1] startup
+[1.110s] [ext: omni.kit.window.filepicker-3.0.18] startup
+[1.142s] [ext: omni.kit.window.file_exporter-1.0.38] startup
+[1.145s] [ext: omni.kit.widget.stage-4.7.2] startup
+[1.164s] [ext: omni.kit.window.content_browser_registry-0.0.6] startup
+[1.166s] [ext: omni.kit.window.drop_support-1.0.8] startup
+[1.167s] [ext: omni.kit.window.file_importer-1.1.22] startup
+[1.168s] [ext: omni.kit.window.file-2.0.17] startup
+[1.174s] [ext: omni.kit.window.content_browser-3.1.14] startup
+[1.427s] [ext: omni.kit.widget.layers-1.9.3] startup
+[1.449s] [ext: omni.inspect-1.0.2] startup
+[1.453s] [ext: omni.graph.core-3.1.8] startup
+[1.455s] [ext: isaacsim.core.deprecation_manager-0.4.5] startup
+[1.458s] [ext: isaacsim.core.version-2.2.1] startup
+[1.462s] [ext: omni.graph.tools-1.81.0] startup
+[1.512s] [ext: omni.graph-1.142.6] startup
+[1.561s] [ext: omni.graph.action_core-1.1.9] startup
+[1.566s] [ext: omni.graph.action_nodes_core-2.11.0] startup
+[1.574s] [ext: omni.graph.action_nodes-2.11.0] startup
+[1.604s] [ext: omni.graph.action-2.10.2] startup
+[1.606s] [ext: omni.hydra.engine.stats-1.0.5] startup
+[1.609s] [ext: omni.hydra.rtx.shadercache.vulkan-1.0.0] startup
+[1.611s] [ext: omni.index.libs-392300.2120.0] startup
+[1.611s] [ext: omni.index-1.0.1] startup
+[1.612s] [ext: omni.ujitso.client-0.0.0] startup
+[1.613s] [ext: omni.usd.schema.playback-1.1.0] startup
+[1.614s] [ext: omni.volume-0.5.2] startup
+[1.618s] [ext: omni.hydra.rtx-1.0.5] startup
+[1.649s] [ext: omni.kit.hydra_texture-1.6.2] startup
+[1.653s] [ext: omni.kit.manipulator.viewport-107.0.1] startup
+[1.656s] [ext: omni.kit.material.library-3.1.8] startup
+[1.666s] [ext: omni.kit.raycast.query-1.2.0] startup
+[1.669s] [ext: omni.kit.viewport.legacy_gizmos-1.0.24] startup
+[1.671s] [ext: omni.kit.viewport.registry-104.0.6] startup
+[1.673s] [ext: omni.kit.viewport.scene_camera_model-1.0.7] startup
+[1.675s] [ext: omni.kit.widget.viewport-110.0.1] startup
+[1.683s] [ext: omni.kit.viewport.window-110.0.5] startup
+[1.704s] [ext: omni.kit.viewport.utility-2.1.2] startup
+Warning: Possible version incompatibility. Attempting to load carb::ujitso::IFactory with version v0.3 against v0.2.
+[1.705s] [ext: omni.graph.visualization.nodes-2.1.4] startup
+[1.730s] [ext: omni.kit.property.adapter.core-1.1.1] startup
+[1.734s] [ext: omni.kit.property.adapter.usd-1.0.6] startup
+[1.737s] [ext: omni.kit.widget.highlight_label-1.0.3] startup
+[1.739s] [ext: omni.kit.window.property-1.15.2] startup
+[1.784s] [ext: omni.kit.property.usd-4.9.18] startup
+[1.803s] [ext: omni.kit.widget.text_editor-1.1.1] startup
+[1.805s] [ext: omni.kit.window.extensions-1.7.0] startup
+[1.817s] [ext: omni.physics-110.4.4] startup
+[1.822s] [ext: isaacsim.gui.components-1.8.9] startup
+[1.830s] [ext: isaacsim.simulation_app-2.19.0] startup
+[1.831s] [ext: isaacsim.storage.native-1.12.2] startup
+[1.834s] [ext: omni.kit.primitive.mesh-1.1.1] startup
+[1.842s] [ext: omni.kit.stage_templates-2.0.3] startup
+[1.846s] [ext: omni.anim.curve.core-1.6.1] startup
+[1.861s] [ext: omni.convexdecomposition-110.4.4] startup
+[1.865s] [ext: omni.graph.image.core-0.6.1] startup
+[1.867s] [ext: omni.graph.image.nodes-1.3.2] startup
+[1.868s] [ext: omni.graph.nodes_core-2.11.0] startup
+[1.875s] [ext: omni.graph.nodes-2.12.1] startup
+[1.883s] [ext: omni.graph.scriptnode-2.10.2] startup
+[1.898s] [ext: omni.graph.ui_nodes-2.11.2] startup
+[1.941s] [ext: omni.kit.manipulator.camera-110.1.1] startup
+[1.949s] [ext: omni.kit.manipulator.selector-1.1.4] startup
+[1.952s] [ext: omni.kit.widget.searchable_combobox-1.0.7] startup
+[1.955s] [ext: omni.kit.widget.settings-2.0.1] startup
+[1.958s] [ext: omni.kit.window.preferences-1.8.5] startup
+[1.971s] [ext: omni.kit.manipulator.transform-107.0.1] startup
+[1.979s] [ext: omni.kit.widget.toolbar-2.1.0] startup
+[1.992s] [ext: omni.kit.manipulator.tool.snap-1.5.15] startup
+[2.000s] [ext: omni.kit.viewport.manipulator.transform-107.0.4] startup
+[2.005s] [ext: omni.kit.manipulator.prim.core-108.0.2] startup
+[2.016s] [ext: omni.kit.manipulator.prim.usd-107.0.3] startup
+[2.018s] [ext: omni.kit.manipulator.prim-108.0.0] startup
+[2.018s] [ext: omni.kit.manipulator.selection-110.1.0] startup
+[2.021s] [ext: omni.kit.menu.create-2.0.2] startup
+[2.023s] [ext: omni.kit.widget.stage_icons-1.0.8] startup
+[2.025s] [ext: omni.kit.window.stage-2.6.4] startup
+[2.031s] [ext: omni.kit.menu.stage-1.2.7] startup
+[2.034s] [ext: omni.kit.property.audio-1.0.18] startup
+[2.040s] [ext: omni.kit.property.camera-1.0.14] startup
+[2.042s] [ext: omni.kit.property.geometry-2.1.2] startup
+[2.047s] [ext: omni.kit.property.light-1.0.16] startup
+[2.096s] [ext: omni.kit.property.material-1.15.1] startup
+[2.113s] [ext: omni.kit.property.render-1.2.2] startup
+[2.116s] [ext: omni.kit.property.transform-1.6.13] startup
+[2.121s] [ext: omni.kit.property.bundle-1.5.3] startup
+[2.124s] [ext: omni.kit.stagerecorder.core-110.0.14] startup
+[2.129s] [ext: omni.kit.stagerecorder.ui-110.0.2] startup
+[2.134s] [ext: omni.kit.stagerecorder.bundle-110.0.2] startup
+[2.134s] [ext: omni.kit.usd.collect-3.0.7] startup
+[2.138s] [ext: omni.kit.usdz_export-1.1.1] startup
+[2.142s] [ext: omni.kit.tool.asset_importer-6.0.4] startup
+[2.154s] [ext: omni.kit.tool.collect-2.3.0] startup
+[2.160s] [ext: omni.kit.ui.actions-1.0.5] startup
+[2.168s] [ext: omni.kit.viewport.actions-110.1.1] startup
+[2.172s] [ext: omni.kit.viewport.menubar.core-110.0.4] startup
+[2.199s] [ext: omni.kit.viewport.menubar.camera-107.0.16] startup
+[2.209s] [ext: omni.kit.viewport.menubar.display-110.0.0] startup
+[2.211s] [ext: omni.kit.viewport.menubar.lighting-107.3.4] startup
+[2.216s] [ext: omni.kit.viewport.menubar.render-110.1.1] startup
+[2.221s] [ext: omni.kit.viewport.menubar.settings-110.0.2] startup
+[2.229s] [ext: omni.kit.window.console-1.1.12] startup
+[2.236s] [ext: omni.kit.window.script_editor-2.0.17] startup
+[2.243s] [ext: omni.kit.window.status_bar-0.1.11] startup
+[2.245s] [ext: omni.kit.window.toolbar-3.0.3] startup
+[2.248s] [ext: omni.ocio-0.1.1] startup
+[2.250s] [ext: omni.physx.gpu-110.4.4] startup
+[2.250s] [ext: omni.physx.foundation-110.4.4] startup
+[2.255s] [ext: omni.usdphysics-110.4.4] startup
+[2.258s] [ext: omni.physx.cooking-110.4.4] startup
+[2.261s] [ext: omni.physx-110.4.4] startup
+[2.274s] [ext: omni.physics.physx-110.4.4] startup
+Warning: Possible version incompatibility. Attempting to load omni::fabric::IStageReaderWriter with version v0.16 against v0.14.
+[2.276s] [ext: omni.physics.stageupdate-110.4.4] startup
+[2.281s] [ext: omni.physics.tensors-110.4.4] startup
+[2.289s] [ext: omni.physx.fabric-110.4.4] startup
+[2.294s] [ext: omni.physx.tensors-110.4.4] startup
+[2.297s] [ext: omni.rtx.window.settings-0.8.5] startup
+[2.305s] [ext: omni.rtx.settings.core-0.7.2] startup
+[2.311s] [ext: omni.usd.metrics.assembler-110.1.2] startup
+[2.315s] [ext: omni.usd.metrics.assembler.ui-110.1.3] startup
+[2.324s] [ext: omni.kit.menu.common-2.0.2] startup
+[2.326s] [ext: isaaclab.python-3.0.0] startup
+[2.329s] Simulation App Starting
+2026-12-16T16:16:33Z [1,528ms] [Warning] [rtx.hydra] RenderDelegate : Warning /rtx/hydra/readTransformsFromFabricInRenderDelegate and geometry streaming are enabled together but this can cause issues with dynamic objects not streaming correctly due to problems in the transform update.
+[4.367s] Simulation App Startup Complete
+[4.374s] app ready
+[ISAACLAB] KitLauncher initialization complete
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.3
+   Devices:
+     "cpu"      : "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (32 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     \\?\C:\Users\ted88\AppData\Local\NVIDIA\warp\Cache\1.17.0
+[INFO]: Base environment:
+	Environment device    : cuda:0
+	Environment seed      : 20261216
+	Physics step-size     : 0.008333333333333333
+	Rendering step-size   : 0.05
+	Environment step-size : 0.05
+[INFO]: libcarb.so unavailable — Fabric notice suspension disabled (Linux x86_64 only)
+[INFO]: Registered backend 'physx' for factory Articulation.
+[INFO]: Registered backend 'physx' for factory RigidObject.
+[INFO]: Physics scene prim path: /physicsScene
+[INFO]: Time taken for scene creation Last: 5.752010 s, Mean: 5.752010 s, Std: 0.000000 s, N: 1
+[INFO]: Scene manager:  <class InteractiveScene>
+	Number of environments: 1
+	Environment spacing   : 1.0
+	Source prim name      : /World/envs/env_0
+	Global prim paths     : []
+	Replicate physics     : True
+[INFO]: Simulation parameters for joints in /World/envs/env_[^/]+/Robot:
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                               Simulation Joint Information (Prim path: /World/envs/env_[^/]+/Robot)                                                |
++-------+---------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+| Index | Name          | Stiffness | Damping | Armature | Static Friction | Dynamic Friction | Viscous Friction | Position Limits | Velocity Limits | Effort Limits |
++-------+---------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+|   0   | shoulder_pan  |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.920, 1.920] |      2.000      |     3.000     |
+|   1   | shoulder_lift |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.745, 1.745] |      2.000      |     3.000     |
+|   2   | elbow_flex    |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.690, 1.690] |      2.000      |     3.000     |
+|   3   | wrist_flex    |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.658, 1.658] |      2.000      |     3.000     |
+|   4   | wrist_roll    |   12.000  |  0.600  |  0.000   |      0.000      |      0.000       |      0.000       | [-2.744, 2.841] |      2.000      |     3.000     |
+|   5   | gripper       |   4.000   |  0.200  |  0.000   |      0.000      |      0.000       |      0.000       | [-0.175, 1.745] |      1.000      |     1.000     |
++-------+---------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+[INFO]: Time taken for simulation start Last: 0.516792 s, Mean: 0.516792 s, Std: 0.000000 s, N: 1
+[INFO] Command Manager:  <CommandManager> contains 0 active terms.
++----------------------+
+| Active Command Terms |
++-------+------+-------+
+| Index | Name |  Type |
++-------+------+-------+
++-------+------+-------+
+
+[INFO] Event Manager:  <EventManager> contains 1 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++------------+------------------------+
+|   Index    | Name                   |
++------------+------------------------+
+|     0      | reset_scene            |
++------------+------------------------+
+
+[INFO] Recorder Manager:  <RecorderManager> contains 0 active terms.
++-----------------------+
+| Active Recorder Terms |
++------------+----------+
+|   Index    | Name     |
++------------+----------+
++------------+----------+
+
+[INFO] Action Manager:  <ActionManager> contains 1 active terms.
++--------------------------------+
+| Active Action Terms (shape: 2) |
++--------+--------+--------------+
+| Index  | Name   |    Dimension |
++--------+--------+--------------+
+|   0    | wrist  |            2 |
++--------+--------+--------------+
+
+[INFO] Observation Manager: <ObservationManager> contains 1 groups.
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'policy' (shape: (48,)) |
++-------------------+-------------------+--------------------+
+|       Index       | Name              |       Shape        |
++-------------------+-------------------+--------------------+
+|         0         | state             |       (48,)        |
++-------------------+-------------------+--------------------+
+
+[INFO] Termination Manager:  <TerminationManager> contains 2 active terms.
++------------------------------+
+|   Active Termination Terms   |
++-------+-----------+----------+
+| Index | Name      | Time Out |
++-------+-----------+----------+
+|   0   | time_out  |   True   |
+|   1   | ball_lost |  False   |
++-------+-----------+----------+
+
+[INFO] Reward Manager:  <RewardManager> contains 5 active terms.
++------------------------------+
+|     Active Reward Terms      |
++-------+-------------+--------+
+| Index | Name        | Weight |
++-------+-------------+--------+
+|   0   | center      |    2.0 |
+|   1   | settle      |    3.0 |
+|   2   | speed       |   -0.5 |
+|   3   | action_rate | -0.005 |
+|   4   | lost        |  -10.0 |
++-------+-------------+--------+
+
+[INFO] Curriculum Manager:  <CurriculumManager> contains 0 active terms.
++-------------------------+
+| Active Curriculum Terms |
++-------------+-----------+
+|    Index    | Name      |
++-------------+-----------+
++-------------+-----------+
+
+Creating window for environment.
+[INFO]: Completed setting up the environment...
+REVIEW READY checkpoint=logs\rsl_rl\so101_dynamic_balance_v1\2026-12-16_10-59-39_accepted_pose_contact_v1\model_299.pt dt=0.05 random_reset=20s
+REVIEW sim_s=1.00 episode=1 episode_s=1.00 ball_mm=[9.599183082580566, -10.646891593933105, 20.999540328979492] planar_mm_s=[-35.84187698364258, 29.99791717529297] wrist_deg=[0.20000004768371582, -0.4000000059604645]
+REVIEW sim_s=2.00 episode=1 episode_s=2.00 ball_mm=[-1.8264076709747314, 0.17860010266304016, 20.999736785888672] planar_mm_s=[1.756900668144226, 0.34775465726852417] wrist_deg=[-0.1360323131084442, 0.07958919554948807]
+REVIEW sim_s=3.00 episode=1 episode_s=3.00 ball_mm=[-0.4169884920120239, -0.1546068638563156, 20.999664306640625] planar_mm_s=[1.4922709465026855, -0.9591308236122131] wrist_deg=[-0.13261950016021729, -0.019940391182899475]
+REVIEW sim_s=4.00 episode=1 episode_s=4.00 ball_mm=[-0.39421597123146057, -0.8352489471435547, 20.999717712402344] planar_mm_s=[-0.9965951442718506, 1.5700407028198242] wrist_deg=[-0.018691979348659515, -0.019940391182899475]
+REVIEW sim_s=5.00 episode=1 episode_s=5.00 ball_mm=[-0.48777639865875244, -0.7363382577896118, 20.999805450439453] planar_mm_s=[0.1754627376794815, 0.7631949782371521] wrist_deg=[-0.09275084733963013, 0.05691169947385788]
+REVIEW sim_s=6.00 episode=1 episode_s=6.00 ball_mm=[0.2586137354373932, 0.17222853004932404, 20.99964714050293] planar_mm_s=[0.6424144506454468, 0.9331675171852112] wrist_deg=[-0.1111273542046547, 0.03228243440389633]
+REVIEW sim_s=7.00 episode=1 episode_s=7.00 ball_mm=[0.4984228312969208, 0.38028377294540405, 20.999746322631836] planar_mm_s=[-0.31990301609039307, 0.05814049765467644] wrist_deg=[-0.1111273542046547, 0.03228243440389633]
+REVIEW sim_s=8.00 episode=1 episode_s=8.00 ball_mm=[-0.21360768377780914, -0.2762264013290405, 20.99979019165039] planar_mm_s=[-1.1992744207382202, -0.8014844059944153] wrist_deg=[-0.08302047103643417, 0.03228243440389633]
+REVIEW sim_s=9.00 episode=1 episode_s=9.00 ball_mm=[-0.059110432863235474, -1.0749568939208984, 20.999801635742188] planar_mm_s=[0.7117262482643127, 0.4367292821407318] wrist_deg=[-0.11627448350191116, 0.06430129706859589]
+REVIEW sim_s=10.00 episode=1 episode_s=10.00 ball_mm=[-0.054353609681129456, -0.40852582454681396, 20.999778747558594] planar_mm_s=[-0.8744773864746094, 0.170986607670784] wrist_deg=[-0.11627448350191116, 0.04047352820634842]
+REVIEW sim_s=11.00 episode=1 episode_s=11.00 ball_mm=[-0.10810407996177673, -0.4616869390010834, 20.99984359741211] planar_mm_s=[-0.08950825035572052, 0.2905609607696533] wrist_deg=[-0.1226394921541214, 0.04047352820634842]
+REVIEW sim_s=12.00 episode=1 episode_s=12.00 ball_mm=[-0.417971670627594, -0.38524359464645386, 20.999807357788086] planar_mm_s=[0.4920801818370819, -0.17037007212638855] wrist_deg=[-0.04438507929444313, 0.08788302540779114]
+REVIEW sim_s=13.00 episode=1 episode_s=13.00 ball_mm=[0.23132039606571198, 0.10000621527433395, 20.99980926513672] planar_mm_s=[-0.42443761229515076, 0.9086368083953857] wrist_deg=[-0.16878114640712738, 0.0909920483827591]
+REVIEW sim_s=14.00 episode=1 episode_s=14.00 ball_mm=[-0.18415802717208862, 0.4285240173339844, 20.99965476989746] planar_mm_s=[1.5120383501052856, 0.17451834678649902] wrist_deg=[-0.18426461517810822, -0.004567956086248159]
+REVIEW sim_s=15.00 episode=1 episode_s=15.00 ball_mm=[-0.5787559151649475, 0.09573644399642944, 20.9996280670166] planar_mm_s=[-0.09466944634914398, -0.5700244903564453] wrist_deg=[-0.131731778383255, -0.017654918134212494]
+REVIEW sim_s=16.00 episode=1 episode_s=16.00 ball_mm=[0.18923641741275787, -1.0418550968170166, 20.999797821044922] planar_mm_s=[1.169805884361267, -1.3773084878921509] wrist_deg=[-0.1622505635023117, 0.017433343455195427]
+REVIEW sim_s=17.00 episode=1 episode_s=17.00 ball_mm=[0.5920447707176208, -0.8610621690750122, 20.99958038330078] planar_mm_s=[0.04106203839182854, 2.0653131008148193] wrist_deg=[-0.1622505635023117, 0.01743333786725998]
+REVIEW sim_s=18.00 episode=1 episode_s=18.00 ball_mm=[-0.11934132874011993, 0.725095272064209, 20.999736785888672] planar_mm_s=[-1.0836787223815918, 0.6978829503059387] wrist_deg=[-0.158160999417305, -0.029102321714162827]
+REVIEW sim_s=19.00 episode=1 episode_s=19.00 ball_mm=[-0.5452978014945984, 0.15859158337116241, 20.999786376953125] planar_mm_s=[0.8877109289169312, -1.4946107864379883] wrist_deg=[-0.1341969072818756, -0.029102321714162827]
+REVIEW sim_s=20.00 episode=1 episode_s=20.00 ball_mm=[29.293628692626953, -30.087936401367188, 21.499879837036133] planar_mm_s=[0.0, 0.0] wrist_deg=[0.0, 0.0]
+REVIEW RESET episode=2 lost=False timeout=True
+REVIEW sim_s=21.00 episode=2 episode_s=1.00 ball_mm=[9.832507133483887, -10.651061058044434, 20.999483108520508] planar_mm_s=[-35.83274841308594, 30.0015926361084] wrist_deg=[0.20000004768371582, -0.4000000059604645]
+REVIEW sim_s=22.00 episode=2 episode_s=2.00 ball_mm=[-1.8611717224121094, -0.11458921432495117, 20.999834060668945] planar_mm_s=[3.004446029663086, 0.9596025943756104] wrist_deg=[-0.08181827515363693, 0.06719978898763657]
+REVIEW sim_s=23.00 episode=2 episode_s=3.00 ball_mm=[-0.3397983908653259, 0.3889317810535431, 20.999801635742188] planar_mm_s=[0.6060687303543091, 1.3722370862960815] wrist_deg=[-0.061033423990011215, 0.04807509109377861]
+REVIEW sim_s=24.00 episode=2 episode_s=4.00 ball_mm=[-0.05031699314713478, -0.25313642621040344, 20.999698638916016] planar_mm_s=[-0.4027433693408966, -1.0393033027648926] wrist_deg=[-0.061033423990011215, 0.1334429532289505]
+REVIEW sim_s=25.00 episode=2 episode_s=5.00 ball_mm=[-0.6755291223526001, 0.47201526165008545, 20.99979019165039] planar_mm_s=[-0.6821075081825256, 0.6225284337997437] wrist_deg=[-0.03727646544575691, 0.08183270692825317]
+REVIEW sim_s=26.00 episode=2 episode_s=6.00 ball_mm=[-0.23574423789978027, 0.8209287524223328, 20.999645233154297] planar_mm_s=[1.180012583732605, -0.24997253715991974] wrist_deg=[-0.03727646544575691, 0.08183270692825317]
+REVIEW sim_s=27.00 episode=2 episode_s=7.00 ball_mm=[-0.2632256746292114, 0.30530795454978943, 20.999895095825195] planar_mm_s=[-1.3498433828353882, -1.11190927028656] wrist_deg=[-0.12166199833154678, 0.08183270692825317]
+REVIEW sim_s=28.00 episode=2 episode_s=8.00 ball_mm=[-0.38956698775291443, -0.6059362292289734, 20.999771118164062] planar_mm_s=[0.22720341384410858, -0.5472550988197327] wrist_deg=[-0.029108399525284767, 0.0899917483329773]
+REVIEW sim_s=29.00 episode=2 episode_s=9.00 ball_mm=[0.43214747309684753, -0.9262460470199585, 20.99976921081543] planar_mm_s=[-0.04486611485481262, -0.43032675981521606] wrist_deg=[-0.07219987362623215, 0.0899917483329773]
+REVIEW sim_s=30.00 episode=2 episode_s=10.00 ball_mm=[-0.40820854902267456, -1.1349667310714722, 20.999710083007812] planar_mm_s=[-1.317204475402832, -0.3217158615589142] wrist_deg=[-0.04703619331121445, 0.0899917483329773]
+REVIEW sim_s=31.00 episode=2 episode_s=11.00 ball_mm=[-1.1812512874603271, -1.2377532720565796, 20.99962043762207] planar_mm_s=[-0.6274048686027527, -0.21750354766845703] wrist_deg=[-0.04703619331121445, 0.0899917483329773]
+REVIEW sim_s=32.00 episode=2 episode_s=12.00 ball_mm=[-1.2887946367263794, -1.2382526397705078, 20.999807357788086] planar_mm_s=[0.02397742308676243, -0.11609204113483429] wrist_deg=[-0.04703619331121445, 0.0899917483329773]
+REVIEW sim_s=33.00 episode=2 episode_s=13.00 ball_mm=[-0.7512705326080322, -1.1384246349334717, 20.999874114990234] planar_mm_s=[0.6721563339233398, -0.016084663569927216] wrist_deg=[-0.04703619331121445, 0.0899917483329773]
+REVIEW sim_s=34.00 episode=2 episode_s=14.00 ball_mm=[0.3404809534549713, -0.9386132955551147, 20.999731063842773] planar_mm_s=[0.13265271484851837, 0.08390660583972931] wrist_deg=[-0.0965772196650505, 0.0899917483329773]
+REVIEW sim_s=35.00 episode=2 episode_s=15.00 ball_mm=[-0.08756868541240692, -0.6393366456031799, 20.999757766723633] planar_mm_s=[-0.08654575794935226, 0.1855538934469223] wrist_deg=[-0.04083044454455376, 0.0899917483329773]
+REVIEW sim_s=36.00 episode=2 episode_s=16.00 ball_mm=[0.37341633439064026, -0.23658159375190735, 20.99983787536621] planar_mm_s=[-0.5623273253440857, 0.2907556891441345] wrist_deg=[-0.08115142583847046, 0.0899917483329773]
+REVIEW sim_s=37.00 episode=2 episode_s=17.00 ball_mm=[-0.7043404579162598, 0.27411964535713196, 20.999675750732422] planar_mm_s=[-1.2023242712020874, 0.40126654505729675] wrist_deg=[-0.023221923038363457, 0.0899917483329773]
+REVIEW sim_s=38.00 episode=2 episode_s=18.00 ball_mm=[-0.314327210187912, 0.8977555632591248, 20.99993896484375] planar_mm_s=[0.22074058651924133, 0.5243129730224609] wrist_deg=[-0.11537040770053864, 0.08623438328504562]
+REVIEW sim_s=39.00 episode=2 episode_s=19.00 ball_mm=[-0.000667290820274502, 0.596505343914032, 20.9997615814209] planar_mm_s=[1.352783203125, -0.851978600025177] wrist_deg=[-0.19998641312122345, 0.1581116020679474]
+REVIEW sim_s=40.00 episode=2 episode_s=20.00 ball_mm=[5.6265106201171875, -39.02658462524414, 21.499889373779297] planar_mm_s=[0.0, 0.0] wrist_deg=[0.0, 0.0]
+REVIEW RESET episode=3 lost=False timeout=True
+REVIEW sim_s=41.00 episode=3 episode_s=1.00 ball_mm=[0.9723169207572937, -16.010753631591797, 20.999744415283203] planar_mm_s=[-6.903608322143555, 43.226837158203125] wrist_deg=[-0.009412053972482681, -0.20000004768371582]
+REVIEW sim_s=42.00 episode=3 episode_s=2.00 ball_mm=[-0.47426775097846985, 1.3099528551101685, 20.999807357788086] planar_mm_s=[1.4674162864685059, 1.3355597257614136] wrist_deg=[-0.16334234178066254, -0.12414763122797012]
+REVIEW sim_s=43.00 episode=3 episode_s=3.00 ball_mm=[-0.12336350977420807, 0.19857820868492126, 20.99966049194336] planar_mm_s=[-0.40933260321617126, -1.6216635704040527] wrist_deg=[-0.14246125519275665, 0.07581733167171478]
+REVIEW sim_s=44.00 episode=3 episode_s=4.00 ball_mm=[0.4390253722667694, -0.22100071609020233, 20.999805450439453] planar_mm_s=[0.3677600622177124, 0.05974491313099861] wrist_deg=[-0.07366113364696503, 0.09881473332643509]
+REVIEW sim_s=45.00 episode=3 episode_s=5.00 ball_mm=[-0.14639754593372345, 0.5846988558769226, 20.999731063842773] planar_mm_s=[-0.36693763732910156, 0.9158058762550354] wrist_deg=[0.010962060652673244, 0.07083147019147873]
+REVIEW sim_s=46.00 episode=3 episode_s=6.00 ball_mm=[0.16031476855278015, -0.3031676709651947, 20.999788284301758] planar_mm_s=[-1.0104845762252808, 0.08310562372207642] wrist_deg=[-0.0053337374702095985, 0.03732242062687874]
+REVIEW sim_s=47.00 episode=3 episode_s=7.00 ball_mm=[-0.2347872257232666, -0.28876179456710815, 20.999679565429688] planar_mm_s=[-0.5291311740875244, 0.9545580148696899] wrist_deg=[-0.17113830149173737, 0.022705309092998505]
+REVIEW sim_s=48.00 episode=3 episode_s=8.00 ball_mm=[-0.916668713092804, 0.9696783423423767, 20.99989891052246] planar_mm_s=[-0.07334576547145844, 1.313696026802063] wrist_deg=[-0.1454179733991623, -0.013473335653543472]
+REVIEW sim_s=49.00 episode=3 episode_s=9.00 ball_mm=[-0.7544882893562317, 1.152335524559021, 20.99968147277832] planar_mm_s=[0.7891901135444641, -0.7058126926422119] wrist_deg=[-0.1454179733991623, -0.028452880680561066]
+REVIEW sim_s=50.00 episode=3 episode_s=10.00 ball_mm=[0.22165025770664215, -0.6488938927650452, 20.999710083007812] planar_mm_s=[0.7645980715751648, -1.8341540098190308] wrist_deg=[-0.1946178376674652, 0.004872266203165054]
+REVIEW sim_s=51.00 episode=3 episode_s=11.00 ball_mm=[-0.1821005642414093, -1.672318696975708, 20.9996280670166] planar_mm_s=[0.18553300201892853, 0.10523060709238052] wrist_deg=[-0.14185263216495514, 0.004872266203165054]
+REVIEW sim_s=52.00 episode=3 episode_s=12.00 ball_mm=[0.34112685918807983, -0.7817287445068359, 20.99968147277832] planar_mm_s=[0.3585285246372223, 2.004244089126587] wrist_deg=[-0.1804298758506775, 0.004872266203165054]
+REVIEW sim_s=53.00 episode=3 episode_s=13.00 ball_mm=[-0.34477901458740234, 0.9881266355514526, 20.99960708618164] planar_mm_s=[-0.21356703341007233, 1.1756757497787476] wrist_deg=[-0.14239558577537537, -0.025122975930571556]
+REVIEW sim_s=54.00 episode=3 episode_s=14.00 ball_mm=[-0.12482689321041107, 1.1385507583618164, 20.999601364135742] planar_mm_s=[1.0450708866119385, -0.535869300365448] wrist_deg=[-0.14239558577537537, -0.025122975930571556]
+REVIEW sim_s=55.00 episode=3 episode_s=15.00 ball_mm=[0.7208248972892761, -0.3934338092803955, 20.999814987182617] planar_mm_s=[0.11257615685462952, -1.8727225065231323] wrist_deg=[-0.17560850083827972, 0.004890075419098139]
+REVIEW sim_s=56.00 episode=3 episode_s=16.00 ball_mm=[-0.03590985760092735, -1.4526196718215942, 20.999774932861328] planar_mm_s=[0.6275089383125305, 0.07297952473163605] wrist_deg=[-0.12400075048208237, 0.004890075419098139]
+REVIEW sim_s=57.00 episode=3 episode_s=17.00 ball_mm=[0.44885027408599854, -0.5913069248199463, 20.999696731567383] planar_mm_s=[-0.29482531547546387, 1.9777690172195435] wrist_deg=[-0.17477424442768097, 0.004890075419098139]
+REVIEW sim_s=58.00 episode=3 episode_s=18.00 ball_mm=[-0.49125030636787415, 0.11897258460521698, 20.99972915649414] planar_mm_s=[-0.8176870346069336, -0.5673770308494568] wrist_deg=[0.023617006838321686, -0.07690059393644333]
+REVIEW sim_s=59.00 episode=3 episode_s=19.00 ball_mm=[-0.07152612507343292, -0.5205768346786499, 20.999618530273438] planar_mm_s=[-0.7423537373542786, -0.8001747727394104] wrist_deg=[-0.07567361742258072, 0.07162299007177353]
+REVIEW sim_s=60.00 episode=3 episode_s=20.00 ball_mm=[30.334270477294922, 30.00004005432129, 21.499879837036133] planar_mm_s=[0.0, 0.0] wrist_deg=[0.0, 0.0]
+REVIEW RESET episode=4 lost=False timeout=True
+REVIEW sim_s=61.00 episode=4 episode_s=1.00 ball_mm=[14.242208480834961, 15.466209411621094, 20.999597549438477] planar_mm_s=[-26.151702880859375, -19.540416717529297] wrist_deg=[0.20683060586452484, 0.057124555110931396]
+REVIEW sim_s=62.00 episode=4 episode_s=2.00 ball_mm=[1.0711345672607422, 2.9666595458984375, 20.999765396118164] planar_mm_s=[-4.3116326332092285, -6.028830051422119] wrist_deg=[0.0068306028842926025, 0.1763998568058014]
+REVIEW sim_s=63.00 episode=4 episode_s=3.00 ball_mm=[-0.47100597620010376, 0.3919457495212555, 20.999719619750977] planar_mm_s=[1.0521700382232666, -0.2797621488571167] wrist_deg=[-0.10962709784507751, 0.01989651471376419]
+REVIEW sim_s=64.00 episode=4 episode_s=4.00 ball_mm=[0.12937068939208984, 0.5238811373710632, 20.999658584594727] planar_mm_s=[0.9512174129486084, 0.06351836770772934] wrist_deg=[-0.10079171508550644, 0.045911066234111786]
+REVIEW sim_s=65.00 episode=4 episode_s=5.00 ball_mm=[0.28569746017456055, 0.144733726978302, 20.999698638916016] planar_mm_s=[0.4902278184890747, -1.0404809713363647] wrist_deg=[-0.13194987177848816, -0.02856614626944065]
+REVIEW sim_s=66.00 episode=4 episode_s=6.00 ball_mm=[-0.06840092688798904, -1.2114036083221436, 20.99966812133789] planar_mm_s=[-0.8490076065063477, -0.5426611304283142] wrist_deg=[-0.11123001575469971, 0.0023319360334426165]
+REVIEW sim_s=67.00 episode=4 episode_s=7.00 ball_mm=[-0.18030180037021637, -1.1151001453399658, 20.999744415283203] planar_mm_s=[0.3961959779262543, 1.0618443489074707] wrist_deg=[-0.13940660655498505, 0.0023319360334426165]
+REVIEW sim_s=68.00 episode=4 episode_s=8.00 ball_mm=[0.532582700252533, 0.4484475553035736, 20.999610900878906] planar_mm_s=[0.4601922333240509, 0.7882274985313416] wrist_deg=[-0.17713530361652374, -0.10100410878658295]
+REVIEW sim_s=69.00 episode=4 episode_s=9.00 ball_mm=[0.25051364302635193, 0.4941377639770508, 20.9997615814209] planar_mm_s=[-1.6378628015518188, -0.1262729912996292] wrist_deg=[-0.01977832056581974, -0.10334088653326035]
+REVIEW sim_s=70.00 episode=4 episode_s=10.00 ball_mm=[-0.08452068269252777, -0.20022468268871307, 20.999574661254883] planar_mm_s=[0.48906880617141724, -0.5409051775932312] wrist_deg=[-0.05020666494965553, 0.09191733598709106]
+REVIEW sim_s=71.00 episode=4 episode_s=11.00 ball_mm=[0.6745478510856628, -0.39569512009620667, 20.999788284301758] planar_mm_s=[0.2855224013328552, -0.18577587604522705] wrist_deg=[-0.06470096856355667, 0.09191733598709106]
+REVIEW sim_s=72.00 episode=4 episode_s=12.00 ball_mm=[0.44744741916656494, -0.24164679646492004, 20.999711990356445] planar_mm_s=[-1.1200186014175415, 0.161685973405838] wrist_deg=[-0.06470096856355667, 0.09191733598709106]
+REVIEW sim_s=73.00 episode=4 episode_s=13.00 ball_mm=[-0.3225058615207672, 0.2573097050189972, 20.999467849731445] planar_mm_s=[-1.134416103363037, 0.507699728012085] wrist_deg=[0.05823955684900284, 0.09191733598709106]
+REVIEW sim_s=74.00 episode=4 episode_s=14.00 ball_mm=[-0.26164165139198303, -0.22496670484542847, 20.99984359741211] planar_mm_s=[1.052668809890747, -0.8156313896179199] wrist_deg=[-0.1417604386806488, -0.02072739042341709]
+REVIEW sim_s=75.00 episode=4 episode_s=15.00 ball_mm=[0.14295099675655365, -1.1010454893112183, 20.999860763549805] planar_mm_s=[-1.240135669708252, 0.8118516802787781] wrist_deg=[-0.13015276193618774, 0.025742730125784874]
+REVIEW sim_s=76.00 episode=4 episode_s=16.00 ball_mm=[0.15847182273864746, 0.1309233158826828, 20.999868392944336] planar_mm_s=[0.6377615928649902, 0.1651846468448639] wrist_deg=[-0.18623343110084534, -0.03897043317556381]
+REVIEW sim_s=77.00 episode=4 episode_s=17.00 ball_mm=[0.15576471388339996, -0.3874046802520752, 20.999774932861328] planar_mm_s=[0.7189875245094299, 0.2542872428894043] wrist_deg=[-0.17097099125385284, -0.006794484332203865]
+REVIEW sim_s=78.00 episode=4 episode_s=18.00 ball_mm=[-0.3319070637226105, -0.047716040164232254, 20.99959373474121] planar_mm_s=[-0.3190118074417114, 0.7566562294960022] wrist_deg=[-0.12317444384098053, -0.006794484332203865]
+REVIEW sim_s=79.00 episode=4 episode_s=19.00 ball_mm=[-0.19704961776733398, 0.792171835899353, 20.99968719482422] planar_mm_s=[-0.16435132920742035, 1.25741708278656] wrist_deg=[-0.14581376314163208, -0.006794484332203865]
+REVIEW sim_s=80.00 episode=4 episode_s=20.00 ball_mm=[3.367265462875366, 41.832557678222656, 21.499906539916992] planar_mm_s=[0.0, 0.0] wrist_deg=[0.0, 0.0]
+REVIEW RESET episode=5 lost=False timeout=True
+REVIEW sim_s=81.00 episode=5 episode_s=1.00 ball_mm=[2.70650053024292, 17.66748046875, 20.999610900878906] planar_mm_s=[-1.12245774269104, -39.41515350341797] wrist_deg=[-0.2751174867153168, 0.4000000059604645]
+REVIEW sim_s=82.00 episode=5 episode_s=2.00 ball_mm=[-0.17909958958625793, 0.7686490416526794, 20.999759674072266] planar_mm_s=[-2.6279332637786865, -4.5801239013671875] wrist_deg=[0.031445711851119995, 0.1394452005624771]
+REVIEW sim_s=83.00 episode=5 episode_s=3.00 ball_mm=[-0.5670996904373169, -0.7510868906974792, 20.999792098999023] planar_mm_s=[2.1569695472717285, -0.1838996410369873] wrist_deg=[-0.1701233685016632, 0.20152971148490906]
+REVIEW sim_s=84.00 episode=5 episode_s=4.00 ball_mm=[-0.22270235419273376, -0.5560747385025024, 20.999563217163086] planar_mm_s=[-0.5161823630332947, -0.46923336386680603] wrist_deg=[-0.11277006566524506, 0.07263556122779846]
+REVIEW sim_s=85.00 episode=5 episode_s=5.00 ball_mm=[-0.9049694538116455, -0.6589216589927673, 20.99979019165039] planar_mm_s=[0.007241380866616964, -1.0436091423034668] wrist_deg=[-0.07764293998479843, 0.04059213399887085]
+REVIEW sim_s=86.00 episode=5 episode_s=6.00 ball_mm=[-0.08224044740200043, -0.9896932244300842, 20.999778747558594] planar_mm_s=[1.4626057147979736, 0.7752257585525513] wrist_deg=[-0.20862425863742828, 0.17579419910907745]
+REVIEW sim_s=87.00 episode=5 episode_s=7.00 ball_mm=[0.3404906988143921, -0.18275690078735352, 20.999759674072266] planar_mm_s=[-1.1613080501556396, 0.24461141228675842] wrist_deg=[-0.02238703891634941, -0.08014874905347824]
+REVIEW sim_s=88.00 episode=5 episode_s=8.00 ball_mm=[-0.6394768357276917, -0.6898888945579529, 20.99977684020996] planar_mm_s=[-1.686790108680725, 0.3859173357486725] wrist_deg=[0.006182375364005566, -0.046259939670562744]
+REVIEW sim_s=89.00 episode=5 episode_s=9.00 ball_mm=[-0.9881947040557861, 0.015082060359418392, 20.9997501373291] planar_mm_s=[-0.5821381211280823, 0.8520153164863586] wrist_deg=[0.006182375364005566, -0.0761486291885376]
+REVIEW sim_s=90.00 episode=5 episode_s=10.00 ball_mm=[-0.24532707035541534, -0.41596537828445435, 20.999664306640625] planar_mm_s=[0.8980609774589539, -0.6342917084693909] wrist_deg=[-0.1366426944732666, -0.0036119960714131594]
+REVIEW sim_s=91.00 episode=5 episode_s=11.00 ball_mm=[0.25838661193847656, -0.7583333849906921, 20.99981117248535] planar_mm_s=[0.37418463826179504, 0.26976218819618225] wrist_deg=[-0.1827276200056076, -0.0036119960714131594]
+REVIEW sim_s=92.00 episode=5 episode_s=12.00 ball_mm=[0.0836525484919548, -0.21349021792411804, 20.99973487854004] planar_mm_s=[0.3326254189014435, 1.1515642404556274] wrist_deg=[-0.19156992435455322, -0.0036119960714131594]
+REVIEW sim_s=93.00 episode=5 episode_s=13.00 ball_mm=[0.029930466786026955, 1.0214024782180786, 20.9997501373291] planar_mm_s=[1.0536999702453613, 0.9225172400474548] wrist_deg=[-0.13584230840206146, -0.029920510947704315]
+REVIEW sim_s=94.00 episode=5 episode_s=14.00 ball_mm=[0.8216049075126648, 0.6298539042472839, 20.99986457824707] planar_mm_s=[0.47856035828590393, -1.367591381072998] wrist_deg=[-0.1629243791103363, -0.029920510947704315]
+REVIEW sim_s=95.00 episode=5 episode_s=15.00 ball_mm=[0.5128136873245239, -1.2533366680145264, 20.9997615814209] planar_mm_s=[-0.7016814947128296, -1.17435884475708] wrist_deg=[-0.1629243791103363, 0.0019866779912263155]
+REVIEW sim_s=96.00 episode=5 episode_s=16.00 ball_mm=[-0.7936902046203613, -1.802814245223999, 20.999629974365234] planar_mm_s=[-1.0103200674057007, 0.39729011058807373] wrist_deg=[-0.13690528273582458, 0.0019866779912263155]
+REVIEW sim_s=97.00 episode=5 episode_s=17.00 ball_mm=[-1.0299668312072754, -0.7988091707229614, 20.999839782714844] planar_mm_s=[0.9080047011375427, 1.9406917095184326] wrist_deg=[-0.13690528273582458, 0.0019866779912263155]
+REVIEW sim_s=98.00 episode=5 episode_s=18.00 ball_mm=[-0.19923561811447144, 0.21978166699409485, 20.999696731567383] planar_mm_s=[1.004480242729187, -1.2566620111465454] wrist_deg=[-0.1385122835636139, -0.0583399273455143]
+REVIEW sim_s=99.00 episode=5 episode_s=19.00 ball_mm=[0.06549803912639618, -0.09058748185634613, 20.999788284301758] planar_mm_s=[0.4250520169734955, 0.08781415224075317] wrist_deg=[-0.12707637250423431, -0.08003890514373779]
+REVIEW sim_s=100.00 episode=5 episode_s=20.00 ball_mm=[3.757249593734741, -39.5941276550293, 21.499887466430664] planar_mm_s=[0.0, 0.0] wrist_deg=[0.0, 0.0]
+REVIEW RESET episode=6 lost=False timeout=True
+REVIEW sim_s=101.00 episode=6 episode_s=1.00 ball_mm=[0.45187512040138245, -16.57691764831543, 20.999664306640625] planar_mm_s=[-5.0488810539245605, 43.226463317871094] wrist_deg=[0.05311371386051178, -0.20000004768371582]
+REVIEW sim_s=102.00 episode=6 episode_s=2.00 ball_mm=[-0.5873561501502991, 0.9366305470466614, 20.999847412109375] planar_mm_s=[-0.17469839751720428, 1.7924479246139526] wrist_deg=[-0.18555767834186554, -0.12418855726718903]
+REVIEW sim_s=103.00 episode=6 episode_s=3.00 ball_mm=[-0.341721773147583, 0.2838144898414612, 20.999797821044922] planar_mm_s=[0.40075671672821045, -0.6638026833534241] wrist_deg=[-0.1662367880344391, -0.004670195281505585]
+REVIEW sim_s=104.00 episode=6 episode_s=4.00 ball_mm=[-0.7390379309654236, -0.15107038617134094, 20.99966812133789] planar_mm_s=[-0.1282110959291458, 0.11848504096269608] wrist_deg=[-0.14322079718112946, -0.004670195281505585]
+REVIEW sim_s=105.00 episode=6 episode_s=5.00 ball_mm=[-0.4922105073928833, 0.18464627861976624, 20.999847412109375] planar_mm_s=[1.0134923458099365, 0.884127140045166] wrist_deg=[-0.14322079718112946, -0.004670195281505585]
+REVIEW sim_s=106.00 episode=6 episode_s=6.00 ball_mm=[0.2833898663520813, 1.176253318786621, 20.999765396118164] planar_mm_s=[-0.10748443007469177, 0.753027617931366] wrist_deg=[-0.17746667563915253, -0.03443954139947891]
+REVIEW sim_s=107.00 episode=6 episode_s=7.00 ball_mm=[0.08910591900348663, 0.3427283763885498, 20.999755859375] planar_mm_s=[0.2049964815378189, -2.0822362899780273] wrist_deg=[-0.20691663026809692, -0.03354380652308464]
+REVIEW sim_s=108.00 episode=6 episode_s=8.00 ball_mm=[0.2928313910961151, -0.27180370688438416, 20.999845504760742] planar_mm_s=[0.2199859470129013, 1.8800348043441772] wrist_deg=[-0.16082821786403656, 0.02776174433529377]
+REVIEW sim_s=109.00 episode=6 episode_s=9.00 ball_mm=[-0.1598486453294754, -0.08231376856565475, 20.999889373779297] planar_mm_s=[-0.7326042056083679, 1.029206395149231] wrist_deg=[-0.16082821786403656, 0.015816450119018555]
+REVIEW sim_s=110.00 episode=6 episode_s=10.00 ball_mm=[-0.28356853127479553, 0.5269510746002197, 20.99972915649414] planar_mm_s=[1.5517401695251465, -0.5834112167358398] wrist_deg=[-0.127144455909729, -0.035950686782598495]
+REVIEW sim_s=111.00 episode=6 episode_s=11.00 ball_mm=[0.16626860201358795, -0.40996962785720825, 20.99972152709961] planar_mm_s=[0.01271284744143486, -0.040012191981077194] wrist_deg=[-0.11386223137378693, 0.11795017868280411]
+REVIEW sim_s=112.00 episode=6 episode_s=12.00 ball_mm=[-0.19378896057605743, -0.7635642290115356, 20.999778747558594] planar_mm_s=[-0.24580812454223633, -1.2311859130859375] wrist_deg=[0.014068028889596462, 0.12491369247436523]
+REVIEW sim_s=113.00 episode=6 episode_s=13.00 ball_mm=[-0.3368634879589081, -0.493741899728775, 20.999725341796875] planar_mm_s=[0.19863082468509674, -0.3339102566242218] wrist_deg=[-0.06096430867910385, 0.12788201868534088]
+REVIEW sim_s=114.00 episode=6 episode_s=14.00 ball_mm=[0.19317469000816345, -0.04182906448841095, 20.999794006347656] planar_mm_s=[1.3301910161972046, -0.116759292781353] wrist_deg=[-0.15691834688186646, 0.008787138387560844]
+REVIEW sim_s=115.00 episode=6 episode_s=15.00 ball_mm=[0.6400381326675415, 0.7746455669403076, 20.99979591369629] planar_mm_s=[0.3908332884311676, 1.4019392728805542] wrist_deg=[-0.15691834688186646, -0.02074335142970085]
+REVIEW sim_s=116.00 episode=6 episode_s=16.00 ball_mm=[0.6048137545585632, 1.4131025075912476, 20.99981689453125] planar_mm_s=[-0.06691884994506836, 0.21550557017326355] wrist_deg=[-0.15691834688186646, -0.02074335142970085]
+REVIEW sim_s=117.00 episode=6 episode_s=17.00 ball_mm=[0.1129881963133812, 0.8821089267730713, 20.99977684020996] planar_mm_s=[-0.5280447602272034, -0.9455087780952454] wrist_deg=[-0.15691834688186646, -0.02074335142970085]
+REVIEW sim_s=118.00 episode=6 episode_s=18.00 ball_mm=[-0.7224441170692444, -0.8172537088394165, 20.9997501373291] planar_mm_s=[-0.10649655014276505, -2.1212916374206543] wrist_deg=[-0.13168871402740479, 0.07092911750078201]
+REVIEW sim_s=119.00 episode=6 episode_s=19.00 ball_mm=[0.038730889558792114, 0.07859647274017334, 20.99978256225586] planar_mm_s=[0.8568344116210938, 1.9553276300430298] wrist_deg=[-0.1958676278591156, -0.05292341485619545]
+REVIEW sim_s=120.00 episode=6 episode_s=20.00 ball_mm=[34.180049896240234, 1.9510447978973389, 21.499868392944336] planar_mm_s=[0.0, 0.0] wrist_deg=[0.0, 0.0]
+REVIEW RESET episode=7 lost=False timeout=True
+REVIEW sim_s=121.00 episode=7 episode_s=1.00 ball_mm=[14.82166576385498, 3.7267396450042725, 20.99970054626465] planar_mm_s=[-35.60961151123047, -2.3790245056152344] wrist_deg=[0.20000004768371582, -0.01660304330289364]
+REVIEW sim_s=122.00 episode=7 episode_s=2.00 ball_mm=[-0.04457532614469528, 1.2437121868133545, 20.999738693237305] planar_mm_s=[-2.6049423217773438, -1.2900696992874146] wrist_deg=[-0.14731767773628235, 0.13865390419960022]
+REVIEW sim_s=123.00 episode=7 episode_s=3.00 ball_mm=[-0.6608315110206604, 0.3245934545993805, 20.999664306640625] planar_mm_s=[-0.45190316438674927, -0.6591078042984009] wrist_deg=[-0.033531852066516876, 0.0628780722618103]
+REVIEW sim_s=124.00 episode=7 episode_s=4.00 ball_mm=[-0.10043655335903168, -1.1740802526474, 20.999788284301758] planar_mm_s=[-0.572996199131012, -1.2675892114639282] wrist_deg=[0.0049874321557581425, 0.11172119528055191]
+REVIEW sim_s=125.00 episode=7 episode_s=5.00 ball_mm=[0.46907883882522583, -0.8970452547073364, 20.99964714050293] planar_mm_s=[0.5733010768890381, 1.480733871459961] wrist_deg=[-0.06663285940885544, 0.11172119528055191]
+REVIEW sim_s=126.00 episode=7 episode_s=6.00 ball_mm=[0.3701479434967041, -0.06866667419672012, 20.999902725219727] planar_mm_s=[-1.1162792444229126, -1.6667665243148804] wrist_deg=[-0.06663285940885544, 0.11029573529958725]
+REVIEW sim_s=127.00 episode=7 episode_s=7.00 ball_mm=[-0.3941941559314728, -0.26903873682022095, 20.999685287475586] planar_mm_s=[0.29805973172187805, 0.9268895387649536] wrist_deg=[-0.02752993069589138, 0.11029573529958725]
+REVIEW sim_s=128.00 episode=7 episode_s=8.00 ball_mm=[-0.10598428547382355, 0.3827599287033081, 20.9996280670166] planar_mm_s=[0.6472801566123962, -0.28314346075057983] wrist_deg=[-0.19146519899368286, 0.05354006588459015]
+REVIEW sim_s=129.00 episode=7 episode_s=9.00 ball_mm=[0.2888889014720917, 0.5082462430000305, 20.999759674072266] planar_mm_s=[0.23565350472927094, 0.28080007433891296] wrist_deg=[-0.0941014364361763, -0.02110993303358555]
+REVIEW sim_s=130.00 episode=7 episode_s=10.00 ball_mm=[-0.02857154794037342, 0.011068749241530895, 20.999832153320312] planar_mm_s=[-0.6991486549377441, -0.9443176984786987] wrist_deg=[-0.2260519415140152, -0.02110993303358555]
+REVIEW sim_s=131.00 episode=7 episode_s=11.00 ball_mm=[-0.5433889627456665, -0.5340632796287537, 20.99979019165039] planar_mm_s=[-0.27051058411598206, -0.2527776062488556] wrist_deg=[-0.02977559342980385, -0.12276982516050339]
+REVIEW sim_s=132.00 episode=7 episode_s=12.00 ball_mm=[-0.462395042181015, -0.5831003785133362, 20.999855041503906] planar_mm_s=[1.5538781881332397, 1.023801326751709] wrist_deg=[-0.1383962780237198, 0.0010036909952759743]
+REVIEW sim_s=133.00 episode=7 episode_s=13.00 ball_mm=[0.012379496358335018, 0.3621388077735901, 20.99987030029297] planar_mm_s=[0.6454160213470459, 0.7579014301300049] wrist_deg=[-0.08040712028741837, 0.1111256331205368]
+REVIEW sim_s=134.00 episode=7 episode_s=14.00 ball_mm=[0.23386192321777344, 0.27010494470596313, 20.999710083007812] planar_mm_s=[-0.6247926950454712, 0.024809295311570168] wrist_deg=[-0.0076882317662239075, 0.06558486819267273]
+REVIEW sim_s=135.00 episode=7 episode_s=15.00 ball_mm=[0.6363110542297363, -0.03971680998802185, 20.999652862548828] planar_mm_s=[0.31584686040878296, -1.038862705230713] wrist_deg=[-0.049477409571409225, 0.06582864373922348]
+REVIEW sim_s=136.00 episode=7 episode_s=16.00 ball_mm=[0.8207821249961853, -1.2441860437393188, 20.99976348876953] planar_mm_s=[-0.7256923913955688, -0.18066361546516418] wrist_deg=[-0.06622583419084549, 0.12056346237659454]
+REVIEW sim_s=137.00 episode=7 episode_s=17.00 ball_mm=[-0.08786959201097488, 0.05785448104143143, 20.99969482421875] planar_mm_s=[-0.21371454000473022, 0.602933406829834] wrist_deg=[-0.0259036123752594, 0.057761915028095245]
+[ERROR] Command failed with code 4294967295: "C:\PlayBall\IsaacLab3\env_isaaclab\Scripts\python.exe scripts/play_so101_dynamic_review.py --checkpoint logs/rsl_rl/so101_dynamic_balance_v1/2026-12-16_10-59-39_accepted_pose_contact_v1/model_299.pt --visualizer kit"
+[INFO] Using Python: "C:\PlayBall\IsaacLab3\env_isaaclab\Scripts\python.exe"

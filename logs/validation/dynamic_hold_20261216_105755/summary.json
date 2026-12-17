@@ -1,0 +1,31 @@
+{
+  "mode": "hold",
+  "checkpoint": null,
+  "seed": 20261216,
+  "num_envs": 8,
+  "seconds": 20.0,
+  "control_dt": 0.05,
+  "observation_shape": [
+    8,
+    48
+  ],
+  "first_episode_lost_fraction": 0.0,
+  "first_failure_s": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+  ],
+  "ever_stable_one_second_fraction": 0.125,
+  "final_stable_one_second_fraction": 0.0,
+  "max_command_offset_deg": 0.0,
+  "max_command_slew_deg_s": 0.0,
+  "max_actual_joint_speed_deg_s": 0.6591630405819775,
+  "finite": true,
+  "limits_pass": true,
+  "scope": "Ideal gravity-compensated simulation baseline; not a deployment qualification."
+}

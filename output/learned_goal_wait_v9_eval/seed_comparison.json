@@ -1,0 +1,96 @@
+[
+  {
+    "profile": "nominal",
+    "starts": 22,
+    "seeds": 3,
+    "rollouts": 66,
+    "lost": 0,
+    "all_three_recoveries": 52,
+    "means": {
+      "mean_distance_mm": 19.971805765114976,
+      "mean_reversals": 171.74242424242425,
+      "mean_travel_deg": 105.85529988968206,
+      "network_hold_fraction": 0.43098484848484847,
+      "mean_longest_network_hold_s": 0.8416666666666668
+    },
+    "per_seed": [
+      {
+        "seed": 20261218,
+        "lost": 0,
+        "all_three_recoveries": 18,
+        "mean_distance_mm": 19.768805741584142,
+        "mean_reversals": 167.3181818181818,
+        "mean_travel_deg": 107.04060170443493,
+        "network_hold_fraction": 0.43204545454545457,
+        "mean_longest_network_hold_s": 0.6977272727272728
+      },
+      {
+        "seed": 20261219,
+        "lost": 0,
+        "all_three_recoveries": 18,
+        "mean_distance_mm": 19.278019629762728,
+        "mean_reversals": 175.22727272727272,
+        "mean_travel_deg": 106.73343957325783,
+        "network_hold_fraction": 0.41234848484848485,
+        "mean_longest_network_hold_s": 0.5249999999999999
+      },
+      {
+        "seed": 20261220,
+        "lost": 0,
+        "all_three_recoveries": 16,
+        "mean_distance_mm": 20.868591923998054,
+        "mean_reversals": 172.6818181818182,
+        "mean_travel_deg": 103.79185839135343,
+        "network_hold_fraction": 0.44856060606060605,
+        "mean_longest_network_hold_s": 1.3022727272727275
+      }
+    ]
+  },
+  {
+    "profile": "stress",
+    "starts": 22,
+    "seeds": 3,
+    "rollouts": 66,
+    "lost": 0,
+    "all_three_recoveries": 49,
+    "means": {
+      "mean_distance_mm": 30.634841701424364,
+      "mean_reversals": 132.96969696969697,
+      "mean_travel_deg": 108.24825967647685,
+      "network_hold_fraction": 0.47840909090909095,
+      "mean_longest_network_hold_s": 1.1022727272727273
+    },
+    "per_seed": [
+      {
+        "seed": 20261218,
+        "lost": 0,
+        "all_three_recoveries": 19,
+        "mean_distance_mm": 30.483484885247286,
+        "mean_reversals": 136.22727272727272,
+        "mean_travel_deg": 106.88408607379853,
+        "network_hold_fraction": 0.48378787878787877,
+        "mean_longest_network_hold_s": 1.265909090909091
+      },
+      {
+        "seed": 20261219,
+        "lost": 0,
+        "all_three_recoveries": 15,
+        "mean_distance_mm": 30.807374930700544,
+        "mean_reversals": 131.8181818181818,
+        "mean_travel_deg": 108.2265246888418,
+        "network_hold_fraction": 0.47833333333333333,
+        "mean_longest_network_hold_s": 1.2159090909090908
+      },
+      {
+        "seed": 20261220,
+        "lost": 0,
+        "all_three_recoveries": 15,
+        "mean_distance_mm": 30.61366528832526,
+        "mean_reversals": 130.86363636363637,
+        "mean_travel_deg": 109.63416826679025,
+        "network_hold_fraction": 0.4731060606060606,
+        "mean_longest_network_hold_s": 0.8250000000000001
+      }
+    ]
+  }
+]

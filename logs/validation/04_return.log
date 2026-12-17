@@ -1,0 +1,19 @@
+spec: RETURN_V4 (safe zones), joint window (deg) [[-58.0, 73.0], [24.0, 113.0], [20.0, 127.0], [-67.0, 35.0], [-18.0, 53.0], [-40.0, 46.0]]
+paddle must be EMPTY for 3 s (the camera retakes its empty view) ...
+  ball 1: passed, played True, hit True, score 0.00, crossed the player's plane at None; max joint speed [0.0, 0.0, 0.0, 0.0, 0.0, 0.0] rad/s, paddle acceleration 0 m/s^2, paddle moved 0 cm
+  ball 2: skipped (path outside the hit zone), played False, hit False, score 0.00, crossed the player's plane at None
+  ball 3: passed, played True, hit True, score 0.78, crossed the player's plane at [1.21, 0.3, 0.76]; max joint speed [0.8, 2.3, 2.9, 2.4, 1.6, 1.5] rad/s, paddle acceleration 20 m/s^2, paddle moved 8 cm
+  ball 4: passed, played True, hit True, score 0.91, crossed the player's plane at [1.12, 0.2, 0.61]; max joint speed [1.3, 1.7, 2.5, 2.0, 2.4, 1.3] rad/s, paddle acceleration 24 m/s^2, paddle moved 14 cm
+  ball 5: passed, played True, hit True, score 0.00, crossed the player's plane at None; max joint speed [0.2, 1.3, 1.8, 1.4, 1.4, 0.6] rad/s, paddle acceleration 13 m/s^2, paddle moved 5 cm
+  ball 6: no ball, played False, hit False, score 0.00, crossed the player's plane at None
+  ball 7: skipped (path outside the hit zone), played True, hit False, score 0.00, crossed the player's plane at None
+  ball 8: passed, played True, hit True, score 0.35, crossed the player's plane at [1.41, 0.18, 0.57]; max joint speed [0.3, 1.6, 2.4, 2.0, 0.7, 0.7] rad/s, paddle acceleration 11 m/s^2, paddle moved 5 cm
+  ball 9: skipped (path outside the hit zone), played True, hit True, score 0.88, crossed the player's plane at [1.38, 0.14, 0.41]
+  ball 10: lost (camera), played True, hit False, score 0.00, crossed the player's plane at None; max joint speed [0.9, 0.8, 1.9, 2.3, 2.9, 1.0] rad/s, paddle acceleration 10 m/s^2, paddle moved 10 cm
+
+10 balls: hit 60%, returned to the player (score > 0.5) 30%, mean score 0.29
+v4 played (path through the hit zone): 8 balls: hit 75%, returned 38%, mean score 0.36, skipped 25%
+v4 not played: 2 balls: skipped (policy not started) 50%, paddle moved median 0 cm, worst 0 cm, hit anyway 0%
+v4 motion-zone aborts: 0, targets stopped by the wall: 1 steps in 1 balls, safety stops: 0
+motion: max joint speed (rad/s) median [0.6, 1.4, 2.1, 2.0, 1.5, 0.8], worst [1.3, 2.3, 2.9, 2.4, 2.9, 1.5]; paddle acceleration median 12, worst 24 m/s^2; tracking lag (deg) median [5.0, 10.0, 8.0, 17.0, 9.0, 5.0], worst [15.0, 16.0, 16.0, 22.0, 14.0, 7.0]
+log: /mnt/c/PlayBall/rebot-b601-pingpong/logs/return/return_mujoco_run_20261210_203943_7985.csv

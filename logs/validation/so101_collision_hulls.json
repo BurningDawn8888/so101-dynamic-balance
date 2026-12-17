@@ -1,0 +1,1370 @@
+{
+  "method": "scipy.spatial.ConvexHull on URDF collision mesh vertices in accepted-pose paddle coordinates; not PhysX cooked hulls",
+  "axes": "paddle +X outward, +Z above base; base top z=1 mm; near rim x=-83.5 mm",
+  "sampling": "2 mm volume grid; near rim 1 mm X grid; ball centers 4 mm XY grid at z=21 mm, radius20 mm with128 surface samples",
+  "interpretation": "Positive occupancy is overlap for this ideal hull; negative sampled result does not prove clearance. Fixed clamp overlap need not cause dynamics when self collisions are disabled. Above-tray overlap can be intended physical jaw occupancy; this test does not isolate extra hull volume from real mesh material.",
+  "records": [
+    {
+      "body": "gripper_link",
+      "mesh": "assets/sts3215_03a_v1.stl",
+      "hull_bounds_mm": [
+        [
+          -111.05046678317865,
+          -19.081911161638672,
+          -8.09984006170969
+        ],
+        [
+          -86.25025307802201,
+          20.51812645753117,
+          37.30021358803825
+        ]
+      ],
+      "triangle_mesh_watertight": true,
+      "ball_probe_hull_vs_triangle": {
+        "0": {
+          "hull_inside": 0,
+          "triangle_inside": 0,
+          "false_fill_samples": 0
+        },
+        "35": {
+          "hull_inside": 0,
+          "triangle_inside": 0,
+          "false_fill_samples": 0
+        },
+        "-8": {
+          "hull_inside": 0,
+          "triangle_inside": 0,
+          "false_fill_samples": 0
+        },
+        "-24": {
+          "hull_inside": 0,
+          "triangle_inside": 0,
+          "false_fill_samples": 0
+        },
+        "-40": {
+          "hull_inside": 0,
+          "triangle_inside": 0,
+          "false_fill_samples": 0
+        }
+      },
+      "base_hull_overlap_actual_triangle_inside_count": 0,
+      "reset_position_triangle_checks": [
+        {
+          "center_mm": [
+            0,
+            0,
+            21
+          ],
+          "triangle_surface_clearance_mm": 66.25034243273653,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            -2,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 64.25034977916728,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            -2,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 64.25033508634687,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            2,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 68.25034977912621,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            2,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 68.25033508630578,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            35,
+            0,
+            21
+          ],
+          "triangle_surface_clearance_mm": 101.25034243237718,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            33,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 99.25034977880792,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            33,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 99.25033508598752,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            37,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 103.25034977876686,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            37,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 103.25033508594645,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            5,
+            40,
+            21
+          ],
+          "triangle_surface_clearance_mm": 74.37246367713334,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            3,
+            38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 71.94472824637124,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            3,
+            42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 72.97359001229292,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            7,
+            38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 75.83441637120649,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            7,
+            42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 76.82195385698765,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            5,
+            -40,
+            21
+          ],
+          "triangle_surface_clearance_mm": 74.53489154708309,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            3,
+            -42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 73.15211429139141,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            3,
+            -38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 72.09762102957343,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            7,
+            -42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 76.99339998335245,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            7,
+            -38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 75.98111815706812,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            30,
+            30,
+            21
+          ],
+          "triangle_surface_clearance_mm": 97.13469965171136,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            28,
+            28,
+            21
+          ],
+          "triangle_surface_clearance_mm": 94.92697252735684,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            28,
+            32,
+            21
+          ],
+          "triangle_surface_clearance_mm": 95.40565151576725,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            32,
+            28,
+            21
+          ],
+          "triangle_surface_clearance_mm": 98.90589271863085,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            32,
+            32,
+            21
+          ],
+          "triangle_surface_clearance_mm": 99.36861694218219,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            30,
+            -30,
+            21
+          ],
+          "triangle_surface_clearance_mm": 97.21136675588839,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            28,
+            -32,
+            21
+          ],
+          "triangle_surface_clearance_mm": 95.4944811405336,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            28,
+            -28,
+            21
+          ],
+          "triangle_surface_clearance_mm": 94.99404582964958,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            32,
+            -32,
+            21
+          ],
+          "triangle_surface_clearance_mm": 99.45450354547214,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            32,
+            -28,
+            21
+          ],
+          "triangle_surface_clearance_mm": 98.97072673412437,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            55,
+            0,
+            21
+          ],
+          "triangle_surface_clearance_mm": 121.25034243217183,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            53,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 119.25034977860261,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            53,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 119.25033508578221,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            57,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 123.25034977856151,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            57,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 123.25033508574111,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            55,
+            40,
+            21
+          ],
+          "triangle_surface_clearance_mm": 123.30453852504391,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            53,
+            38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 121.01014826487844,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            53,
+            42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 121.68315814223607,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            57,
+            38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 124.96297535092785,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            57,
+            42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 125.61771736319926,
+          "sphere_intersects_triangle": false
+        }
+      ],
+      "hull_volume_mm3": 40163.14457765739,
+      "sampled_overlap": {
+        "base_midplane": {
+          "count": 0,
+          "bounds_mm": null
+        },
+        "near_rim": {
+          "count": 0,
+          "bounds_mm": null
+        },
+        "above_tray": {
+          "count": 0,
+          "bounds_mm": null
+        },
+        "central_patch_above_tray": {
+          "count": 0,
+          "bounds_mm": null
+        }
+      },
+      "sphere_surface_intersection_centers": {
+        "count": 0,
+        "bounds_mm": null
+      },
+      "center_ball_intersects_sampled_surface": false,
+      "display_ball_intersects_sampled_surface": false
+    },
+    {
+      "body": "gripper_link",
+      "mesh": "assets/wrist_roll_follower_so101_v1.stl",
+      "hull_bounds_mm": [
+        [
+          -123.0504181064534,
+          -27.7818636089267,
+          -28.299864144896727
+        ],
+        [
+          -17.625109309623728,
+          24.218199319840565,
+          36.90022828463292
+        ]
+      ],
+      "triangle_mesh_watertight": true,
+      "ball_probe_hull_vs_triangle": {
+        "0": {
+          "hull_inside": 0,
+          "triangle_inside": 0,
+          "false_fill_samples": 0
+        },
+        "35": {
+          "hull_inside": 0,
+          "triangle_inside": 0,
+          "false_fill_samples": 0
+        },
+        "-8": {
+          "hull_inside": 0,
+          "triangle_inside": 0,
+          "false_fill_samples": 0
+        },
+        "-24": {
+          "hull_inside": 4,
+          "triangle_inside": 0,
+          "false_fill_samples": 4
+        },
+        "-40": {
+          "hull_inside": 14,
+          "triangle_inside": 0,
+          "false_fill_samples": 14
+        }
+      },
+      "base_hull_overlap_actual_triangle_inside_count": 0,
+      "reset_position_triangle_checks": [
+        {
+          "center_mm": [
+            0,
+            0,
+            21
+          ],
+          "triangle_surface_clearance_mm": 8.595820874435706,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            -2,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 7.447689705102093,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            -2,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 7.447770346465369,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            2,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 9.958359432339492,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            2,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 9.958069486778868,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            35,
+            0,
+            21
+          ],
+          "triangle_surface_clearance_mm": 37.34955837369627,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            33,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 35.552919800842716,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            33,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 35.552906379910084,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            37,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 39.2266088662001,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            37,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 39.226596274784846,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            5,
+            40,
+            21
+          ],
+          "triangle_surface_clearance_mm": 29.815826104373244,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            3,
+            38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 27.358934121401283,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            3,
+            42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 30.36702614479797,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            7,
+            38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 29.397802591363508,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            7,
+            42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 32.309841757479184,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            5,
+            -40,
+            21
+          ],
+          "triangle_surface_clearance_mm": 29.8165171077941,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            3,
+            -42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 30.367611366755817,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            3,
+            -38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 27.358879354752432,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            7,
+            -42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 32.31004021077037,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            7,
+            -38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 29.39833747877536,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            30,
+            30,
+            21
+          ],
+          "triangle_surface_clearance_mm": 40.33347657091849,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            28,
+            28,
+            21
+          ],
+          "triangle_surface_clearance_mm": 37.8079847244653,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            28,
+            32,
+            21
+          ],
+          "triangle_surface_clearance_mm": 39.739924076954814,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            32,
+            28,
+            21
+          ],
+          "triangle_surface_clearance_mm": 41.04516554746387,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            32,
+            32,
+            21
+          ],
+          "triangle_surface_clearance_mm": 42.88448656625986,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            30,
+            -30,
+            21
+          ],
+          "triangle_surface_clearance_mm": 40.33358740542506,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            28,
+            -32,
+            21
+          ],
+          "triangle_surface_clearance_mm": 39.740139625912505,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            28,
+            -28,
+            21
+          ],
+          "triangle_surface_clearance_mm": 37.80849150392225,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            32,
+            -32,
+            21
+          ],
+          "triangle_surface_clearance_mm": 42.884239672422986,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            32,
+            -28,
+            21
+          ],
+          "triangle_surface_clearance_mm": 41.04516523940253,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            55,
+            0,
+            21
+          ],
+          "triangle_surface_clearance_mm": 56.1341120925384,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            53,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 54.2543549806545,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            53,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 54.25434493446849,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            57,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 58.07111057613679,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            57,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 58.07110102109074,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            55,
+            40,
+            21
+          ],
+          "triangle_surface_clearance_mm": 65.67372762502544,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            53,
+            38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 63.075649904341645,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            53,
+            42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 64.91141635605675,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            57,
+            38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 66.51999323266071,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            57,
+            42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 68.28596492821129,
+          "sphere_intersects_triangle": false
+        }
+      ],
+      "hull_volume_mm3": 146096.16678743818,
+      "sampled_overlap": {
+        "base_midplane": {
+          "count": 411,
+          "bounds_mm": [
+            [
+              -84,
+              -20,
+              0
+            ],
+            [
+              -22,
+              20,
+              0
+            ]
+          ]
+        },
+        "near_rim": {
+          "count": 315,
+          "bounds_mm": [
+            [
+              -84.5,
+              -20.0,
+              2.0
+            ],
+            [
+              -82.5,
+              20.0,
+              10.0
+            ]
+          ]
+        },
+        "above_tray": {
+          "count": 2217,
+          "bounds_mm": [
+            [
+              -80,
+              -20,
+              2
+            ],
+            [
+              -26,
+              20,
+              22
+            ]
+          ]
+        },
+        "central_patch_above_tray": {
+          "count": 0,
+          "bounds_mm": null
+        }
+      },
+      "sphere_surface_intersection_centers": {
+        "count": 110,
+        "bounds_mm": [
+          [
+            -60,
+            -28,
+            21
+          ],
+          [
+            -24,
+            28,
+            21
+          ]
+        ]
+      },
+      "center_ball_intersects_sampled_surface": false,
+      "display_ball_intersects_sampled_surface": false
+    },
+    {
+      "body": "moving_jaw_so101_v1_link",
+      "mesh": "assets/moving_jaw_so101_v1.stl",
+      "hull_bounds_mm": [
+        [
+          -108.64576660876598,
+          -23.88190437473622,
+          0.9999999998980547
+        ],
+        [
+          -19.4162233608728,
+          24.11815395594318,
+          37.10018366876927
+        ]
+      ],
+      "triangle_mesh_watertight": true,
+      "ball_probe_hull_vs_triangle": {
+        "0": {
+          "hull_inside": 0,
+          "triangle_inside": 0,
+          "false_fill_samples": 0
+        },
+        "35": {
+          "hull_inside": 0,
+          "triangle_inside": 0,
+          "false_fill_samples": 0
+        },
+        "-8": {
+          "hull_inside": 1,
+          "triangle_inside": 1,
+          "false_fill_samples": 0
+        },
+        "-24": {
+          "hull_inside": 11,
+          "triangle_inside": 6,
+          "false_fill_samples": 5
+        },
+        "-40": {
+          "hull_inside": 18,
+          "triangle_inside": 9,
+          "false_fill_samples": 9
+        }
+      },
+      "base_hull_overlap_actual_triangle_inside_count": 0,
+      "reset_position_triangle_checks": [
+        {
+          "center_mm": [
+            0,
+            0,
+            21
+          ],
+          "triangle_surface_clearance_mm": 4.870925155704288,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            -2,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 3.379472154403075,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            -2,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 3.3616023433780384,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            2,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 6.584338996458737,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            2,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 6.567519042160747,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            35,
+            0,
+            21
+          ],
+          "triangle_surface_clearance_mm": 36.758426403806816,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            33,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 34.879942931342704,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            33,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 34.87142615276366,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            37,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 38.72000090417391,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            37,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 38.71193531769485,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            5,
+            40,
+            21
+          ],
+          "triangle_surface_clearance_mm": 27.697605083817102,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            3,
+            38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 25.03263927634149,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            3,
+            42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 28.125075433891993,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            7,
+            38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 27.401685329710062,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            7,
+            42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 30.379653946108355,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            5,
+            -40,
+            21
+          ],
+          "triangle_surface_clearance_mm": 27.877434583957267,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            3,
+            -42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 28.311668445868428,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            3,
+            -38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 25.212762143890032,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            7,
+            -42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 30.559495857032964,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            7,
+            -38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 27.57463633602987,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            30,
+            30,
+            21
+          ],
+          "triangle_surface_clearance_mm": 39.564528265981906,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            28,
+            28,
+            21
+          ],
+          "triangle_surface_clearance_mm": 36.94384370410214,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            28,
+            32,
+            21
+          ],
+          "triangle_surface_clearance_mm": 38.89350013193297,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            32,
+            28,
+            21
+          ],
+          "triangle_surface_clearance_mm": 40.35219536570061,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            32,
+            32,
+            21
+          ],
+          "triangle_surface_clearance_mm": 42.20163851927038,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            30,
+            -30,
+            21
+          ],
+          "triangle_surface_clearance_mm": 39.67728285881403,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            28,
+            -32,
+            21
+          ],
+          "triangle_surface_clearance_mm": 39.014856525940516,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            28,
+            -28,
+            21
+          ],
+          "triangle_surface_clearance_mm": 37.053736480149986,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            32,
+            -32,
+            21
+          ],
+          "triangle_surface_clearance_mm": 42.31709652944849,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            32,
+            -28,
+            21
+          ],
+          "triangle_surface_clearance_mm": 40.456240301982916,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            55,
+            0,
+            21
+          ],
+          "triangle_surface_clearance_mm": 56.16977636355409,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            53,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 54.244770342978114,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            53,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 54.23839138315306,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            57,
+            -2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 58.15574286272721,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            57,
+            2,
+            21
+          ],
+          "triangle_surface_clearance_mm": 58.149682846076885,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            55,
+            40,
+            21
+          ],
+          "triangle_surface_clearance_mm": 65.65489404451986,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            53,
+            38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 63.0150639396733,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            53,
+            42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 64.84636897024157,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            57,
+            38,
+            21
+          ],
+          "triangle_surface_clearance_mm": 66.54541190652401,
+          "sphere_intersects_triangle": false
+        },
+        {
+          "center_mm": [
+            57,
+            42,
+            21
+          ],
+          "triangle_surface_clearance_mm": 68.30586650051194,
+          "sphere_intersects_triangle": false
+        }
+      ],
+      "hull_volume_mm3": 48260.017310276446,
+      "sampled_overlap": {
+        "base_midplane": {
+          "count": 0,
+          "bounds_mm": null
+        },
+        "near_rim": {
+          "count": 0,
+          "bounds_mm": null
+        },
+        "above_tray": {
+          "count": 3069,
+          "bounds_mm": [
+            [
+              -80,
+              -20,
+              2
+            ],
+            [
+              -20,
+              20,
+              32
+            ]
+          ]
+        },
+        "central_patch_above_tray": {
+          "count": 0,
+          "bounds_mm": null
+        }
+      },
+      "sphere_surface_intersection_centers": {
+        "count": 176,
+        "bounds_mm": [
+          [
+            -60,
+            -32,
+            21
+          ],
+          [
+            -8,
+            32,
+            21
+          ]
+        ]
+      },
+      "center_ball_intersects_sampled_surface": false,
+      "display_ball_intersects_sampled_surface": false
+    }
+  ]
+}

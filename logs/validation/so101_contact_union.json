@@ -1,0 +1,13 @@
+{
+  "method": "CPU union of scipy convex hulls; not PhysX cooked geometry; finite sampling only",
+  "parts": 72,
+  "random_samples": 12000,
+  "random_old_false_fill": 3016,
+  "random_new_false_fill": 119,
+  "random_true_material_samples": 1956,
+  "random_true_material_missing_from_union": 0,
+  "base_old_hull_inside": 411,
+  "base_true_triangle_inside": 0,
+  "base_union_inside": 0,
+  "base_false_fill_removed": 411
+}

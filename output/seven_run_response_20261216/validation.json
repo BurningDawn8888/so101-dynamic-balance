@@ -1,0 +1,32 @@
+{
+  "frozen_mapping_source_hashes_match": {
+    "docs\\so101_ab\\accepted_static_20261216\\static_review.json": true,
+    "logs\\camera\\so101_tray_ball_tracker\\marker_to_tray.json": true
+  },
+  "physical_replays": {
+    "154348": {
+      "actual_rmse_deg": [
+        0.11341890319636873,
+        0.15291545851072058
+      ],
+      "buffer_rmse_deg": [
+        0.101643830052595,
+        0.15378967427719606
+      ],
+      "pose_sha256": "7d11130af91da932f8ae18e028c69b429bd0175ef7b283434cf1070908eec62c",
+      "no_joint_state_override_after_initialization": true
+    },
+    "154852": {
+      "actual_rmse_deg": [
+        0.1448439761232704,
+        0.1473930965890079
+      ],
+      "buffer_rmse_deg": [
+        0.1267179230786459,
+        0.1407691110489891
+      ],
+      "pose_sha256": "7d11130af91da932f8ae18e028c69b429bd0175ef7b283434cf1070908eec62c",
+      "no_joint_state_override_after_initialization": true
+    }
+  }
+}

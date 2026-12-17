@@ -1,0 +1,424 @@
+{
+  "usd_path": "C:\\Users\\ted88\\AppData\\Local\\Temp\\IsaacLab\\usd_20261216_104306_7982\\so101_cardboard_paddle_proto\\so101_cardboard_paddle_proto.usda",
+  "import_settings": null,
+  "collision_geometry_counts": {
+    "paddle": 5,
+    "gripper_link": 2,
+    "moving_jaw_so101_v1_link": 1
+  },
+  "paddle_has_five_collision_primitives": true,
+  "primitives": [
+    {
+      "body": "moving_jaw_so101_v1_link",
+      "path": "/so101_cardboard_paddle_proto/Geometry/base_link/shoulder_link/upper_arm_link/lower_arm_link/wrist_link/gripper_link/moving_jaw_so101_v1_link/moving_jaw_so101_v1_1/moving_jaw_so101_v1",
+      "type": "Mesh",
+      "collision_owner": "/so101_cardboard_paddle_proto/Geometry/base_link/shoulder_link/upper_arm_link/lower_arm_link/wrist_link/gripper_link/moving_jaw_so101_v1_link/moving_jaw_so101_v1_1/moving_jaw_so101_v1",
+      "collision_enabled": true,
+      "approximation": "convexHull",
+      "point_count": 14103,
+      "extent_local": [
+        [
+          -0.012299999594688416,
+          -0.0820000022649765,
+          -0.024000000208616257
+        ],
+        [
+          0.009997976943850517,
+          0.00999466422945261,
+          0.024000000208616257
+        ]
+      ],
+      "local_to_asset_transform": [
+        [
+          -6.084999934941149e-06,
+          -0.04866292588321078,
+          0.9988152579969231,
+          0.0
+        ],
+        [
+          -0.9999999998829396,
+          -1.3726323293617843e-05,
+          -6.760972996010517e-06,
+          0.0
+        ],
+        [
+          1.4039069869248278e-05,
+          -0.9988152579211405,
+          -0.04866292579398963,
+          0.0
+        ],
+        [
+          0.3166339677419879,
+          -0.0012594013152265986,
+          0.2545416770054829,
+          1.0
+        ]
+      ],
+      "attributes": {
+        "physics:approximation": "convexHull",
+        "physics:collisionEnabled": true
+      },
+      "instance_proxy": true
+    },
+    {
+      "body": "paddle",
+      "path": "/so101_cardboard_paddle_proto/Geometry/base_link/shoulder_link/upper_arm_link/lower_arm_link/wrist_link/gripper_link/gripper_frame_link/paddle/tray_part_0_1",
+      "type": "Cube",
+      "collision_owner": "/so101_cardboard_paddle_proto/Geometry/base_link/shoulder_link/upper_arm_link/lower_arm_link/wrist_link/gripper_link/gripper_frame_link/paddle/tray_part_0_1",
+      "collision_enabled": true,
+      "approximation": null,
+      "point_count": null,
+      "extent_local": [
+        [
+          -0.5,
+          -0.5,
+          -0.5
+        ],
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "local_to_asset_transform": [
+        [
+          0.1700000017726651,
+          1.6760919773671966e-06,
+          1.5658849893964646e-06,
+          0.0
+        ],
+        [
+          -1.750306785916057e-06,
+          0.1697985956401597,
+          0.008272697476238164,
+          0.0
+        ],
+        [
+          -1.7440780410437636e-08,
+          -9.732585644145064e-05,
+          0.001997630610834592,
+          0.0
+        ],
+        [
+          0.41528445903418004,
+          -5.763513415687757e-05,
+          0.2274687528370174,
+          1.0
+        ]
+      ],
+      "attributes": {
+        "physics:collisionEnabled": true
+      },
+      "instance_proxy": false
+    },
+    {
+      "body": "paddle",
+      "path": "/so101_cardboard_paddle_proto/Geometry/base_link/shoulder_link/upper_arm_link/lower_arm_link/wrist_link/gripper_link/gripper_frame_link/paddle/tray_part_1_1",
+      "type": "Cube",
+      "collision_owner": "/so101_cardboard_paddle_proto/Geometry/base_link/shoulder_link/upper_arm_link/lower_arm_link/wrist_link/gripper_link/gripper_frame_link/paddle/tray_part_1_1",
+      "collision_enabled": true,
+      "approximation": null,
+      "point_count": null,
+      "extent_local": [
+        [
+          -0.5,
+          -0.5,
+          -0.5
+        ],
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "local_to_asset_transform": [
+        [
+          0.1700000017726651,
+          1.6760919773671966e-06,
+          1.5658849893964646e-06,
+          0.0
+        ],
+        [
+          -3.0887766753878504e-08,
+          0.0029964457999427053,
+          0.00014598877872584477,
+          0.0
+        ],
+        [
+          -8.720389596106627e-08,
+          -0.0004866292482165921,
+          0.009988152356508562,
+          0.0
+        ],
+        [
+          0.41528354700234077,
+          0.0830514613505081,
+          0.23752499869075672,
+          1.0
+        ]
+      ],
+      "attributes": {
+        "physics:collisionEnabled": true
+      },
+      "instance_proxy": false
+    },
+    {
+      "body": "paddle",
+      "path": "/so101_cardboard_paddle_proto/Geometry/base_link/shoulder_link/upper_arm_link/lower_arm_link/wrist_link/gripper_link/gripper_frame_link/paddle/tray_part_2_1",
+      "type": "Cube",
+      "collision_owner": "/so101_cardboard_paddle_proto/Geometry/base_link/shoulder_link/upper_arm_link/lower_arm_link/wrist_link/gripper_link/gripper_frame_link/paddle/tray_part_2_1",
+      "collision_enabled": true,
+      "approximation": null,
+      "point_count": null,
+      "extent_local": [
+        [
+          -0.5,
+          -0.5,
+          -0.5
+        ],
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "local_to_asset_transform": [
+        [
+          0.1700000017726651,
+          1.6760919773671966e-06,
+          1.5658849893964646e-06,
+          0.0
+        ],
+        [
+          -3.0887766753878504e-08,
+          0.0029964457999427053,
+          0.00014598877872584477,
+          0.0
+        ],
+        [
+          -8.720389596106627e-08,
+          -0.0004866292482165921,
+          0.009988152356508562,
+          0.0
+        ],
+        [
+          0.4152852664213418,
+          -0.0837506867297342,
+          0.22939829007899148,
+          1.0
+        ]
+      ],
+      "attributes": {
+        "physics:collisionEnabled": true
+      },
+      "instance_proxy": false
+    },
+    {
+      "body": "paddle",
+      "path": "/so101_cardboard_paddle_proto/Geometry/base_link/shoulder_link/upper_arm_link/lower_arm_link/wrist_link/gripper_link/gripper_frame_link/paddle/tray_part_3_1",
+      "type": "Cube",
+      "collision_owner": "/so101_cardboard_paddle_proto/Geometry/base_link/shoulder_link/upper_arm_link/lower_arm_link/wrist_link/gripper_link/gripper_frame_link/paddle/tray_part_3_1",
+      "collision_enabled": true,
+      "approximation": null,
+      "point_count": null,
+      "extent_local": [
+        [
+          -0.5,
+          -0.5,
+          -0.5
+        ],
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "local_to_asset_transform": [
+        [
+          0.003000000025803957,
+          2.9578093664231417e-08,
+          2.7633264468299408e-08,
+          0.0
+        ],
+        [
+          -1.6885312811747741e-06,
+          0.16380570683093187,
+          0.007980720054749119,
+          0.0
+        ],
+        [
+          -8.720389596106627e-08,
+          -0.0004866292482165921,
+          0.009988152356508562,
+          0.0
+        ],
+        [
+          0.49878440670424073,
+          -0.0003487894326798747,
+          0.23346241351072844,
+          1.0
+        ]
+      ],
+      "attributes": {
+        "physics:collisionEnabled": true
+      },
+      "instance_proxy": false
+    },
+    {
+      "body": "paddle",
+      "path": "/so101_cardboard_paddle_proto/Geometry/base_link/shoulder_link/upper_arm_link/lower_arm_link/wrist_link/gripper_link/gripper_frame_link/paddle/tray_part_4_1",
+      "type": "Cube",
+      "collision_owner": "/so101_cardboard_paddle_proto/Geometry/base_link/shoulder_link/upper_arm_link/lower_arm_link/wrist_link/gripper_link/gripper_frame_link/paddle/tray_part_4_1",
+      "collision_enabled": true,
+      "approximation": null,
+      "point_count": null,
+      "extent_local": [
+        [
+          -0.5,
+          -0.5,
+          -0.5
+        ],
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "local_to_asset_transform": [
+        [
+          0.003000000025803957,
+          2.9578093664231417e-08,
+          2.7633264468299408e-08,
+          0.0
+        ],
+        [
+          -1.6885312811747741e-06,
+          0.16380570683093187,
+          0.007980720054749119,
+          0.0
+        ],
+        [
+          -8.720389596106627e-08,
+          -0.0004866292482165921,
+          0.009988152356508562,
+          0.0
+        ],
+        [
+          0.33178440671944187,
+          -0.0003504359465462048,
+          0.23346087525901976,
+          1.0
+        ]
+      ],
+      "attributes": {
+        "physics:collisionEnabled": true
+      },
+      "instance_proxy": false
+    },
+    {
+      "body": "gripper_link",
+      "path": "/so101_cardboard_paddle_proto/Geometry/base_link/shoulder_link/upper_arm_link/lower_arm_link/wrist_link/gripper_link/sts3215_03a_v1_1/sts3215_03a_v1",
+      "type": "Mesh",
+      "collision_owner": "/so101_cardboard_paddle_proto/Geometry/base_link/shoulder_link/upper_arm_link/lower_arm_link/wrist_link/gripper_link/sts3215_03a_v1_1/sts3215_03a_v1",
+      "collision_enabled": true,
+      "approximation": "convexHull",
+      "point_count": 9526,
+      "extent_local": [
+        [
+          -0.022700000554323196,
+          -0.012400000356137753,
+          -0.01940000057220459
+        ],
+        [
+          0.022700000554323196,
+          0.012400000356137753,
+          0.02019999921321869
+        ]
+      ],
+      "local_to_asset_transform": [
+        [
+          -6.032571531377497e-06,
+          -0.048662925882684414,
+          0.9988152579972667,
+          0.0
+        ],
+        [
+          0.999999999960335,
+          6.251497271557015e-06,
+          6.344304043002977e-06,
+          0.0
+        ],
+        [
+          -6.552823257162246e-06,
+          0.9988152579959197,
+          0.048662925843041625,
+          0.0
+        ],
+        [
+          0.3166339703444559,
+          -0.0004513516909387642,
+          0.2420662188652091,
+          1.0
+        ]
+      ],
+      "attributes": {
+        "physics:approximation": "convexHull",
+        "physics:collisionEnabled": true
+      },
+      "instance_proxy": true
+    },
+    {
+      "body": "gripper_link",
+      "path": "/so101_cardboard_paddle_proto/Geometry/base_link/shoulder_link/upper_arm_link/lower_arm_link/wrist_link/gripper_link/wrist_roll_follower_so101_v1_1/wrist_roll_follower_so101_v1",
+      "type": "Mesh",
+      "collision_owner": "/so101_cardboard_paddle_proto/Geometry/base_link/shoulder_link/upper_arm_link/lower_arm_link/wrist_link/gripper_link/wrist_roll_follower_so101_v1_1/wrist_roll_follower_so101_v1",
+      "collision_enabled": true,
+      "approximation": "convexHull",
+      "point_count": 14354,
+      "extent_local": [
+        [
+          -0.03519999980926514,
+          -0.02421821467578411,
+          -5.029354724683799e-05
+        ],
+        [
+          0.029999999329447746,
+          0.027781786397099495,
+          0.10537499934434891
+        ]
+      ],
+      "local_to_asset_transform": [
+        [
+          -6.032571531377497e-06,
+          -0.048662925882684414,
+          0.9988152579972667,
+          0.0
+        ],
+        [
+          1.2949511879429522e-05,
+          -0.9988152579354963,
+          -0.04866292580146351,
+          0.0
+        ],
+        [
+          0.9999999998979598,
+          1.2640607468385899e-05,
+          6.655585626958472e-06,
+          0.0
+        ],
+        [
+          0.2922843140732969,
+          -0.00039472741763745727,
+          0.234359697237113,
+          1.0
+        ]
+      ],
+      "attributes": {
+        "physics:approximation": "convexHull",
+        "physics:collisionEnabled": true
+      },
+      "instance_proxy": true
+    }
+  ],
+  "scope": "Authored/imported USD collision shapes only, no PhysX cooked-hull penetration or dynamic contact validation."
+}

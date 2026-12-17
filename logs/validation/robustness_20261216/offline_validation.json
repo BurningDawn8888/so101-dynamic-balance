@@ -1,0 +1,208 @@
+{
+  "profiles": [
+    {
+      "profile": "combined",
+      "rows": 400,
+      "valid_first_episode_samples": 3200,
+      "deadband_threshold_ambiguous_physics_comparisons": 5796,
+      "deadband_boundary_note": "Only within 1e-6 degree of threshold, accept either float-rounding branch matching logged acceptance; branch is not independently recoverable from degree JSON.",
+      "ball_observation_delay_max_error": 0.0,
+      "undelayed_other_observation_max_error": 0.0,
+      "delayed_command_reconstruction_max_error_deg": 0.0,
+      "deadband_acceptance_reconstruction_max_error_deg": 0.0,
+      "sent_slew_reconstruction_max_error_deg": 3.2901763900028413e-06,
+      "sampled_sent_max_offset_deg": 2.5163135528564453,
+      "sampled_sent_max_slew_deg_s": 2.0000100135803223,
+      "material_scale_max_errors": {
+        "robot": 0.0,
+        "ball": 0.0
+      },
+      "delay_queue_pass": true,
+      "command_chain_pass": true,
+      "sent_limits_pass": true,
+      "material_readback_pass": true,
+      "limitation": "Command reconstruction checks held requests through each physics step, but output evidence is 20 Hz; this is not independent hardware or solver torque instrumentation.",
+      "pass": true
+    },
+    {
+      "profile": "command_only",
+      "rows": 400,
+      "valid_first_episode_samples": 3200,
+      "deadband_threshold_ambiguous_physics_comparisons": 0,
+      "deadband_boundary_note": "Only within 1e-6 degree of threshold, accept either float-rounding branch matching logged acceptance; branch is not independently recoverable from degree JSON.",
+      "ball_observation_delay_max_error": 0.0,
+      "undelayed_other_observation_max_error": 0.0,
+      "delayed_command_reconstruction_max_error_deg": 0.0,
+      "deadband_acceptance_reconstruction_max_error_deg": 0.0,
+      "sent_slew_reconstruction_max_error_deg": 1.2159347528850617e-06,
+      "sampled_sent_max_offset_deg": 1.4499984979629517,
+      "sampled_sent_max_slew_deg_s": 2.0000016689300537,
+      "material_scale_max_errors": {
+        "robot": 0.0,
+        "ball": 0.0
+      },
+      "delay_queue_pass": true,
+      "command_chain_pass": true,
+      "sent_limits_pass": true,
+      "material_readback_pass": true,
+      "limitation": "Command reconstruction checks held requests through each physics step, but output evidence is 20 Hz; this is not independent hardware or solver torque instrumentation.",
+      "pass": true
+    },
+    {
+      "profile": "deadband",
+      "rows": 400,
+      "valid_first_episode_samples": 3200,
+      "deadband_threshold_ambiguous_physics_comparisons": 5308,
+      "deadband_boundary_note": "Only within 1e-6 degree of threshold, accept either float-rounding branch matching logged acceptance; branch is not independently recoverable from degree JSON.",
+      "ball_observation_delay_max_error": 0.0,
+      "undelayed_other_observation_max_error": 0.0,
+      "delayed_command_reconstruction_max_error_deg": 0.0,
+      "deadband_acceptance_reconstruction_max_error_deg": 0.0,
+      "sent_slew_reconstruction_max_error_deg": 2.4318695057701234e-06,
+      "sampled_sent_max_offset_deg": 1.9999995231628418,
+      "sampled_sent_max_slew_deg_s": 2.0000076293945312,
+      "material_scale_max_errors": {
+        "robot": 0.0,
+        "ball": 0.0
+      },
+      "delay_queue_pass": true,
+      "command_chain_pass": true,
+      "sent_limits_pass": true,
+      "material_readback_pass": true,
+      "limitation": "Command reconstruction checks held requests through each physics step, but output evidence is 20 Hz; this is not independent hardware or solver torque instrumentation.",
+      "pass": true
+    },
+    {
+      "profile": "delay",
+      "rows": 400,
+      "valid_first_episode_samples": 3200,
+      "deadband_threshold_ambiguous_physics_comparisons": 0,
+      "deadband_boundary_note": "Only within 1e-6 degree of threshold, accept either float-rounding branch matching logged acceptance; branch is not independently recoverable from degree JSON.",
+      "ball_observation_delay_max_error": 0.0,
+      "undelayed_other_observation_max_error": 0.0,
+      "delayed_command_reconstruction_max_error_deg": 0.0,
+      "deadband_acceptance_reconstruction_max_error_deg": 0.0,
+      "sent_slew_reconstruction_max_error_deg": 3.242492675248343e-06,
+      "sampled_sent_max_offset_deg": 2.2846014499664307,
+      "sampled_sent_max_slew_deg_s": 2.0000076293945312,
+      "material_scale_max_errors": {
+        "robot": 0.0,
+        "ball": 0.0
+      },
+      "delay_queue_pass": true,
+      "command_chain_pass": true,
+      "sent_limits_pass": true,
+      "material_readback_pass": true,
+      "limitation": "Command reconstruction checks held requests through each physics step, but output evidence is 20 Hz; this is not independent hardware or solver torque instrumentation.",
+      "pass": true
+    },
+    {
+      "profile": "friction_high",
+      "rows": 400,
+      "valid_first_episode_samples": 3200,
+      "deadband_threshold_ambiguous_physics_comparisons": 0,
+      "deadband_boundary_note": "Only within 1e-6 degree of threshold, accept either float-rounding branch matching logged acceptance; branch is not independently recoverable from degree JSON.",
+      "ball_observation_delay_max_error": 0.0,
+      "undelayed_other_observation_max_error": 0.0,
+      "delayed_command_reconstruction_max_error_deg": 0.0,
+      "deadband_acceptance_reconstruction_max_error_deg": 0.0,
+      "sent_slew_reconstruction_max_error_deg": 0.0,
+      "sampled_sent_max_offset_deg": 1.299999713897705,
+      "sampled_sent_max_slew_deg_s": 2.000000476837158,
+      "material_scale_max_errors": {
+        "robot": 0.0,
+        "ball": 0.0
+      },
+      "delay_queue_pass": true,
+      "command_chain_pass": true,
+      "sent_limits_pass": true,
+      "material_readback_pass": true,
+      "limitation": "Command reconstruction checks held requests through each physics step, but output evidence is 20 Hz; this is not independent hardware or solver torque instrumentation.",
+      "pass": true
+    },
+    {
+      "profile": "friction_low",
+      "rows": 400,
+      "valid_first_episode_samples": 3200,
+      "deadband_threshold_ambiguous_physics_comparisons": 0,
+      "deadband_boundary_note": "Only within 1e-6 degree of threshold, accept either float-rounding branch matching logged acceptance; branch is not independently recoverable from degree JSON.",
+      "ball_observation_delay_max_error": 0.0,
+      "undelayed_other_observation_max_error": 0.0,
+      "delayed_command_reconstruction_max_error_deg": 0.0,
+      "deadband_acceptance_reconstruction_max_error_deg": 0.0,
+      "sent_slew_reconstruction_max_error_deg": 0.0,
+      "sampled_sent_max_offset_deg": 1.1999998092651367,
+      "sampled_sent_max_slew_deg_s": 2.000000476837158,
+      "material_scale_max_errors": {
+        "robot": 0.0,
+        "ball": 0.0
+      },
+      "delay_queue_pass": true,
+      "command_chain_pass": true,
+      "sent_limits_pass": true,
+      "material_readback_pass": true,
+      "limitation": "Command reconstruction checks held requests through each physics step, but output evidence is 20 Hz; this is not independent hardware or solver torque instrumentation.",
+      "pass": true
+    },
+    {
+      "profile": "ideal",
+      "rows": 400,
+      "valid_first_episode_samples": 3200,
+      "deadband_threshold_ambiguous_physics_comparisons": 0,
+      "deadband_boundary_note": "Only within 1e-6 degree of threshold, accept either float-rounding branch matching logged acceptance; branch is not independently recoverable from degree JSON.",
+      "ball_observation_delay_max_error": 0.0,
+      "undelayed_other_observation_max_error": 0.0,
+      "delayed_command_reconstruction_max_error_deg": 0.0,
+      "deadband_acceptance_reconstruction_max_error_deg": 0.0,
+      "sent_slew_reconstruction_max_error_deg": 0.0,
+      "sampled_sent_max_offset_deg": 1.299999713897705,
+      "sampled_sent_max_slew_deg_s": 2.000000476837158,
+      "material_scale_max_errors": {
+        "robot": 0.0,
+        "ball": 0.0
+      },
+      "delay_queue_pass": true,
+      "command_chain_pass": true,
+      "sent_limits_pass": true,
+      "material_readback_pass": true,
+      "limitation": "Command reconstruction checks held requests through each physics step, but output evidence is 20 Hz; this is not independent hardware or solver torque instrumentation.",
+      "pass": true
+    },
+    {
+      "profile": "obs_only",
+      "rows": 400,
+      "valid_first_episode_samples": 3200,
+      "deadband_threshold_ambiguous_physics_comparisons": 0,
+      "deadband_boundary_note": "Only within 1e-6 degree of threshold, accept either float-rounding branch matching logged acceptance; branch is not independently recoverable from degree JSON.",
+      "ball_observation_delay_max_error": 0.0,
+      "undelayed_other_observation_max_error": 0.0,
+      "delayed_command_reconstruction_max_error_deg": 0.0,
+      "deadband_acceptance_reconstruction_max_error_deg": 0.0,
+      "sent_slew_reconstruction_max_error_deg": 0.0,
+      "sampled_sent_max_offset_deg": 1.4999996423721313,
+      "sampled_sent_max_slew_deg_s": 2.0000016689300537,
+      "material_scale_max_errors": {
+        "robot": 0.0,
+        "ball": 0.0
+      },
+      "delay_queue_pass": true,
+      "command_chain_pass": true,
+      "sent_limits_pass": true,
+      "material_readback_pass": true,
+      "limitation": "Command reconstruction checks held requests through each physics step, but output evidence is 20 Hz; this is not independent hardware or solver torque instrumentation.",
+      "pass": true
+    }
+  ],
+  "ideal_comparison": {
+    "reference": "logs\\validation\\dynamic_policy_20261216_111243",
+    "matched_times": 201,
+    "max_absolute_errors": {
+      "ball_position_m": 0.0,
+      "ball_velocity_m_s": 0.0,
+      "joint_deg": 0.0,
+      "applied_offset_deg": 0.0
+    },
+    "pass": true
+  },
+  "pass": true
+}

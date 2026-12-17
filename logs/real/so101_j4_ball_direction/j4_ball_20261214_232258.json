@@ -1,0 +1,371 @@
+{
+  "home_deg": {
+    "shoulder_pan": 2.10989010989011,
+    "shoulder_lift": -104.21978021978022,
+    "elbow_flex": 96.3076923076923,
+    "wrist_flex": 25.978021978021978,
+    "wrist_roll": 88.74725274725274
+  },
+  "samples": [
+    {
+      "t": 261113.9145013,
+      "phase": "baseline",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": -3.886131769778629,
+      "ball_y_mm": 5.223188667128824,
+      "j4_deg": 25.978021978021978,
+      "markers": 4
+    },
+    {
+      "t": 261114.1045061,
+      "phase": "baseline",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": -3.9782854172898965,
+      "ball_y_mm": 5.558077513030426,
+      "j4_deg": 25.978021978021978,
+      "markers": 4
+    },
+    {
+      "t": 261114.3121358,
+      "phase": "baseline",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": -3.8471492716770967,
+      "ball_y_mm": 5.538769639117717,
+      "j4_deg": 25.978021978021978,
+      "markers": 4
+    },
+    {
+      "t": 261114.5041371,
+      "phase": "baseline",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": -3.8844431903822283,
+      "ball_y_mm": 5.426032132358031,
+      "j4_deg": 25.978021978021978,
+      "markers": 4
+    },
+    {
+      "t": 261114.7124956,
+      "phase": "baseline",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": -3.76527991315929,
+      "ball_y_mm": 5.080545731602072,
+      "j4_deg": 25.978021978021978,
+      "markers": 4
+    },
+    {
+      "t": 261114.9041285,
+      "phase": "baseline",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": -3.807906992129972,
+      "ball_y_mm": 5.5179183577929365,
+      "j4_deg": 25.978021978021978,
+      "markers": 4
+    },
+    {
+      "t": 261115.1124737,
+      "phase": "tilt_positive",
+      "command_offset_deg": 2.00001522898674e-07,
+      "ball_x_mm": -3.738797486969574,
+      "ball_y_mm": 5.326398307339602,
+      "j4_deg": 25.978021978021978,
+      "markers": 4
+    },
+    {
+      "t": 261115.3044804,
+      "phase": "tilt_positive",
+      "command_offset_deg": 0.41657080000732094,
+      "ball_x_mm": -3.7316611378463307,
+      "ball_y_mm": 4.9315763538118915,
+      "j4_deg": 26.32967032967033,
+      "markers": 4
+    },
+    {
+      "t": 261115.5124798,
+      "phase": "tilt_positive",
+      "command_offset_deg": 0.8005686000105925,
+      "ball_x_mm": -3.9481813321232977,
+      "ball_y_mm": 5.7565276155766725,
+      "j4_deg": 26.857142857142858,
+      "markers": 4
+    },
+    {
+      "t": 261115.7041603,
+      "phase": "tilt_positive",
+      "command_offset_deg": 1.2165580000146292,
+      "ball_x_mm": -3.5051546391752595,
+      "ball_y_mm": 5.8836524300441795,
+      "j4_deg": 27.12087912087912,
+      "markers": 4
+    },
+    {
+      "t": 261115.9121133,
+      "phase": "tilt_positive",
+      "command_offset_deg": 1.599943000008352,
+      "ball_x_mm": -3.8131026210419776,
+      "ball_y_mm": 6.0450836765924265,
+      "j4_deg": 27.64835164835165,
+      "markers": 4
+    },
+    {
+      "t": 261116.1064675,
+      "phase": "tilt_positive",
+      "command_offset_deg": 2.0158193999668583,
+      "ball_x_mm": -3.8218740651463463,
+      "ball_y_mm": 6.3247078402579575,
+      "j4_deg": 28.0,
+      "markers": 4
+    },
+    {
+      "t": 261116.3122006,
+      "phase": "tilt_positive",
+      "command_offset_deg": 2.4045523999957368,
+      "ball_x_mm": -3.6303387334315147,
+      "ball_y_mm": 7.010309278350505,
+      "j4_deg": 28.35164835164835,
+      "markers": 4
+    },
+    {
+      "t": 261116.5044788,
+      "phase": "tilt_positive",
+      "command_offset_deg": 2.816007199988235,
+      "ball_x_mm": -1.4993133320197387,
+      "ball_y_mm": 10.59112908387219,
+      "j4_deg": 28.87912087912088,
+      "markers": 4
+    },
+    {
+      "t": 261116.7114552,
+      "phase": "tilt_positive",
+      "command_offset_deg": 3.2005360000184737,
+      "ball_x_mm": 1.1266568483063253,
+      "ball_y_mm": 30.54491899852725,
+      "j4_deg": 29.23076923076923,
+      "markers": 4
+    },
+    {
+      "t": 261116.9041209,
+      "phase": "tilt_positive",
+      "command_offset_deg": 3.614525999990292,
+      "ball_x_mm": 7.135493372606774,
+      "ball_y_mm": 69.7883140777453,
+      "j4_deg": 29.67032967032967,
+      "markers": 4
+    },
+    {
+      "t": 261117.1124626,
+      "phase": "tilt_positive",
+      "command_offset_deg": 3.999952199985273,
+      "ball_x_mm": 7.648080367929637,
+      "ball_y_mm": 62.90204279903813,
+      "j4_deg": 29.934065934065934,
+      "markers": 4
+    },
+    {
+      "t": 261117.304441,
+      "phase": "tilt_positive",
+      "command_offset_deg": 4.416664400021546,
+      "ball_x_mm": 8.262150220913114,
+      "ball_y_mm": 60.33873343151694,
+      "j4_deg": 30.46153846153846,
+      "markers": 4
+    },
+    {
+      "t": 261117.5124462,
+      "phase": "tilt_positive",
+      "command_offset_deg": 4.800483800005168,
+      "ball_x_mm": 8.011782032400603,
+      "ball_y_mm": 71.48011782032401,
+      "j4_deg": 30.813186813186814,
+      "markers": 4
+    },
+    {
+      "t": 261117.7034504,
+      "phase": "tilt_positive",
+      "command_offset_deg": 5.0,
+      "ball_x_mm": 5.725170466966574,
+      "ball_y_mm": 71.29186795983293,
+      "j4_deg": 30.813186813186814,
+      "markers": 4
+    },
+    {
+      "t": 261117.9124521,
+      "phase": "tilt_hold",
+      "command_offset_deg": 5.0,
+      "ball_x_mm": 3.184653100981464,
+      "ball_y_mm": 71.62032339464056,
+      "j4_deg": 30.813186813186814,
+      "markers": 4
+    },
+    {
+      "t": 261118.1044384,
+      "phase": "tilt_hold",
+      "command_offset_deg": 5.0,
+      "ball_x_mm": 3.5116797378382785,
+      "ball_y_mm": 71.67603887409103,
+      "j4_deg": 30.813186813186814,
+      "markers": 4
+    },
+    {
+      "t": 261118.312435,
+      "phase": "tilt_hold",
+      "command_offset_deg": 5.0,
+      "ball_x_mm": 3.755522827687784,
+      "ball_y_mm": 71.22974963181147,
+      "j4_deg": 30.813186813186814,
+      "markers": 4
+    },
+    {
+      "t": 261118.5060922,
+      "phase": "return",
+      "command_offset_deg": 4.999999599996954,
+      "ball_x_mm": 3.2322160274185308,
+      "ball_y_mm": 71.75614324690491,
+      "j4_deg": 30.813186813186814,
+      "markers": 4
+    },
+    {
+      "t": 261118.7114929,
+      "phase": "return",
+      "command_offset_deg": 4.612656599958427,
+      "ball_x_mm": 4.0058910162002945,
+      "ball_y_mm": 71.85567010309279,
+      "j4_deg": 30.813186813186814,
+      "markers": 4
+    },
+    {
+      "t": 261118.9031022,
+      "phase": "return",
+      "command_offset_deg": 4.201855199993588,
+      "ball_x_mm": 3.561458447193715,
+      "ball_y_mm": 71.66975827561211,
+      "j4_deg": 30.813186813186814,
+      "markers": 4
+    },
+    {
+      "t": 261119.1114381,
+      "phase": "return",
+      "command_offset_deg": 3.8186603999929503,
+      "ball_x_mm": 3.5216278390786044,
+      "ball_y_mm": 71.83837171506812,
+      "j4_deg": 30.813186813186814,
+      "markers": 4
+    },
+    {
+      "t": 261119.3044371,
+      "phase": "return",
+      "command_offset_deg": 3.4018425999674946,
+      "ball_x_mm": 3.5051546391752595,
+      "ball_y_mm": 71.35493372606774,
+      "j4_deg": 30.725274725274726,
+      "markers": 4
+    },
+    {
+      "t": 261119.5116387,
+      "phase": "return",
+      "command_offset_deg": 3.0159729999722913,
+      "ball_x_mm": 3.4891857209016024,
+      "ball_y_mm": 71.8170849177904,
+      "j4_deg": 30.725274725274726,
+      "markers": 4
+    },
+    {
+      "t": 261119.7044394,
+      "phase": "return",
+      "command_offset_deg": 2.601550999970641,
+      "ball_x_mm": 3.493135927000864,
+      "ball_y_mm": 71.66839824333809,
+      "j4_deg": 30.021978021978022,
+      "markers": 4
+    },
+    {
+      "t": 261119.9111206,
+      "phase": "return",
+      "command_offset_deg": 2.2159756000037305,
+      "ball_x_mm": 3.26862363295632,
+      "ball_y_mm": 71.13959018892672,
+      "j4_deg": 29.67032967032967,
+      "markers": 4
+    },
+    {
+      "t": 261120.1054239,
+      "phase": "return",
+      "command_offset_deg": 1.802588399965316,
+      "ball_x_mm": 3.111089108092102,
+      "ball_y_mm": 70.84956712680642,
+      "j4_deg": 29.054945054945055,
+      "markers": 4
+    },
+    {
+      "t": 261120.3121309,
+      "phase": "return",
+      "command_offset_deg": 1.4140005999943241,
+      "ball_x_mm": 3.254786450662749,
+      "ball_y_mm": 71.10456553755523,
+      "j4_deg": 28.87912087912088,
+      "markers": 4
+    },
+    {
+      "t": 261120.5034385,
+      "phase": "return",
+      "command_offset_deg": 1.0006021999870427,
+      "ball_x_mm": 3.4075303000448685,
+      "ball_y_mm": 70.78471345297541,
+      "j4_deg": 28.35164835164835,
+      "markers": 4
+    },
+    {
+      "t": 261120.7114154,
+      "phase": "return",
+      "command_offset_deg": 0.617963399970904,
+      "ball_x_mm": 3.254786450662749,
+      "ball_y_mm": 70.85419734904269,
+      "j4_deg": 28.0,
+      "markers": 4
+    },
+    {
+      "t": 261120.9034131,
+      "phase": "return",
+      "command_offset_deg": 0.202006799983792,
+      "ball_x_mm": 3.3638564546610326,
+      "ball_y_mm": 70.19068497445693,
+      "j4_deg": 27.47252747252747,
+      "markers": 4
+    },
+    {
+      "t": 261121.1114184,
+      "phase": "return",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": 3.090008607844709,
+      "ball_y_mm": 70.42925602908687,
+      "j4_deg": 27.47252747252747,
+      "markers": 4
+    },
+    {
+      "t": 261121.3040728,
+      "phase": "settle",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": 3.3149716991036797,
+      "ball_y_mm": 70.38082971137473,
+      "j4_deg": 27.47252747252747,
+      "markers": 4
+    },
+    {
+      "t": 261121.5114043,
+      "phase": "settle",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": 3.254786450662749,
+      "ball_y_mm": 70.2282768777614,
+      "j4_deg": 27.47252747252747,
+      "markers": 4
+    },
+    {
+      "t": 261121.7040783,
+      "phase": "settle",
+      "command_offset_deg": 0.0,
+      "ball_x_mm": 3.222726364023387,
+      "ball_y_mm": 70.54924449443115,
+      "j4_deg": 27.47252747252747,
+      "markers": 4
+    }
+  ]
+}

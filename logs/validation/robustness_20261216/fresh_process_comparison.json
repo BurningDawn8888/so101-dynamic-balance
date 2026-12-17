@@ -1,0 +1,168 @@
+{
+  "command_only": {
+    "fresh_directory": "logs\\validation\\robustness_fresh_command_20261216\\command_only",
+    "compared_frames": 400,
+    "max_absolute_differences": {
+      "joint_deg": 0.0,
+      "ball_position_m": 0.0,
+      "ball_velocity_m_s": 0.0,
+      "sent_wrist_offset_deg": 0.0
+    },
+    "exact_same_sampled_trajectory": true,
+    "actual_velocity_peak_event": {
+      "time_s": 3.6500000000000004,
+      "env_id": 7,
+      "joint_id": 5,
+      "joint_name": "gripper",
+      "velocity_deg_s": -20.801563262939453,
+      "position_deg": -9.933465957641602,
+      "target_deg": -9.931017875671387,
+      "alive_first_episode": true,
+      "post_auto_reset": false
+    },
+    "per_joint_max_abs_velocity_deg_s": [
+      0.08822379261255264,
+      0.474708616733551,
+      0.6591630578041077,
+      2.462009906768799,
+      1.859004020690918,
+      20.801563262939453
+    ],
+    "peak_neighbors": [
+      {
+        "time_s": 3.5500000000000003,
+        "joint_position_deg": -9.931015014648438,
+        "joint_velocity_deg_s": -0.0024820638354867697,
+        "ball_position_m": [
+          -0.0008054572972469032,
+          0.006853839848190546,
+          0.020999418571591377
+        ]
+      },
+      {
+        "time_s": 3.6,
+        "joint_position_deg": -9.931015014648438,
+        "joint_velocity_deg_s": -0.00245071854442358,
+        "ball_position_m": [
+          -0.004256552550941706,
+          0.006330895237624645,
+          0.02099948562681675
+        ]
+      },
+      {
+        "time_s": 3.6500000000000004,
+        "joint_position_deg": -9.933465957641602,
+        "joint_velocity_deg_s": -20.801563262939453,
+        "ball_position_m": [
+          -0.00767257995903492,
+          0.005761079955846071,
+          0.02101816050708294
+        ]
+      },
+      {
+        "time_s": 3.7,
+        "joint_position_deg": -9.934350967407227,
+        "joint_velocity_deg_s": 0.06489353626966476,
+        "ball_position_m": [
+          -0.007392991334199905,
+          0.006580302957445383,
+          0.020999887958168983
+        ]
+      },
+      {
+        "time_s": 3.75,
+        "joint_position_deg": -9.932243347167969,
+        "joint_velocity_deg_s": 0.022190190851688385,
+        "ball_position_m": [
+          -0.006934107281267643,
+          0.007437961176037788,
+          0.020999783650040627
+        ]
+      }
+    ],
+    "interpretation": "Fresh process reproducibility tests cross-profile reset contamination. A J6 speed spike near ball/finger contact does not prove contact impulse without force telemetry; command target limits do not bound actual impact velocity."
+  },
+  "combined": {
+    "fresh_directory": "logs\\validation\\robustness_fresh_combined_20261216\\combined",
+    "compared_frames": 400,
+    "max_absolute_differences": {
+      "joint_deg": 0.0,
+      "ball_position_m": 0.0,
+      "ball_velocity_m_s": 0.0,
+      "sent_wrist_offset_deg": 0.0
+    },
+    "exact_same_sampled_trajectory": true,
+    "actual_velocity_peak_event": {
+      "time_s": 6.95,
+      "env_id": 6,
+      "joint_id": 5,
+      "joint_name": "gripper",
+      "velocity_deg_s": 34.58620071411133,
+      "position_deg": -9.941890716552734,
+      "target_deg": -9.931017875671387,
+      "alive_first_episode": true,
+      "post_auto_reset": false
+    },
+    "per_joint_max_abs_velocity_deg_s": [
+      0.617942750453949,
+      0.474708616733551,
+      0.8991934657096863,
+      3.313575506210327,
+      3.4983742237091064,
+      34.58620071411133
+    ],
+    "peak_neighbors": [
+      {
+        "time_s": 6.8500000000000005,
+        "joint_position_deg": -9.931015014648438,
+        "joint_velocity_deg_s": -0.002396155381575227,
+        "ball_position_m": [
+          -0.006665447726845741,
+          -0.022443566471338272,
+          0.020999230444431305
+        ]
+      },
+      {
+        "time_s": 6.9,
+        "joint_position_deg": -9.931017875671387,
+        "joint_velocity_deg_s": -0.0024062965530902147,
+        "ball_position_m": [
+          -0.011284561827778816,
+          -0.016507381573319435,
+          0.020999329164624214
+        ]
+      },
+      {
+        "time_s": 6.95,
+        "joint_position_deg": -9.941890716552734,
+        "joint_velocity_deg_s": 34.58620071411133,
+        "ball_position_m": [
+          -0.012346619740128517,
+          -0.013431199826300144,
+          0.021005451679229736
+        ]
+      },
+      {
+        "time_s": 7.0,
+        "joint_position_deg": -9.934002876281738,
+        "joint_velocity_deg_s": 0.057792577892541885,
+        "ball_position_m": [
+          -0.010120523162186146,
+          -0.012592358514666557,
+          0.02099984511733055
+        ]
+      },
+      {
+        "time_s": 7.050000000000001,
+        "joint_position_deg": -9.932122230529785,
+        "joint_velocity_deg_s": 0.019555119797587395,
+        "ball_position_m": [
+          -0.008008667267858982,
+          -0.011437512002885342,
+          0.020999759435653687
+        ]
+      }
+    ],
+    "interpretation": "Fresh process reproducibility tests cross-profile reset contamination. A J6 speed spike near ball/finger contact does not prove contact impulse without force telemetry; command target limits do not bound actual impact velocity."
+  }
+}

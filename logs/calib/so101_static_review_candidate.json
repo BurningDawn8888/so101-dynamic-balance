@@ -1,0 +1,139 @@
+{
+  "status": "rejected_photo_fit",
+  "eligible_for_static_review": false,
+  "max_landmark_error_px": 75.7405583763385,
+  "rejection_reason": "Projection error exceeds 20 px; do not load this pose as a corrected model.",
+  "source_reference": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\calib\\so101_manual_level_reference.json",
+  "saved_at": "2026-12-15T20:47:26",
+  "photo": "C:/Users/ted88/OneDrive/Pictures/Screenshots/j6.png",
+  "photo_reference_pair_confirmed_by_user": true,
+  "real_reference_deg": {
+    "shoulder_pan": 3.2527472527472527,
+    "shoulder_lift": -46.989010989010985,
+    "elbow_flex": 46.37362637362637,
+    "wrist_flex": 15.604395604395604,
+    "wrist_roll": 88.74725274725274
+  },
+  "sim_reference_deg": {
+    "shoulder_pan": 3.2527472527472527,
+    "shoulder_lift": -54.92989541723456,
+    "elbow_flex": 40.955512104746525,
+    "wrist_flex": 13.937495924237856,
+    "wrist_roll": 2.719534477001015
+  },
+  "offset_candidate_deg": {
+    "shoulder_pan": 0.0,
+    "shoulder_lift": -7.940884428223576,
+    "elbow_flex": -5.418114268879847,
+    "wrist_flex": -1.6668996801577478,
+    "wrist_roll": -86.02771827025173
+  },
+  "direction_verified": false,
+  "warning": "One static pose cannot determine direction. Do not use these offsets to command motors or train.",
+  "assumptions": [
+    "Tray reference approximately level",
+    "Manual image landmarks with 6-14 px uncertainty",
+    "Pinhole camera fitted jointly; tray dimensions and mounting from existing model"
+  ],
+  "landmarks": [
+    {
+      "name": "J2 axis",
+      "observed_px": [
+        942.0,
+        660.0
+      ],
+      "projected_px": [
+        948.722931344889,
+        652.1887866285994
+      ],
+      "error_px": 10.305962361741859
+    },
+    {
+      "name": "J3 axis",
+      "observed_px": [
+        1132.0,
+        488.0
+      ],
+      "projected_px": [
+        1056.2627325786646,
+        488.7060500751794
+      ],
+      "error_px": 75.7405583763385
+    },
+    {
+      "name": "J4 axis",
+      "observed_px": [
+        811.0,
+        426.0
+      ],
+      "projected_px": [
+        840.6638394227316,
+        436.79318780364395
+      ],
+      "error_px": 31.566378827200527
+    },
+    {
+      "name": "tray outer near",
+      "observed_px": [
+        346.0,
+        490.0
+      ],
+      "projected_px": [
+        339.05960546330954,
+        490.03250141124107
+      ],
+      "error_px": 6.940470637259081
+    },
+    {
+      "name": "tray inner near",
+      "observed_px": [
+        622.0,
+        477.0
+      ],
+      "projected_px": [
+        639.2964905628978,
+        470.39572214137706
+      ],
+      "error_px": 18.5144557529059
+    },
+    {
+      "name": "tray inner far",
+      "observed_px": [
+        676.0,
+        430.0
+      ],
+      "projected_px": [
+        732.175594559294,
+        441.9323008196724
+      ],
+      "error_px": 57.42888843553687
+    },
+    {
+      "name": "tray outer far",
+      "observed_px": [
+        454.0,
+        444.0
+      ],
+      "projected_px": [
+        395.0016141874491,
+        462.8275598157104
+      ],
+      "error_px": 61.92969027131301
+    }
+  ],
+  "camera_parameters": [
+    66.35013460423632,
+    2.051215366812158e-17,
+    5.071041547684346,
+    1.3036344939849387,
+    2399.999999996898,
+    825.32722606489,
+    603.7371558769389
+  ],
+  "tray_normal": [
+    -0.0007208222340691741,
+    -0.00117832079951779,
+    0.9999990459872451
+  ],
+  "rms_pixel_error": 32.03078907658177
+}

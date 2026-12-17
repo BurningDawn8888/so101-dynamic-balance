@@ -1,0 +1,21 @@
+{
+  "no_motor_io": true,
+  "samples": 101,
+  "errors": [],
+  "span_s": 3.422000000020489,
+  "markers_min": 4,
+  "camera_xy_start_mm": [
+    41.515596415052,
+    15.325569523627351
+  ],
+  "camera_xy_end_mm": [
+    41.70020933530468,
+    15.328098572406574
+  ],
+  "position_range_mm": [
+    0.7432423564927717,
+    1.0451618806954173
+  ],
+  "displacement_mm": 0.18463024240884365,
+  "max_displacement_from_start_mm": 0.7791928063013488
+}

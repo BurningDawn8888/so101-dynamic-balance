@@ -1,0 +1,17 @@
+{
+  "source": "C:\\PlayBall\\play.mp4",
+  "sha256": "3a27da3a362d2db2d47ca850530c0ca0082afb4d3979c4a148af00b6e7cdd1ef",
+  "duration_seconds": 27.333333,
+  "timestamps_seconds": [
+    0.5,
+    4.25,
+    8.0,
+    11.75,
+    15.5,
+    19.25,
+    23.0,
+    26.75
+  ],
+  "figure_sha256": "4a0b7fd21213e2edda5cc354a8177033800bf5f3a6cf1fc0e017cbaa47b7a7f9",
+  "log_alignment": "not established"
+}

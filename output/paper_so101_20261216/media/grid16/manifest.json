@@ -1,0 +1,199 @@
+{
+  "source": "output\\soft_recovery_v12_eval\\sampled_gate\\nominal\\frames.jsonl",
+  "source_sha256": "0db6e63962cf9ce39ade92705fcf7f346fc83b1b69a41557e53af88b5eab2547",
+  "note": "Isaac Lab USD replay of archived samples, 16 different scenes at t=0.5 s, no interpolation, no retraining",
+  "frames": [
+    {
+      "file": "frame_0000.png",
+      "time_s": 0.5,
+      "scene_index": 0,
+      "ball_xy_mm": [
+        13.142116367816925,
+        8.243135176599026
+      ],
+      "speed_mm_s": 20.5965596257199,
+      "hold": false,
+      "alive": true
+    },
+    {
+      "file": "frame_0001.png",
+      "time_s": 0.5,
+      "scene_index": 1,
+      "ball_xy_mm": [
+        49.103230237960815,
+        -9.472519159317017
+      ],
+      "speed_mm_s": 27.381924875331357,
+      "hold": false,
+      "alive": true
+    },
+    {
+      "file": "frame_0002.png",
+      "time_s": 0.5,
+      "scene_index": 2,
+      "ball_xy_mm": [
+        18.14659684896469,
+        48.304229974746704
+      ],
+      "speed_mm_s": 20.277495715914114,
+      "hold": false,
+      "alive": true
+    },
+    {
+      "file": "frame_0003.png",
+      "time_s": 0.5,
+      "scene_index": 3,
+      "ball_xy_mm": [
+        18.236838281154633,
+        -49.60675165057182
+      ],
+      "speed_mm_s": 26.40799382949653,
+      "hold": false,
+      "alive": true
+    },
+    {
+      "file": "frame_0004.png",
+      "time_s": 0.5,
+      "scene_index": 4,
+      "ball_xy_mm": [
+        43.275054544210434,
+        38.2855199277401
+      ],
+      "speed_mm_s": 20.683948028422957,
+      "hold": false,
+      "alive": true
+    },
+    {
+      "file": "frame_0005.png",
+      "time_s": 0.5,
+      "scene_index": 5,
+      "ball_xy_mm": [
+        43.27348247170448,
+        -39.592914283275604
+      ],
+      "speed_mm_s": 25.30282956138833,
+      "hold": true,
+      "alive": true
+    },
+    {
+      "file": "frame_0006.png",
+      "time_s": 0.5,
+      "scene_index": 6,
+      "ball_xy_mm": [
+        64.01382386684418,
+        8.001319132745266
+      ],
+      "speed_mm_s": 14.619516764961324,
+      "hold": false,
+      "alive": true
+    },
+    {
+      "file": "frame_0007.png",
+      "time_s": 0.5,
+      "scene_index": 7,
+      "ball_xy_mm": [
+        63.962630927562714,
+        30.9747327119112
+      ],
+      "speed_mm_s": 20.180269034184686,
+      "hold": false,
+      "alive": true
+    },
+    {
+      "file": "frame_0008.png",
+      "time_s": 0.5,
+      "scene_index": 8,
+      "ball_xy_mm": [
+        62.61984258890152,
+        63.864536583423615
+      ],
+      "speed_mm_s": 15.843085849213228,
+      "hold": false,
+      "alive": true
+    },
+    {
+      "file": "frame_0009.png",
+      "time_s": 0.5,
+      "scene_index": 9,
+      "ball_xy_mm": [
+        62.98518925905228,
+        -64.66604769229889
+      ],
+      "speed_mm_s": 13.650568482912762,
+      "hold": false,
+      "alive": true
+    },
+    {
+      "file": "frame_0010.png",
+      "time_s": 0.5,
+      "scene_index": 10,
+      "ball_xy_mm": [
+        63.23637813329697,
+        7.542103994637728
+      ],
+      "speed_mm_s": 17.076119855289626,
+      "hold": false,
+      "alive": true
+    },
+    {
+      "file": "frame_0011.png",
+      "time_s": 0.5,
+      "scene_index": 11,
+      "ball_xy_mm": [
+        -9.70235001295805,
+        -10.8389463275671
+      ],
+      "speed_mm_s": 26.351372491033132,
+      "hold": true,
+      "alive": true
+    },
+    {
+      "file": "frame_0012.png",
+      "time_s": 0.5,
+      "scene_index": 12,
+      "ball_xy_mm": [
+        20.98008058965206,
+        8.242259733378887
+      ],
+      "speed_mm_s": 30.870284444837953,
+      "hold": false,
+      "alive": true
+    },
+    {
+      "file": "frame_0013.png",
+      "time_s": 0.5,
+      "scene_index": 13,
+      "ball_xy_mm": [
+        -8.967282250523567,
+        30.387435108423233
+      ],
+      "speed_mm_s": 35.292674610821926,
+      "hold": false,
+      "alive": true
+    },
+    {
+      "file": "frame_0014.png",
+      "time_s": 0.5,
+      "scene_index": 14,
+      "ball_xy_mm": [
+        -8.967428468167782,
+        -31.688090413808823
+      ],
+      "speed_mm_s": 31.495593504724244,
+      "hold": false,
+      "alive": true
+    },
+    {
+      "file": "frame_0015.png",
+      "time_s": 0.5,
+      "scene_index": 15,
+      "ball_xy_mm": [
+        16.14983379840851,
+        20.362786948680878
+      ],
+      "speed_mm_s": 34.90914983348709,
+      "hold": false,
+      "alive": true
+    }
+  ]
+}

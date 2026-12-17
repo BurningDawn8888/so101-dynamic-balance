@@ -17,3 +17,16 @@ assets/**/*.usd
 
 # README 视频的上传副本（拖进 GitHub 网页编辑器，不进仓库）
 media_upload/
+
+# Local environments and transient work (research snapshot data are explicitly staged)
+.conda-level1/
+.venv/
+tmp/
+.pytest_cache/
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.tmp

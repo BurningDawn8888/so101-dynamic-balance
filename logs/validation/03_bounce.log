@@ -1,0 +1,21 @@
+camera: ball in the base frame (tools/ball_stream.py); joint leveling offset [0.0, 0.0, 0.0, 3.0, 0.0, -1.2] deg
+paddle must be EMPTY for 3 s: learning static spots that look like a ball ...
+no static false detections
+
+ball 1: dropped from 22 cm
+  30.0 s, 89 hits, apex 19.8 +- 0.5 cm -> time
+
+ball 2: dropped from 38 cm
+  30.0 s, 89 hits, apex 19.6 +- 0.5 cm -> time
+
+ball 3: dropped from 38 cm
+  30.0 s, 89 hits, apex 19.7 +- 0.6 cm -> time
+
+ball 4: dropped from 16 cm
+  30.0 s, 89 hits, apex 19.6 +- 0.5 cm -> time
+
+ball 5: dropped from 29 cm
+  30.0 s, 89 hits, apex 19.8 +- 0.5 cm -> time
+
+5 balls: 100% lasted 30 s, mean 30.0 s, 89.0 hits per ball
+log: /mnt/c/PlayBall/rebot-b601-pingpong/logs/bounce/bounce_mujoco_run_20261210_203911.csv

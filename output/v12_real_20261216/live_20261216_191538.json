@@ -1,0 +1,113 @@
+{
+  "file": "live_20261216_191538.jsonl",
+  "policy": "V12",
+  "samples": 112,
+  "complete": false,
+  "faults": [
+    {
+      "event": "fault",
+      "reason": "控制前检查：有效帧超过 150 ms，已停止输出。最后阶段：识别球报错，距该记录 94 ms；最后标记结果：已识别 [0, 1, 2, 3]，缺失 []；当前使用帧：采集 44 ms，处理 4 ms，发布后等待/控制耗时 125 ms。未据此判定相机断开。",
+      "t_s": 10.218999999999141,
+      "last_goal_deg": {
+        "shoulder_pan": 3.78021978021978,
+        "shoulder_lift": -47.604395604395606,
+        "elbow_flex": 42.15384615384615,
+        "wrist_flex": 14.389394392801469,
+        "wrist_roll": 88.02766230648075,
+        "gripper": 0.0
+      }
+    }
+  ],
+  "observed_span_s": 6.593999999999141,
+  "effective_inference_hz": 16.83348498635342,
+  "max_interval_ms": 109.00000000037835,
+  "start_xy_mm": [
+    49.303523247652805,
+    55.609427495627756
+  ],
+  "end_xy_mm": [
+    -43.82499998202204,
+    -76.91032460230966
+  ],
+  "start_radius_mm": 74.31854298237634,
+  "end_radius_mm": 88.520216074391,
+  "min_radius_mm": 4.1158731209086,
+  "min_at_s": 4.359000000000378,
+  "speed_at_closest_mm_s": 106.09323370742351,
+  "mean_radius_mm": 58.84399040093612,
+  "max_radius_mm": 97.35830759045923,
+  "mean_speed_mm_s": 77.49205973035652,
+  "final_speed_mm_s": 201.0318831202256,
+  "time_in_recovery_region_s": 0.0,
+  "recovery_segments": [],
+  "observed_excursions": [
+    {
+      "start_s": 0.0,
+      "recovery_s": null,
+      "elapsed_s": null
+    }
+  ],
+  "network_wait_s": 1.3439999999991414,
+  "network_wait_fraction": 0.20382165605085176,
+  "longest_wait_s": 0.6409999999996217,
+  "wait_bouts_ge_250ms": 2,
+  "command_travel_deg": [
+    9.709989947321588,
+    10.556975461282647
+  ],
+  "encoder_travel_sampled_deg": [
+    1.9340659340659343,
+    7.648351648351621
+  ],
+  "encoder_travel_500ms_deg": [
+    1.7582417582417573,
+    7.648351648351621
+  ],
+  "command_span_deg": [
+    2.748898971780374,
+    3.4919991821747516
+  ],
+  "encoder_span_deg": [
+    1.0549450549450547,
+    2.813186813186803
+  ],
+  "coarse_reversals": [
+    5,
+    3
+  ],
+  "target_nearly_unchanged_s": 0.0,
+  "action_saturated_fraction": [
+    0.45535714285714285,
+    0.8660714285714286
+  ],
+  "max_camera_age_ms": 109.99999999876309,
+  "camera_errors": 1,
+  "segments": [
+    {
+      "start_s": 0,
+      "start_radius_mm": 74.31854298237634,
+      "end_radius_mm": 75.61989728399479,
+      "mean_radius_mm": 58.61621309239138,
+      "max_radius_mm": 75.61989728399479,
+      "mean_speed_mm_s": 59.630933718746725,
+      "wait_fraction": 0.13078149920237023,
+      "command_travel_deg": [
+        7.360130039964179,
+        8.192444192702538
+      ]
+    },
+    {
+      "start_s": 5,
+      "start_radius_mm": 79.14526139692032,
+      "end_radius_mm": 88.520216074391,
+      "mean_radius_mm": 63.401263281922276,
+      "max_radius_mm": 97.35830759045923,
+      "mean_speed_mm_s": 131.90766799594854,
+      "wait_fraction": 0.4359949302917055,
+      "command_travel_deg": [
+        2.349859907357409,
+        2.3645312685801088
+      ]
+    }
+  ]
+}

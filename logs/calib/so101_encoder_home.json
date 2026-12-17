@@ -1,0 +1,19 @@
+{
+  "port": "COM24",
+  "robot_id": "my_awesome_follower_arm",
+  "arm_names": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex",
+    "wrist_roll"
+  ],
+  "arm_deg": [
+    1.5824175824175823,
+    -99.38461538461539,
+    96.3076923076923,
+    17.53846153846154,
+    86.63736263736264
+  ],
+  "note": "Read-only encoder reference at the physical tray work pose; joint signs still require controlled validation before motion."
+}

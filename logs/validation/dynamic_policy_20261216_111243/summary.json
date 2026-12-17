@@ -1,0 +1,31 @@
+{
+  "mode": "policy",
+  "checkpoint": "logs\\rsl_rl\\so101_dynamic_balance_v1\\2026-12-16_10-59-39_accepted_pose_contact_v1\\model_299.pt",
+  "seed": 20261216,
+  "num_envs": 8,
+  "seconds": 20.0,
+  "control_dt": 0.05,
+  "observation_shape": [
+    8,
+    48
+  ],
+  "first_episode_lost_fraction": 0.0,
+  "first_failure_s": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+  ],
+  "ever_stable_one_second_fraction": 1.0,
+  "final_stable_one_second_fraction": 1.0,
+  "max_command_offset_deg": 1.2999997231254588,
+  "max_command_slew_deg_s": 2.000000197950678,
+  "max_actual_joint_speed_deg_s": 2.0673322027886636,
+  "finite": true,
+  "limits_pass": true,
+  "scope": "Ideal gravity-compensated simulation baseline; not a deployment qualification."
+}

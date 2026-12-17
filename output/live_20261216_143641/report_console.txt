@@ -1,0 +1,108 @@
+{
+  "source": "logs\\real\\so101_neural\\live_20261216_143641.jsonl",
+  "samples": 378,
+  "duration_s": 21.18699999997625,
+  "start_distance_mm": 100.74667824066843,
+  "closest_distance_mm": 3.260381417512141,
+  "closest_time_s": 20.70299999997951,
+  "largest_distance_mm": 100.74667824066843,
+  "final_distance_mm": 95.34139292865443,
+  "final_estimated_speed_mm_s": 216.47440455494686,
+  "max_interval_s": 0.09399999998277053,
+  "mean_interval_s": 0.05619893899197945,
+  "joints": {
+    "wrist_flex": {
+      "target_min_max_deg": [
+        -2.064344142149192,
+        1.746153846153847
+      ],
+      "measured_min_max_deg": [
+        -2.1098901098901095,
+        0.0
+      ],
+      "final_target_offset_deg": -0.08834414219482944,
+      "final_measured_offset_deg": -2.1098901098901095,
+      "max_relative_tracking_gap_deg": 2.0277191238310017,
+      "final_absolute_goal_error_deg": 0.26330420945352273,
+      "max_absolute_goal_error_deg": 2.3920879121391287
+    },
+    "wrist_roll": {
+      "target_min_max_deg": [
+        -1.387822310469545,
+        2.6497362637464335
+      ],
+      "measured_min_max_deg": [
+        -0.9670329670329636,
+        2.461538461538467
+      ],
+      "final_target_offset_deg": 0.7229673312218523,
+      "final_measured_offset_deg": 0.2637362637362628,
+      "max_relative_tracking_gap_deg": 0.9552948381190447,
+      "final_absolute_goal_error_deg": 0.4592310674855895,
+      "max_absolute_goal_error_deg": 0.9552948381190447
+    }
+  },
+  "ending": {
+    "event": "fault",
+    "reason": "\u76f8\u673a\u5e27\u8d85\u8fc7 150 ms\uff0c\u5df2\u505c\u6b62\u8f93\u51fa",
+    "t_s": 24.860000000044238,
+    "last_goal_deg": {
+      "shoulder_pan": 3.78021978021978,
+      "shoulder_lift": -47.604395604395606,
+      "elbow_flex": 41.714285714285715,
+      "wrist_flex": 13.845721791871105,
+      "wrist_roll": 88.7669233751779,
+      "gripper": 0.0
+    }
+  },
+  "fault_events": [
+    {
+      "event": "fault",
+      "reason": "\u76f8\u673a\u5e27\u8d85\u8fc7 150 ms\uff0c\u5df2\u505c\u6b62\u8f93\u51fa",
+      "t_s": 24.860000000044238,
+      "last_goal_deg": {
+        "shoulder_pan": 3.78021978021978,
+        "shoulder_lift": -47.604395604395606,
+        "elbow_flex": 41.714285714285715,
+        "wrist_flex": 13.845721791871105,
+        "wrist_roll": 88.7669233751779,
+        "gripper": 0.0
+      }
+    }
+  ],
+  "requested_duration_s": 30.0,
+  "first_control_log_time_s": 3.610000000044238,
+  "final_stable_s": 0.0,
+  "longest_stable_s": 1.5,
+  "start_xy_mm": [
+    70.10309278350518,
+    -72.35640648011783
+  ],
+  "final_xy_mm": [
+    -57.584683357879236,
+    -75.98674521354934
+  ],
+  "final_5s_mean_distance_mm": 48.26756720127459,
+  "final_5s_max_speed_mm_s": 229.0681364099679,
+  "time_within_10mm_s": 3.12599999998929,
+  "max_camera_age_ms": 108.99999999674037,
+  "raw_action_clipped_fraction": [
+    0.6084656084656085,
+    0.5661375661375662
+  ],
+  "max_observed_position_step_mm": 23.690978907030143,
+  "camera_note": "Positions and velocities are processed camera estimates; raw images are not in this log.",
+  "separate_baselines_note": "Relative tracking gap includes the difference between saved goal and measured references; it is not absolute servo target error.",
+  "stable_segments": [
+    {
+      "start_s": 9.09399999998277,
+      "end_s": 9.296999999962281,
+      "duration_s": 0.2029999999795109
+    },
+    {
+      "start_s": 9.389999999955762,
+      "end_s": 10.889999999955762,
+      "duration_s": 1.5
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+start pose [0. 0. 0. 0. 0. 0.] rad
+move slowly (0.3 rad/s) to the catch pose? Keep a hand on the emergency stop. [auto yes]
+servo: velocity feed-forward ON, kd [3.0, 10.0, 10.0, 5.0, 4.0, 4.0]
+paddle at the catch pose: tilt 2.32 deg (camera gravity frame), normal noise 0.10 deg
+calibration: joint4 and joint6 each move 3.0 deg and back (ball OFF the paddle). [auto yes]
+tilt map d(delta)/d(q4,q6) = [[-0.831, -0.584], [-0.576, 0.833]] (joint4 tilts toward -145 deg, joint6 toward 125 deg in the camera's horizontal frame)
+  leveling step 1: joint4 +1.21 deg, joint6 +1.95 deg -> paddle tilt 0.02 deg
+  leveling step 2: joint4 +1.19 deg, joint6 +1.96 deg -> paddle tilt 0.04 deg
+start balancing? (put the ball on the paddle afterwards) [auto yes]
+episode 1: ball placed at (+2.7, -0.9) cm from the center
+ball on the paddle at (+2.9, +1.0) cm -> balancing
+   -> ok: start 28 mm, settled (<1 cm) after 0.70 s, mean offset over the last 1 s 1.0 mm
+episode 2: ball placed at (+0.8, -0.3) cm from the center
+ball on the paddle at (+0.8, +0.2) cm -> balancing
+   -> ok: start 8 mm, settled (<1 cm) after 0.00 s, mean offset over the last 1 s 0.6 mm
+episode 3: ball placed at (-1.5, +0.8) cm from the center
+ball on the paddle at (-1.5, -0.2) cm -> balancing
+   -> ok: start 17 mm, settled (<1 cm) after 0.46 s, mean offset over the last 1 s 0.6 mm
+
+3 episodes: 3 kept on the paddle, settle time (to < 1 cm) median 0.46 s, final offset median 0.6 mm
+log: /mnt/c/PlayBall/rebot-b601-pingpong/logs/balance/balance_mujoco_20261210_203827.csv

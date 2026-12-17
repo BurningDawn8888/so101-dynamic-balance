@@ -1,0 +1,26 @@
+{
+  "source": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\calib\\so101_manual_level_reference.json",
+  "real_measured_deg": {
+    "shoulder_pan": 3.6043956043956045,
+    "shoulder_lift": -47.42857142857143,
+    "elbow_flex": 46.285714285714285,
+    "wrist_flex": 15.692307692307692,
+    "wrist_roll": 88.04395604395604
+  },
+  "requested_deg": {
+    "shoulder_pan": 3.6043956043956045,
+    "shoulder_lift": -63.36859095498851,
+    "elbow_flex": 50.65970924881851,
+    "wrist_flex": 12.712676915982533,
+    "wrist_roll": 2.750174553877389
+  },
+  "sim_deg": {
+    "shoulder_pan": 3.6043954122873947,
+    "shoulder_lift": -63.36858949659987,
+    "elbow_flex": 50.65970773437592,
+    "wrist_flex": 12.71267678608154,
+    "wrist_roll": 2.7501746020885762,
+    "gripper": -9.931017359796732
+  },
+  "note": "Static photo-fit review candidate. No policy or physics stepping. Not a validated motor calibration; direction remains unverified."
+}

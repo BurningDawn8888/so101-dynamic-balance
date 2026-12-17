@@ -1,0 +1,16 @@
+{
+  "camera_index": 0,
+  "tray_size_mm": 170.0,
+  "frames": 15,
+  "four_markers_frames": 10,
+  "ball_frames": 10,
+  "ball_detection_rate": 0.6666666666666666,
+  "last_ball": {
+    "x_mm": 77.13784698651126,
+    "y_mm": 73.01482764774522,
+    "dx_mm": -7.8621530134887365,
+    "dy_mm": -11.985172352254779,
+    "radius_px": 87.499267578125,
+    "fill": 0.9484702043505596
+  }
+}

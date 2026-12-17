@@ -1,0 +1,1722 @@
+{
+  "start_deg": {
+    "shoulder_pan": 2.2857142857142856,
+    "shoulder_lift": -104.13186813186813,
+    "elbow_flex": 96.3076923076923,
+    "wrist_flex": 22.98901098901099,
+    "wrist_roll": 87.86813186813187,
+    "gripper": 0.6844626967830253
+  },
+  "samples": [
+    {
+      "t": 0.0021229999838396907,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.036129699990851805,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.06972709999536164,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.10312210000120103,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.1361583999823779,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.17012579998117872,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.20272779997321777,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.23670399998081848,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.270128099975409,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.3031261999858543,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.33674539998173714,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.36973049998050556,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.4031381999957375,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.43613069999264553,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.4701302999746986,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.5031311999773607,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.536732899985509,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.5697369999834336,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.6031324999930803,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.6364174999762326,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.6697515999840107,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.7031367999734357,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.7366536999761593,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.770120399974985,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.8031407999806106,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.8365649999759626,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.8696572999760974,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.9030663999728858,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.9367145999858622,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 0.9701197999820579,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.0031191999732982,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.0361223999934737,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.0701221999770496,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.103659999993397,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.13612139999168,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.1700735999911558,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.2026985999837052,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.236696399981156,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.2701238000008743,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.3031252999790013,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.3365729999786709,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.3696983999980148,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.4031286999816075,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.4367010999994818,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.4697011999960523,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.50313019999885,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.5367032999929506,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.569720999978017,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.603133099997649,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.6367059999902267,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.6696719999890774,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.7035712999932002,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.7366596999927424,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.7700880999909714,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.8035693999845535,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.8366634999983944,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.8700894999783486,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.9036645999876782,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.9367127000004984,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 1.9700917000009213,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.0035699000000022,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.0367171999823768,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.0697159999981523,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.1031417999765836,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.136093599983724,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.1696799999917857,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.2026843999919947,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.236572099995101,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.2700960999936797,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.3036707999999635,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.336573499982478,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.3696878999762703,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.4025455999944825,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.436686799977906,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.469648399972357,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.5031007999787107,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.5361005000013392,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.569100399996387,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.6035511999798473,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.6366783999837935,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.6696931999758817,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.7031263999815565,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.7366931999858934,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.7696955999999773,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.803103399986867,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.8366956999816466,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.8701052999822423,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.9026949999970384,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.9361068999860436,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    },
+    {
+      "t": 2.969109199999366,
+      "position_deg": {
+        "shoulder_pan": 2.2857142857142856,
+        "shoulder_lift": -104.13186813186813,
+        "elbow_flex": 96.3076923076923,
+        "wrist_flex": 22.98901098901099,
+        "wrist_roll": 87.86813186813187,
+        "gripper": 0.6844626967830253
+      },
+      "status": {
+        "shoulder_pan": 0,
+        "shoulder_lift": 0,
+        "elbow_flex": 0,
+        "wrist_flex": 0,
+        "wrist_roll": 0,
+        "gripper": 0
+      }
+    }
+  ]
+}

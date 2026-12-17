@@ -1,0 +1,36 @@
+{
+  "mode": "vision-only-shadow-no-serial-port",
+  "frames": 146,
+  "ball_frames": 143,
+  "four_marker_frames": 87,
+  "cached_homography_frames": 56,
+  "detection_rate": 0.9794520547945206,
+  "max_abs_action": [
+    0.1628914177417755,
+    0.19759798049926758,
+    0.3782657980918884,
+    0.13866300880908966,
+    0.2462681531906128
+  ],
+  "last": {
+    "t": 5.0,
+    "found": 1,
+    "markers": 0,
+    "homography_cached": 1,
+    "x_m": -0.007320939121611525,
+    "y_m": -0.011988355948401835,
+    "vx_m_s": -0.0001864715595729649,
+    "vy_m_s": -0.00010257590474793687,
+    "action_1": 0.1585559844970703,
+    "action_2": 0.1731509268283844,
+    "action_3": -0.27416735887527466,
+    "action_4": -0.13281391561031342,
+    "action_5": 0.22950568795204163,
+    "target_rad_1": 0.21377037465572357,
+    "target_rad_2": 0.2116980105638504,
+    "target_rad_3": -0.32412776350975037,
+    "target_rad_4": -0.15440022945404053,
+    "target_rad_5": 0.49758774042129517
+  },
+  "csv": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\shadow\\so101_ball_center\\shadow_20261214_181624.csv"
+}

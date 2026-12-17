@@ -1,0 +1,139 @@
+{
+  "urdf": "C:\\PlayBall\\rebot-b601-pingpong\\external\\SO-ARM100\\Simulation\\SO101\\so101_cardboard_paddle_proto.urdf",
+  "gravity": false,
+  "radius_mm": 20,
+  "steps_per_case": 120,
+  "dt": 0.004166666666666667,
+  "reference": "2026-12-16T10:20:16",
+  "cases": [
+    {
+      "case": "free_center",
+      "initial_paddle_mm": [
+        0,
+        0,
+        21
+      ],
+      "final_paddle_mm": [
+        -7.118034461210581e-07,
+        -5.91238986406737e-07,
+        21.00010191577136
+      ],
+      "displacement_mm": 0.00010191997193673801,
+      "max_speed_m_s": 9.255902000404603e-08,
+      "collision_response_detected": false
+    },
+    {
+      "case": "free_display",
+      "initial_paddle_mm": [
+        35,
+        0,
+        21
+      ],
+      "final_paddle_mm": [
+        35.00000593292638,
+        6.171502280955246e-07,
+        21.00012369163648
+      ],
+      "displacement_mm": 0.00012383538034559433,
+      "max_speed_m_s": 1.097055019272375e-06,
+      "collision_response_detected": false
+    },
+    {
+      "case": "near_finger_tip",
+      "initial_paddle_mm": [
+        -8,
+        0,
+        21
+      ],
+      "final_paddle_mm": [
+        -7.319817196876189,
+        0.012901414318654911,
+        21.80161005496913
+      ],
+      "displacement_mm": 1.0513770838212146,
+      "max_speed_m_s": 4.1235689423047006e-05,
+      "collision_response_detected": true
+    },
+    {
+      "case": "under_finger",
+      "initial_paddle_mm": [
+        -24,
+        0,
+        21
+      ],
+      "final_paddle_mm": [
+        32.20165259249551,
+        3.4817437652416445,
+        113.16996312070428
+      ],
+      "displacement_mm": 108.00949215437662,
+      "max_speed_m_s": 0.20439237356185913,
+      "collision_response_detected": true
+    },
+    {
+      "case": "clamp_region",
+      "initial_paddle_mm": [
+        -40,
+        0,
+        21
+      ],
+      "final_paddle_mm": [
+        -19.134200903903512,
+        6.4935184207941585,
+        119.22482528169246
+      ],
+      "displacement_mm": 100.6263566617557,
+      "max_speed_m_s": 0.1779453009366989,
+      "collision_response_detected": true
+    },
+    {
+      "case": "far_rim_overlap",
+      "initial_paddle_mm": [
+        76,
+        0,
+        21
+      ],
+      "final_paddle_mm": [
+        65.61466838666642,
+        -0.0016799420403531093,
+        38.38474168550724
+      ],
+      "displacement_mm": 20.250539721521598,
+      "max_speed_m_s": 0.02494320645928383,
+      "collision_response_detected": true
+    },
+    {
+      "case": "side_rim_overlap",
+      "initial_paddle_mm": [
+        35,
+        76,
+        21
+      ],
+      "final_paddle_mm": [
+        35.27314241385459,
+        59.47536161528281,
+        53.648050722749744
+      ],
+      "displacement_mm": 36.59280662260214,
+      "max_speed_m_s": 0.058925796300172806,
+      "collision_response_detected": true
+    },
+    {
+      "case": "base_overlap",
+      "initial_paddle_mm": [
+        35,
+        0,
+        19
+      ],
+      "final_paddle_mm": [
+        35.01055768092638,
+        3.646487701218706e-05,
+        28.469586391519808
+      ],
+      "displacement_mm": 9.469592276989193,
+      "max_speed_m_s": 0.015141479671001434,
+      "collision_response_detected": true
+    }
+  ],
+  "scope": "Actual PhysX separation response in static-pose test; no pairwise force/manifold measurement. Finger cases can be true physical occupancy. Compare original and derivative before judging defects."
+}

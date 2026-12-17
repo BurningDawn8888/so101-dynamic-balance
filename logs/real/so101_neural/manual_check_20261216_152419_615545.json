@@ -1,0 +1,36 @@
+{
+  "measured_deg": {
+    "shoulder_pan": 3.6043956043956045,
+    "shoulder_lift": -47.42857142857143,
+    "elbow_flex": 46.285714285714285,
+    "wrist_flex": 14.461538461538462,
+    "wrist_roll": 89.0989010989011,
+    "gripper": 0.7529089664613279
+  },
+  "goal_deg": {
+    "shoulder_pan": 3.78021978021978,
+    "shoulder_lift": -47.604395604395606,
+    "elbow_flex": 42.15384615384615,
+    "wrist_flex": 14.54945054945055,
+    "wrist_roll": 89.18681318681318,
+    "gripper": 0.0
+  },
+  "frozen_measured_reference": {
+    "shoulder_pan": 3.6043956043956045,
+    "shoulder_lift": -47.42857142857143,
+    "elbow_flex": 46.285714285714285,
+    "wrist_flex": 15.692307692307692,
+    "wrist_roll": 88.04395604395604
+  },
+  "frozen_goal_reference": {
+    "shoulder_pan": 3.78021978021978,
+    "shoulder_lift": -47.55494505494506,
+    "elbow_flex": 41.78021978021978,
+    "wrist_flex": 13.934065934065934,
+    "wrist_roll": 88.04395604395604
+  },
+  "issues": [
+    "J4 实测 14.46°，基准 15.69°，差 -1.23°（允许 ±1°）",
+    "J5 实测 89.10°，基准 88.04°，差 +1.05°（允许 ±1°）"
+  ]
+}

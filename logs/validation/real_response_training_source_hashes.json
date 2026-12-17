@@ -1,0 +1,22 @@
+[
+  {
+    "path": "output/real_actuator_fit_20261216/fit.json",
+    "sha256": "0B14F86F2F4023A4874ACC87035D30601A21A01FBDDED4FCBDDDACACA6AB19A5"
+  },
+  {
+    "path": "source/rebot_lab/tasks/so101_dynamic_balance_real_response/mdp.py",
+    "sha256": "B8822CCFBC2BA5BFA8DEF83EE363A6646E23803BF255D6CE9D2FEE6A502C17FA"
+  },
+  {
+    "path": "source/rebot_lab/tasks/so101_dynamic_balance_real_response/env_cfg.py",
+    "sha256": "54538B616D809AAF6F1B001EE372C42204BB841BEC07BD1225DB9621B3A5DF0B"
+  },
+  {
+    "path": "source/rebot_lab/tasks/so101_dynamic_balance_real_response/tensor_response.py",
+    "sha256": "FC6AC6863716B6932AA9F2FD7D0F622FB96FD174EE40EE5E3FE6B830244EFAD6"
+  },
+  {
+    "path": "deploy/policies/so101_real_response_warm_start_20261216.pt",
+    "sha256": "156D6F5B86A36CBA8A572475BE1B1CA5B8C11C4010E9C3A40D05717DF5EF8C8D"
+  }
+]

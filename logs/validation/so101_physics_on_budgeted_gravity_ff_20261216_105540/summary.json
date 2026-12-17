@@ -1,0 +1,76 @@
+{
+  "gravity": "on",
+  "drive": "budgeted_gravity_ff",
+  "reference_saved_at": "2026-12-16T10:20:16",
+  "joint_names": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex",
+    "wrist_roll",
+    "gripper"
+  ],
+  "physics_hz": 120,
+  "solver_pd_disabled": false,
+  "all_physics_step_max_velocity_deg_s": 0.946715235710144,
+  "settled_hold_max_velocity_deg_s": 0.001967875985428691,
+  "settled_hold_max_span_deg": 0.0,
+  "stability_pass": true,
+  "stability_thresholds_note": "Diagnostic limits for this 1 deg/s trajectory: hold speed <=1 deg/s; all-step speed <=5 deg/s; each settled hold span <=0.5 deg. Not hardware accuracy.",
+  "hold_joints": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "gripper"
+  ],
+  "policy_joints": [
+    "wrist_flex",
+    "wrist_roll"
+  ],
+  "feedforward_saturated_steps": 0,
+  "max_base_world_drift_mm": 0.0,
+  "max_base_world_drift_deg": 0.0,
+  "worst_actual_q_fk_mm": 0.0001797827678773457,
+  "worst_actual_q_fk_deg": 0.03222450459618793,
+  "hold_reference_max_joint_error_deg": 0.0,
+  "fk_pass": true,
+  "hold_within_2deg": true,
+  "frames": 130,
+  "completed_sim_seconds": 11.99999999999996,
+  "self_collision_enabled": false,
+  "contact_clearance_verified": false,
+  "limitations": [
+    "Gravity feedforward is ideal simulation-model compensation, not measured real-servo behavior.",
+    "No ball in this arm/attachment audit.",
+    "Fixed tray mounting; no grasp-slip validation.",
+    "Self collision disabled by existing asset; stability does not certify penetration-free contact.",
+    "PD gains are existing placeholders; not an identified motor model."
+  ],
+  "configuration": {
+    "stiffness": {
+      "shoulder_pan": 12.0,
+      "shoulder_lift": 12.0,
+      "elbow_flex": 12.0,
+      "wrist_flex": 12.0,
+      "wrist_roll": 12.0,
+      "gripper": 4.0
+    },
+    "damping": {
+      "shoulder_pan": 0.6,
+      "shoulder_lift": 0.6,
+      "elbow_flex": 0.6,
+      "wrist_flex": 0.6,
+      "wrist_roll": 0.6,
+      "gripper": 0.2
+    },
+    "effort": {
+      "shoulder_pan": 3.0,
+      "shoulder_lift": 3.0,
+      "elbow_flex": 3.0,
+      "wrist_flex": 3.0,
+      "wrist_roll": 3.0,
+      "gripper": 1.0
+    },
+    "urdf": "C:\\PlayBall\\rebot-b601-pingpong\\external\\SO-ARM100\\Simulation\\SO101\\so101_cardboard_paddle_proto.urdf"
+  }
+}

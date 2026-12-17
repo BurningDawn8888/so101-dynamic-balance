@@ -1,0 +1,102 @@
+{
+  "source": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\calib\\so101_manual_level_reference.json",
+  "saved_at": "2026-12-15T20:47:26",
+  "calibration_source": "C:\\Users\\ted88\\.cache\\huggingface\\lerobot\\calibration\\robots\\so_follower\\my_awesome_follower_arm.json",
+  "joints": [
+    {
+      "name": "shoulder_pan",
+      "measured_deg": 3.2527472527472527,
+      "reconstructed_position_ticks": 2083.0,
+      "calibrated_midpoint_ticks": 2046.0,
+      "homing_offset_ticks": -682,
+      "range_deg": 225.93406593406593,
+      "urdf_limits_deg": [
+        -109.99987525598623,
+        109.99987525598623
+      ],
+      "urdf_axis": "0 0 1",
+      "physical_offset_deg": null,
+      "physical_direction": null,
+      "status": "unverified: no measured CAD-frame correspondence"
+    },
+    {
+      "name": "shoulder_lift",
+      "measured_deg": -46.989010989010985,
+      "reconstructed_position_ticks": 1541.0,
+      "calibrated_midpoint_ticks": 2075.5,
+      "homing_offset_ticks": 477,
+      "range_deg": 209.14285714285714,
+      "urdf_limits_deg": [
+        -100.00004285756798,
+        100.00004285756798
+      ],
+      "urdf_axis": "0 0 1",
+      "physical_offset_deg": null,
+      "physical_direction": null,
+      "status": "unverified: no measured CAD-frame correspondence"
+    },
+    {
+      "name": "elbow_flex",
+      "measured_deg": 46.37362637362637,
+      "reconstructed_position_ticks": 2450.0,
+      "calibrated_midpoint_ticks": 1922.5,
+      "homing_offset_ticks": -247,
+      "range_deg": 192.7912087912088,
+      "urdf_limits_deg": [
+        -96.82986737710912,
+        96.82986737710912
+      ],
+      "urdf_axis": "0 0 1",
+      "physical_offset_deg": null,
+      "physical_direction": null,
+      "status": "unverified: no measured CAD-frame correspondence"
+    },
+    {
+      "name": "wrist_flex",
+      "measured_deg": 15.604395604395604,
+      "reconstructed_position_ticks": 2214.0,
+      "calibrated_midpoint_ticks": 2036.5,
+      "homing_offset_ticks": 304,
+      "range_deg": 204.3956043956044,
+      "urdf_limits_deg": [
+        -94.99984017946129,
+        94.99984017946129
+      ],
+      "urdf_axis": "0 0 1",
+      "physical_offset_deg": null,
+      "physical_direction": null,
+      "status": "unverified: no measured CAD-frame correspondence"
+    },
+    {
+      "name": "wrist_roll",
+      "measured_deg": 88.74725274725274,
+      "reconstructed_position_ticks": 3057.0,
+      "calibrated_midpoint_ticks": 2047.5,
+      "homing_offset_ticks": -511,
+      "range_deg": 360.0,
+      "urdf_limits_deg": [
+        -157.21102461697095,
+        162.78934171036462
+      ],
+      "urdf_axis": "0 0 1",
+      "physical_offset_deg": null,
+      "physical_direction": null,
+      "status": "unverified: no measured CAD-frame correspondence"
+    }
+  ],
+  "direct_substitution_tray_normal": [
+    0.07478728813682099,
+    0.9948720416011828,
+    0.06809172030015456
+  ],
+  "direct_substitution_tilt_deg": 86.0956107287224,
+  "verified_physical_mapping": false,
+  "findings": [
+    "Saved values are encoder coordinates, not independently measured URDF joint angles.",
+    "LeRobot DEGREES uses (position - recorded range midpoint) * 360 / 4095.",
+    "Homing offsets are encoder-register offsets; adding them again to normalized angles is invalid.",
+    "J5 range 0..4095 is assigned in software, not measured mechanical stops.",
+    "A single level pose cannot identify four joint offsets and four directions.",
+    "Old joint map ties a different real reference to an ideal simulated pose; it is not a physical calibration."
+  ]
+}

@@ -1,5 +1,9 @@
 # AGENTS.md
 
+## SO-101 当前目标（用户 2026-12-16 第三次明确）
+
+本工作区 SO-101 托盘项目的目标是**动态平衡**：神经网络根据运动中的球和扰动主动调整 J4/J5、制动和恢复控制。不要把球启动前静止、托盘绝对水平或关节小数角度精确回位当成任务目标或额外启动门槛。末段静止位置仅是辅助指标；验收需要运动过程和扰动恢复证据。保留已确认的机械臂姿态、夹爪、映射和原有运行限位，不能用修改参考掩盖差异。以 `SO101_SIM2REAL_PLAN.md` 顶部最新目标约束为准；下方 B601 七关节说明不应套作 SO-101 硬件参数。
+
 Notes for a coding agent (Claude Code, Codex, Cursor, ...) that is helping someone run this project on their own reBot Arm B601-RS. People should read [README.md](README.md) instead; this file is the same material ordered as steps, with the rules an agent has to follow around the real arm.
 
 ## Rules for the real arm

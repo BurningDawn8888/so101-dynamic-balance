@@ -1,0 +1,13 @@
+{
+  "source": "logs\\camera\\diagnostics\\probe_20261216_144954.jsonl",
+  "operation": "actual CameraDiagnostics.drain + GUI line-buffered record",
+  "event_count": 23120,
+  "batch_count": 1130,
+  "batch_size_p95": 28.0,
+  "batch_size_max": 28,
+  "drain_ms_p50": 0.1644499716348946,
+  "drain_ms_p95": 0.2674999996088445,
+  "drain_ms_max": 0.34169998252764344,
+  "batches_over_5ms": 0,
+  "output": "C:\\PlayBall\\rebot-b601-pingpong\\logs\\camera\\diagnostics\\drain_benchmark_u7ajbcuv.jsonl"
+}
